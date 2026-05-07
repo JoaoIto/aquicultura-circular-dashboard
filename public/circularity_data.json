@@ -1,0 +1,197 @@
+{
+  "radar": {
+    "Aquicultura Salina/Salobra": [
+      {
+        "subject": "DQO",
+        "A": 66.49,
+        "raw": 268.6
+      },
+      {
+        "subject": "DBO",
+        "A": 0.0,
+        "raw": 0
+      },
+      {
+        "subject": "Nitrato",
+        "A": 100.0,
+        "raw": 96.6
+      },
+      {
+        "subject": "Amônia",
+        "A": 0.0,
+        "raw": 0
+      },
+      {
+        "subject": "Sulfato",
+        "A": 100.0,
+        "raw": 2135.0
+      },
+      {
+        "subject": "Fosfato",
+        "A": 9.51,
+        "raw": 1.27
+      }
+    ],
+    "RAS": [
+      {
+        "subject": "DQO",
+        "A": 100.0,
+        "raw": 404.0
+      },
+      {
+        "subject": "DBO",
+        "A": 100.0,
+        "raw": 83.0
+      },
+      {
+        "subject": "Nitrato",
+        "A": 32.16,
+        "raw": 31.07
+      },
+      {
+        "subject": "Amônia",
+        "A": 100.0,
+        "raw": 6.91
+      },
+      {
+        "subject": "Sulfato",
+        "A": 10.65,
+        "raw": 227.3
+      },
+      {
+        "subject": "Fosfato",
+        "A": 100.0,
+        "raw": 13.4
+      }
+    ],
+    "Viveiros": [
+      {
+        "subject": "DQO",
+        "A": 0.0,
+        "raw": 0
+      },
+      {
+        "subject": "DBO",
+        "A": 0.0,
+        "raw": 0
+      },
+      {
+        "subject": "Nitrato",
+        "A": 0.0,
+        "raw": 0
+      },
+      {
+        "subject": "Amônia",
+        "A": 0.29,
+        "raw": 0.02
+      },
+      {
+        "subject": "Sulfato",
+        "A": 0.0,
+        "raw": 0
+      },
+      {
+        "subject": "Fosfato",
+        "A": 0.0,
+        "raw": 0
+      }
+    ]
+  },
+  "heatmap": {
+    "x": [
+      "Viveiros",
+      "Aquicultura Salina/Salobra",
+      "RAS"
+    ],
+    "y": [
+      "DQO",
+      "DBO",
+      "Nitrato",
+      "Amônia",
+      "Sulfato",
+      "Fosfato"
+    ],
+    "z": [
+      [
+        0.0,
+        268.6,
+        404.0
+      ],
+      [
+        0.0,
+        0.0,
+        160.0
+      ],
+      [
+        0.0,
+        96.6,
+        60.8
+      ],
+      [
+        0.02,
+        0.0,
+        25.0
+      ],
+      [
+        0.0,
+        2135.0,
+        426.0
+      ],
+      [
+        0.0,
+        1.98,
+        13.4
+      ]
+    ]
+  },
+  "sankey": {
+    "nodes": [
+      "RAS",
+      "Lodo / Sedimentos",
+      "Ração Animal / Proteína",
+      "Aquicultura Salina/Salobra",
+      "Efluentes Líquidos",
+      "Descarte / Reuso Não Especificado",
+      "Viveiros",
+      "Tratamento / Remoção de N",
+      "Outros Sistemas",
+      "Biometano / Energia"
+    ],
+    "sources": [
+      0,
+      1,
+      3,
+      4,
+      0,
+      6,
+      1,
+      4,
+      8,
+      1
+    ],
+    "targets": [
+      1,
+      2,
+      4,
+      5,
+      4,
+      1,
+      5,
+      7,
+      4,
+      9
+    ],
+    "values": [
+      2,
+      1,
+      2,
+      10,
+      7,
+      1,
+      1,
+      1,
+      2,
+      1
+    ]
+  }
+}
