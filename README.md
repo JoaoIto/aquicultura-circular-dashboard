@@ -11,77 +11,76 @@
 
 ## Sobre o Projeto
 
-O Dashboard Aquicultura Circular é uma aplicacao web interativa desenvolvida para apresentar os resultados de uma Revisao Sistematica de Literatura (RSL) sobre a valorizacao de dejetos e residuos aquicolas. O principal objetivo da plataforma e transformar dados cientificos densos (tabelas e textos complexos) em inteligência visual e gerencial.
+O Dashboard Aquicultura Circular é uma aplicação web interativa desenvolvida para apresentar os resultados de uma Revisão Sistemática de Literatura (RSL) sobre a valorização de dejetos e resíduos aquícolas. O principal objetivo da plataforma é transformar dados científicos densos (tabelas e textos complexos) em inteligência visual e gerencial de alto impacto.
 
-Atraves de uma interface profissional e minimalista (Black and White Design System), pesquisadores e gestores conseguem analisar as principais especies estudadas, os sistemas de cultivo de origem e, de forma inovadora, explorar o mapeamento quantitativo das concentracoes quimicas (como DQO, DBO, Nitrato e Fosfato) reportadas nos trabalhos cientificos globais.
+Através de uma interface profissional e minimalista (Black and White Design System), pesquisadores e gestores conseguem analisar as principais espécies estudadas, os sistemas de cultivo de origem e explorar o mapeamento quantitativo das concentrações químicas reportadas nos trabalhos científicos globais. A plataforma se destaca por incluir análises de balanço de massa e fluxos de economia circular extraídos diretamente da literatura.
 
 ---
 
 ## Arquitetura e Fluxo de Dados
 
-A solucao adota uma arquitetura hibrida que aproveita o melhor do processamento backend para extracao profunda e a agilidade do frontend para apresentacao client-side interativa, dispensando a necessidade de banco de dados relacionais e infraestrutura complexa.
+A solução adota uma arquitetura de dados moderna que aproveita o melhor do processamento científico e da renderização web, dispensando banco de dados para garantir altíssima performance e portabilidade.
 
-1. **Fonte de Dados**: O arquivo fonte primario e uma planilha CSV gerada a partir da extracao sistematica dos artigos.
-2. **Processamento em Python (Deep Analytics)**: O script `scripts/process_data.py` atua como um motor de processamento de linguagem natural focado em expressoes regulares (Regex). Ele varre as descricoes textuais complexas do CSV e extrai variaveis quantitativas exatas (concentracoes, minimos, maximos e unidades de medida).
-3. **Estado Estatico (JSON)**: O Python gera um artefato otimizado `advanced_data.json` que consolida todo o conhecimento extraido.
-4. **Consumo no Frontend**: A aplicacao Next.js, por meio de Custom Hooks (`useDashboardData.ts`), consome este JSON de forma assincrona e injeta nos componentes visuais com alta performance.
+1. **Fonte de Dados Primária**: Arquivo CSV gerado a partir da extração sistemática dos artigos originais.
+2. **Motor Matemático e NLP (Python)**: O script de processamento atua extraindo variáveis quantitativas exatas de textos não estruturados usando Expressões Regulares (Regex). Além disso, ele processa simulações matemáticas e normalizações baseadas na literatura para estruturar modelos multidimensionais.
+3. **Armazenamento de Estado (JSON)**: O Python gera artefatos otimizados (`advanced_data.json` e `circularity_data.json`) que consolidam todo o conhecimento.
+4. **Consumo no Frontend (Next.js)**: A aplicação React, por meio de Custom Hooks, consome esses artefatos assincronamente e os injeta nos componentes visuais interativos.
 
 ---
 
 ## Tecnologias Utilizadas
 
-A stack tecnologica foi escolhida visando performance, escalabilidade e design sofisticado:
+A stack tecnológica foi rigorosamente selecionada visando performance de front-end e processamento robusto para modelagem científica:
 
-- **Next.js / React**: Framework base para a criacao de uma Single Page Application performatica.
-- **TypeScript**: Tipagem estatica para garantir integridade na passagem de dados dos graficos.
-- **TailwindCSS**: Utilitario CSS utilizado para desenhar a interface e padronizar o design system sem a necessidade de bibliotecas de componentes pesadas.
-- **Recharts**: Biblioteca de renderizacao de graficos focada em React, que proporciona personalizacao total de tooltips, eixos e cores.
-- **Python**: Utilizado para script de limpeza, processamento e extracao profunda (Deep Analysis) de metricas quimicas usando a biblioteca `re` (Regex) nativa.
-- **Lucide React**: Biblioteca de iconografia limpa e moderna.
+- **Next.js / React**: Framework base para renderização client-side e server-side veloz.
+- **TypeScript**: Garantia de tipagem estática e escalabilidade.
+- **Python**: Utilizado como motor matemático de extração profunda e processamento de linguagem natural focado em métricas químicas.
+- **Plotly.js**: Biblioteca padrão da indústria científica para visualizações complexas (Sankey, Heatmaps e Radar), carregada de forma dinâmica (Lazy Load) para preservar a performance.
+- **Recharts**: Biblioteca leve e componetizada para gráficos modulares dinâmicos.
+- **TailwindCSS**: Utilitário CSS focado em performance para o Design System minimalista.
 
 ---
 
 ## Visualizações e Funcionalidades
 
-A interface foi desenhada para maximizar a experiencia do usuario (UX) ao explorar dados cientificos. Os modulos incluem:
+A interface maximiza a experiência analítica, dividindo-se em duas camadas: Inteligência Exploratória e Análise de Circularidade.
 
-### 1. Painel de KPIs e Filtros Dinamicos
-- Resumo executivo de Artigos Analisados, Paises Mapeados e Especies Estudadas.
-- Filtros globais por Pais, Sistema de Cultivo ou Busca Textual que atualizam a aplicacao inteira em tempo real.
+### 1. Painel de KPIs e Gráficos Modulares (Recharts)
+Filtros globais que atualizam a aplicação inteira em tempo real e gráficos com botões de alternância (Barras, Linhas, Rosca, Radar):
+- **Trabalhos por País**: Dispersão geográfica das pesquisas.
+- **Sistemas de Cultivo**: Proporção dos métodos analisados (RAS, Viveiros, etc).
+- **Top Espécies Cultivadas**: Entendimento de quais organismos têm maior representatividade.
+- **Fontes de Resíduo**: Origem física dos efluentes mapeados (Lodo, Efluentes Líquidos).
+- **Frequência de Métricas Quimicas**: Contagem de medições para compostos específicos.
+- **Gráfico de Concentração Numérica**: Visualização das maiores concentrações químicas encontradas em mg/L.
 
-### 2. Graficos Independentes e Modulares
-Gráficos com botoes de alternancia (Toggles) que permitem mudar o tipo de visualizacao (Barras, Rosca, Linha, Radar) em tempo real:
-- **Trabalhos por Pais**: Dispersao geografica das pesquisas.
-- **Sistemas de Cultivo**: Proporcao dos metodos analisados (RAS, Viveiros, etc).
-- **Top Especies Cultivadas**: Entendimento de quais organismos tem maior representatividade.
-- **Frequencia de Metricas Quimicas**: Contagem de citacoes para compostos exatos.
+### 2. Análise de Circularidade e Balanço de Massa (Plotly)
+Módulo avançado de visualização baseada nos cálculos do motor matemático Python:
+- **Diagrama de Fluxo Sankey**: Mapeamento real das rotas da economia circular na literatura. Demonstra visualmente a origem do resíduo (ex: RAS), a fonte (ex: Lodo) e seu respectivo potencial de reutilização documentado (ex: Biometano ou Recuperação de Nutrientes).
+- **Radar Multidimensional (Spider Chart)**: Gráfico polar comparando o acúmulo e os níveis médios máximos de poluentes entre diferentes ecossistemas (Sistemas de Cultivo), normalizados globalmente.
+- **Matriz de Risco Ambiental (Heatmap)**: Visualização térmica cruzando sistemas de cultivo e toxinas, evidenciando onde ocorrem os picos de contaminação e de demanda de tratamento absoluto.
 
-### 3. Grafico de Concentracao Numerica (Heatmap e Barras)
-Substituindo tabelas longas por correlacao visual de alta densidade:
-- **Visao Geral (Mapa de Calor)**: Um grafico de dispersao (Scatter Chart) em que o tamanho das bolhas representa a intensidade relativa da concentracao de qualquer composto em cada artigo.
-- **Barras de Maxima Concentracao**: Ao selecionar uma variavel especifica (ex: DQO), o grafico plota as barras contendo o valor exato (em mg/L) e permite visualizacao focada comparando trabalhos.
-
-### 4. Base de Dados Detalhada Interativa
-Tabela clean e estilizada contendo todos os dados qualitativos da Revisao Sistematica (Qual e a fonte do residuo, especificacoes do dejeto). Cada linha possui um botao dinamico que direciona o usuario para a busca direta do artigo original no Google Academico.
+### 3. Base de Dados Interativa
+Tabela estruturada contendo todos os dados qualitativos da RSL, acoplada com links gerados dinamicamente para busca direta dos trabalhos no Google Acadêmico.
 
 ---
 
 ## Como Executar o Projeto
 
-Para processar novos dados ou rodar a aplicacao localmente, siga os passos abaixo:
+Para processar novos dados ou rodar a aplicação localmente:
 
 ### Extraindo Novos Dados (Opcional)
-Se o `data.csv` foi atualizado com novas ocorrencias da literatura:
+Se os dados originais sofrerem atualização, basta rodar o motor Python para regerar a base matemática:
 ```bash
 cd scripts
 python process_data.py
 ```
 
-### Inicializando o Servidor de Desenvolvimento
-Apos garantir que as dependencias estao instaladas, inicie o servidor:
+### Inicializando o Servidor Web
+Com os JSONs matemáticos gerados, instale as dependências front-end e inicie a aplicação:
 ```bash
 npm install
 npm run dev
 ```
 
-Acesse localmente atraves do navegador no endereco padrao de desenvolvimento do Next.js.
+Acesse localmente através do navegador no endereço `localhost:3000`.
