@@ -15,9 +15,10 @@ import {
 } from "lucide-react";
 import { useDashboardData } from "../hooks/useDashboardData";
 import { DynamicChart, ChemicalConcentrationChart } from "../components/charts/Charts";
+import { CircularitySankey, SustainabilityRadar, DangerZoneHeatmap } from "../components/charts/PlotlyCharts";
 
 export default function Dashboard() {
-  const { data, loading } = useDashboardData();
+  const { data, circularityData, loading } = useDashboardData();
 
   // Filters state
   const [searchTerm, setSearchTerm] = useState("");
@@ -70,6 +71,16 @@ export default function Dashboard() {
       return acc;
     }, {} as Record<string, number>);
     return Object.entries(counts).map(([name, value]) => ({ name, value })).sort((a, b) => b.value - a.value).slice(0, 5);
+  }, [filteredData]);
+
+  // Chart Data: Waste Source
+  const dataByWasteSource = useMemo(() => {
+    const counts = filteredData.reduce((acc, curr) => {
+      const src = curr.src_cat || "Não Especificado";
+      acc[src] = (acc[src] || 0) + 1;
+      return acc;
+    }, {} as Record<string, number>);
+    return Object.entries(counts).map(([name, value]) => ({ name, value })).sort((a, b) => b.value - a.value);
   }, [filteredData]);
 
   // Chart Data: Chemical Metrics Frequencies
@@ -211,7 +222,7 @@ export default function Dashboard() {
         </div>
 
         {/* Charts Row 2 */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           <DynamicChart 
             title="Top Espécies Cultivadas" 
             subtitle="Espécies mais recorrentes nas análises de dejetos" 
@@ -219,6 +230,14 @@ export default function Dashboard() {
             allowedTypes={['bar', 'pie', 'line']}
             icon={Fish}
             descFormat={(v) => <>Encontramos <strong className="text-black">{v}</strong> estudo(s) para esta espécie.</>}
+          />
+          <DynamicChart 
+            title="Fontes de Resíduo" 
+            subtitle="Origem física dos efluentes mapeados" 
+            data={dataByWasteSource} 
+            allowedTypes={['pie', 'bar', 'radar']}
+            icon={Droplet}
+            descFormat={(v) => <>Temos <strong className="text-black">{v}</strong> menções como origem de resíduo.</>}
           />
           <DynamicChart 
             title="Frequência de Métricas Químicas" 
@@ -233,6 +252,25 @@ export default function Dashboard() {
 
         {/* --- DEEP ANALYTICS PYTHON CHART --- */}
         <ChemicalConcentrationChart data={filteredData} />
+
+        {/* --- ADVANCED CIRCULARITY ANALYTICS (PLOTLY) --- */}
+        {circularityData && (
+          <div className="mt-12 mb-8">
+            <div className="mb-6">
+              <h2 className="text-2xl font-bold tracking-tight border-l-4 border-black pl-3 py-1">Análise de Circularidade e Balanço de Massa</h2>
+              <p className="text-gray-500 mt-2">
+                Simulações multidimensionais baseadas em modelos matemáticos acadêmicos. Todos os dados são extraídos nativamente da revisão de literatura.
+              </p>
+            </div>
+            
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+              <CircularitySankey data={circularityData.sankey} />
+              <SustainabilityRadar data={circularityData.radar} />
+            </div>
+            
+            <DangerZoneHeatmap data={circularityData.heatmap} />
+          </div>
+        )}
 
         {/* Data Table */}
         <div className="bg-white border border-gray-200 rounded-2xl shadow-sm overflow-hidden mt-8">
