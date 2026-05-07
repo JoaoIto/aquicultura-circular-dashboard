@@ -124,7 +124,6 @@ export default function Dashboard() {
             <Activity className="h-6 w-6 text-black" />
             <div>
               <h1 className="text-xl font-bold tracking-tight">Aquicultura Circular</h1>
-              <p className="text-xs text-gray-500 font-medium">Revisão Sistemática por João Ito</p>
             </div>
           </div>
           
