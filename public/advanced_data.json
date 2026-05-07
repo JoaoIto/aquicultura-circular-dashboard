@@ -1,0 +1,309 @@
+[
+  {
+    "autoria": "Belghit et al. (2024)",
+    "titulo": "Aquaculture sludge as feed for black soldier fly: Transfer of chemical and biological contaminants and nutrients",
+    "pais": "Noruega",
+    "sistema": "RAS (Água Doce)",
+    "especie": "Salmão do Atlântico",
+    "fonteResiduo": "Lodo de decantação / filtro",
+    "tipoDejeto": "Lodo Sólido (Sludge)",
+    "materiaOrganicaText": "Proteína Bruta (26–28%); Lipídios (14–18%)",
+    "nutrientesText": "Nitrogênio Total (5–7%); Fósforo",
+    "ionsText": "Cádmio (Cd), Chumbo (Pb), Arsênio, Dioxinas, PCBs",
+    "extractedMetrics": {}
+  },
+  {
+    "autoria": "Stamenković et al. (2021)",
+    "titulo": "Cultivation and Photophysiological Characteristics of Desmids in Moderately Saline Aquaculture Wastewater",
+    "pais": "Suécia e Sérvia",
+    "sistema": "Aquicultura Salobra",
+    "especie": "Zander",
+    "fonteResiduo": "Efluente final dos tanques",
+    "tipoDejeto": "Água residual filtrada",
+    "materiaOrganicaText": "Quotas celulares de Carbono (POC)",
+    "nutrientesText": "Nitrato (96,6 mg/L); Fosfato (1,98 mg/L); Amônio",
+    "ionsText": "Na, Cl, Mg, S, K, Zn, Fe, Cu",
+    "extractedMetrics": {
+      "Nitrato": {
+        "min": 96.6,
+        "max": 96.6,
+        "unit": "mg/L"
+      },
+      "Fosfato": {
+        "min": 1.98,
+        "max": 1.98,
+        "unit": "mg/L"
+      }
+    }
+  },
+  {
+    "autoria": "Tsukuda et al. (2015)",
+    "titulo": "Heterotrophic denitrification of aquaculture effluent using fluidized sand biofilters",
+    "pais": "EUA",
+    "sistema": "RAS (Água Doce)",
+    "especie": "Truta Arco-íris / Salmão",
+    "fonteResiduo": "Efluente do sistema",
+    "tipoDejeto": "Água residual bruta",
+    "materiaOrganicaText": "DQO (129–404 mg/L); DBO5 carbonácea (51–160 mg/L)",
+    "nutrientesText": "Nitrogênio Total, NO3-N, TAN, Fósforo Total (7,08 mg/L)",
+    "ionsText": "Sulfato (9,2–28,6 mg/L)",
+    "extractedMetrics": {
+      "DBO": {
+        "min": 51.0,
+        "max": 160.0,
+        "unit": "mg/L"
+      },
+      "DQO": {
+        "min": 129.0,
+        "max": 404.0,
+        "unit": "mg/L"
+      },
+      "Nitrato": {
+        "min": 7.08,
+        "max": 7.08,
+        "unit": "mg/L"
+      },
+      "Amônia": {
+        "min": 7.08,
+        "max": 7.08,
+        "unit": "mg/L"
+      },
+      "Sulfato": {
+        "min": 9.2,
+        "max": 28.6,
+        "unit": "mg/L"
+      }
+    }
+  },
+  {
+    "autoria": "Mirzaei et al. (2024)",
+    "titulo": "Biodesalination of saline aquaculture wastewater with simultaneous nutrient removal and biomass production using the microalgae Arthrospira and Dunaliella in a circular economy approach",
+    "pais": "Irã",
+    "sistema": "Aquicultura Salina",
+    "especie": "Camarão e Peixes",
+    "fonteResiduo": "Água residual salina",
+    "tipoDejeto": "Efluente líquido",
+    "materiaOrganicaText": "DQO (61,3–268,6 mg/L)",
+    "nutrientesText": "Nitrogênio Total (1,28–6,68 mg/L); Fosfato (0–0,57 mg/L)",
+    "ionsText": "Cloreto, Sulfato (953–2135 mg/L), Cálcio, Dureza",
+    "extractedMetrics": {
+      "DQO": {
+        "min": 61.3,
+        "max": 268.6,
+        "unit": "mg/L"
+      },
+      "Fosfato": {
+        "min": 0.0,
+        "max": 0.57,
+        "unit": "mg/L"
+      },
+      "Sulfato": {
+        "min": 953.0,
+        "max": 2135.0,
+        "unit": "mg/L"
+      }
+    }
+  },
+  {
+    "autoria": "Fernandes et al. (2024)",
+    "titulo": "Sulphate removal by membrane filtration minimizes the risk of hydrogen sulphide formation in fixed bed biofilters",
+    "pais": "Noruega",
+    "sistema": "RAS (Marinho/Salobro)",
+    "especie": "Salmão do Atlântico",
+    "fonteResiduo": "Efluente de biorreator",
+    "tipoDejeto": "Água residual tratada",
+    "materiaOrganicaText": "Demanda Química de Oxigênio Total - TCOD (1,8–34,8 g/reator)",
+    "nutrientesText": "Nitrato (0–28,8 mg/L); Fosfato (1,0–13,4 mg/L)",
+    "ionsText": "Sulfato (6–426 mg/L); Sulfeto de Hidrogênio letal (até 124,5 mg/L)",
+    "extractedMetrics": {
+      "Nitrato": {
+        "min": 0.0,
+        "max": 28.8,
+        "unit": "mg/L"
+      },
+      "Fosfato": {
+        "min": 1.0,
+        "max": 13.4,
+        "unit": "mg/L"
+      },
+      "Sulfato": {
+        "min": 6.0,
+        "max": 426.0,
+        "unit": "mg/L"
+      }
+    }
+  },
+  {
+    "autoria": "O'Neill et al. (2022)",
+    "titulo": "Use of next generation sequencing and bioinformatics for profiling freshwater eukaryotic microalgae in a novel peatland integrated multi-trophic aquaculture (IMTA) system: Case study from the Republic of Ireland",
+    "pais": "Irlanda",
+    "sistema": "IMTA (Turfeiras)",
+    "especie": "Truta e Perca",
+    "fonteResiduo": "Efluente do tanque",
+    "tipoDejeto": "Água residual orgânica",
+    "materiaOrganicaText": "DBO (13,36 mg O2/L)",
+    "nutrientesText": "Amônio (0,10 mg/L); Nitrato (2,65 mg/L); Ortofosfato (0,05)",
+    "ionsText": "Dureza (105,2 mg CaCO3/L); Condutividade (261 µS/cm)",
+    "extractedMetrics": {
+      "Nitrato": {
+        "min": 2.65,
+        "max": 2.65,
+        "unit": "mg/L"
+      },
+      "Amônia": {
+        "min": 0.1,
+        "max": 0.1,
+        "unit": "mg/L"
+      }
+    }
+  },
+  {
+    "autoria": "Sharrer et al. (2007)",
+    "titulo": "Membrane biological reactor treatment of a saline backwash flow from a recirculating aquaculture system",
+    "pais": "EUA",
+    "sistema": "RAS (Intensivo)",
+    "especie": "Salmão / Truta",
+    "fonteResiduo": "Água de Retrolavagem",
+    "tipoDejeto": "Concentrado (Backwash)",
+    "materiaOrganicaText": "Mineralização de particulados",
+    "nutrientesText": "Amônia - TAN (0–25 mg/L); Acúmulo crônico de Nitrato",
+    "ionsText": "Sais acumulados (afetam a nitrificação)",
+    "extractedMetrics": {
+      "Amônia": {
+        "min": 0.0,
+        "max": 25.0,
+        "unit": "mg/L"
+      }
+    }
+  },
+  {
+    "autoria": "Cardoso et al. (2024)",
+    "titulo": "Moving bed biofilm reactor for Pimelodus maculatus reared in RAS: Start-up maturation, bioreactor microbiome and nitrogen removal",
+    "pais": "Brasil",
+    "sistema": "RAS (MBBR)",
+    "especie": "Pintado-amarelo",
+    "fonteResiduo": "Efluente de biorreator",
+    "tipoDejeto": "Água de maturação",
+    "materiaOrganicaText": "Carbono Orgânico Total - TOC ajustado para 10 mg/L",
+    "nutrientesText": "Amônia inicial (1 mg/L); Nitrito; Nitrato (~60,8 mg/L)",
+    "ionsText": "Alcalinidade (~190 mg/L); Salinidade (~0,7‰)",
+    "extractedMetrics": {
+      "Nitrato": {
+        "min": 60.8,
+        "max": 60.8,
+        "unit": "mg/L"
+      },
+      "Amônia": {
+        "min": 1.0,
+        "max": 1.0,
+        "unit": "mg/L"
+      }
+    }
+  },
+  {
+    "autoria": "Gregersen et al. (2021)",
+    "titulo": "Foam fractionation and ozonation in freshwater...",
+    "pais": "Dinamarca",
+    "sistema": "RAS (Água Doce)",
+    "especie": "Truta Arco-íris",
+    "fonteResiduo": "Efluente de fracionador",
+    "tipoDejeto": "Água residual espumada",
+    "materiaOrganicaText": "DBO5 (1,5–6,0 mg/L); DQO Total, Particulada e Dissolvida",
+    "nutrientesText": "Amônio (74–88 µg/L); Nitrito (70–119 µg/L); Nitrato (56 mg/L)",
+    "ionsText": "Peróxido de Hidrogênio (H2O2) residual",
+    "extractedMetrics": {
+      "DBO": {
+        "min": 1.5,
+        "max": 6.0,
+        "unit": "mg/L"
+      },
+      "Nitrato": {
+        "min": 56.0,
+        "max": 56.0,
+        "unit": "mg/L"
+      },
+      "Amônia": {
+        "min": 74.0,
+        "max": 88.0,
+        "unit": "µg/L"
+      }
+    }
+  },
+  {
+    "autoria": "Heldt et al. (2019)",
+    "titulo": "Stable isotopes as a method for analysis of the contribution of different dietary sources in the production of macrobrachium amazonicum",
+    "pais": "Brasil",
+    "sistema": "Viveiros (Cercados)",
+    "especie": "Camarão-da-amazônia",
+    "fonteResiduo": "Sedimento e Água de fundo",
+    "tipoDejeto": "Biofilme e particulados",
+    "materiaOrganicaText": "Acúmulo/Enriquecimento de Carbono trófico",
+    "nutrientesText": "Amônia (0,02 mg/L); Nitrito (0,03 mg/L)",
+    "ionsText": "Alcalinidade (110 mg/L); Dureza (28,6 mg/L)",
+    "extractedMetrics": {
+      "Amônia": {
+        "min": 0.02,
+        "max": 0.02,
+        "unit": "mg/L"
+      }
+    }
+  },
+  {
+    "autoria": "Santorio et al. (2022)",
+    "titulo": "Microalgae-bacterial biomass outperforms PN-anammox biomass for oxygen saving in continuous-flow granular reactors facing extremely low-strength freshwater aquaculture streams",
+    "pais": "Espanha",
+    "sistema": "RAS (Baixa Carga)",
+    "especie": "Truta Arco-íris",
+    "fonteResiduo": "Água de recirculação",
+    "tipoDejeto": "Efluente diluído (Low-strength)",
+    "materiaOrganicaText": "Carbono Orgânico Total - TOC (7,7 mg/L)",
+    "nutrientesText": "Amônia (1,39 mg/L); Remoção de Nitrito (100%)",
+    "ionsText": "",
+    "extractedMetrics": {
+      "Amônia": {
+        "min": 1.39,
+        "max": 1.39,
+        "unit": "mg/L"
+      }
+    }
+  },
+  {
+    "autoria": "Silva et al. (2022/2024)",
+    "titulo": "Photodegradation of oxolinic acid in aquaculture effluents...",
+    "pais": "Portugal",
+    "sistema": "Aquicultura Geral",
+    "especie": "N/A (Testes Químicos)",
+    "fonteResiduo": "Efluente Aquícola",
+    "tipoDejeto": "Matriz aquática contaminada",
+    "materiaOrganicaText": "Foco na taxa de fotodegradação orgânica do poluente",
+    "nutrientesText": "",
+    "ionsText": "Sulfadiazina (LOD 0,03 mg/L); Ácido Oxolínico (0,06 mg/L)",
+    "extractedMetrics": {}
+  },
+  {
+    "autoria": "Imtiazy et al. (2024)",
+    "titulo": "In-reservoir transformation of dissolved organic matter as a function of hydrological flow",
+    "pais": "Canadá",
+    "sistema": "Reservatórios e Riachos",
+    "especie": "",
+    "fonteResiduo": "Água de fluxo (Barragens)",
+    "tipoDejeto": "Carga orgânica dissolvida (DOM)",
+    "materiaOrganicaText": "Carbono Orgânico Dissolvido (DOC); SUVA254; Razão Espectral",
+    "nutrientesText": "Nitrogênio Orgânico Dissolvido (DON)",
+    "ionsText": "",
+    "extractedMetrics": {}
+  },
+  {
+    "autoria": "Lobanov et al. (2023)",
+    "titulo": "Simultaneous biomethane production and nutrient remineralization from aquaculture solids",
+    "pais": "Suécia e Bélgica",
+    "sistema": "RAS (Água Doce)",
+    "especie": "Peixes/Geral",
+    "fonteResiduo": "Lodo da retrolavagem",
+    "tipoDejeto": "Lodo concentrado",
+    "materiaOrganicaText": "Ácidos Graxos Voláteis (VFA) extraídos e convertidos a biometano",
+    "nutrientesText": "Remineralização de N e P no digestato final",
+    "ionsText": "Suplementação com Cloreto de Ferro (FeCl3)",
+    "extractedMetrics": {}
+  }
+]

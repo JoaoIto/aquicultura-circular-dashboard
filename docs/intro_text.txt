@@ -1,0 +1,2825 @@
+INTRODUÇÃO
+A aquicultura ocupa posição estratégica na segurança alimentar e no desenvolvimento socioeconômico de países ao redor do mundo (FAO, 2022). Com o crescimento populacional e a demanda crescente por proteínas de alta qualidade, a produção aquícola expandiu-se significativamente nas últimas décadas (Smith et al., 2021) — acompanhada, contudo, de pressões ambientais sérias. Efluentes ricos em nutrientes e o acúmulo de resíduos orgânicos, quando mal gerenciados, desencadeiam eutrofização de corpos d'água, degradação da qualidade hídrica e proliferação de doenças, ameaçando a viabilidade da própria atividade (Costa & Pereira, 2020; Oliveira et al., 2019).
+Esse quadro tem impulsionado a busca por tecnologias que reduzam o impacto ambiental da produção sem comprometer sua eficiência. Entre as abordagens que ganham espaço, destaca-se a valorização dos próprios subprodutos do cultivo: em vez de descartados, efluentes e resíduos passam a ser reintegrados como insumos no sistema produtivo (Santos & Oliveira, 2021; Silva, 2020). A vantagem não é apenas ambiental — há ganho econômico concreto na transformação de dejetos em bioinsumos de valor agregado (Gomes et al., 2023).
+Bioinsumos derivados de resíduos aquícolas têm demonstrado efeitos positivos na saúde dos organismos cultivados, na qualidade da água e na produtividade dos sistemas. Sua aplicação associa-se a maior taxa de crescimento, melhor conversão alimentar, resistência aumentada a patógenos e menor dependência de antibióticos (Fernandes et al., 2021; Carvalho & Lima, 2023). Estudos recentes apontam resultados promissores com a melhoria da microbiota intestinal de peixes e camarões e com sistemas de bioflocos como suporte à qualidade da água e fonte de alimento suplementar (Pereira & Rocha, 2021; Barbosa et al., 2020).
+Ainda assim, a integração dessas abordagens carece de sistematização. A literatura sobre o uso específico de dejetos e resíduos aquícolas como matéria-prima para bioinsumos direcionados ao próprio setor é fragmentada: faltam protocolos padronizados de produção e aplicação, dados comparativos com bioinsumos comerciais, e avaliações abrangentes de viabilidade técnica, econômica e ambiental em diferentes escalas e espécies (Nunes & Pires, 2022; Sousa & Dias, 2024; Lima & Castro, 2023; Ferreira & Gomes, 2022). Os mecanismos de ação desses insumos em nível molecular e sua 
+interação com o microbioma dos organismos e do ambiente de cultivo também permanecem pouco compreendidos (Vasconcelos et al., 2024).
+Este artigo apresenta uma revisão sistemática de literatura (RSL) sobre a valorização de dejetos e resíduos aquícolas para produção de bioinsumos, analisando o estado do conhecimento e as principais lacunas identificadas. Com base nos achados da RSL, investigamos empiricamente a eficácia de um bioinsumo específico
+,
+  desenvolvido a partir de efluentes de piscicultura
+,
+ sobre a qualidade da água e o desempenho zootécnico de uma espécie de peixe comercialmente relevante. Os resultados indicam redução da carga orgânica nos efluentes, melhoria das condições de cultivo e crescimento superior dos animais, sugerindo uma alternativa viável e ecologicamente fundamentada aos insumos convencionais. O trabalho propõe também um modelo conceitual para sistemas aquícolas integrados, orientado pelos princípios da economia circular.
+METODOLOGIA
+Neste estudo, foram utilizadas duas bases de dados para consulta dos artigos publicados referentes à utilização de Bioinsumos e Resíduos na aquicultura. Apesar do crescimento significativo de fontes de dados bibliográficos e métricas na última década, os bancos de dados Web of Science (WoS) e Scopus continuam sendo as duas principais e mais completas fontes de metadados de publicações e indicadores de impacto, se apresentando como ferramentas essenciais para seleção de periódicos e literatura, o acompanhamento de carreiras individuais, até análises bibliométricas em larga escala e avaliações de pesquisa em todos os níveis (Pranckutė, 2021). 
+A metodologia simplificada para seleção dos artigos pode ser vista no fluxograma abaixo
+:
+Figura 
+1
+- 
+Fluxograma da seleção de documentos para realização da análise bibliométrica
+Fonte: Autor, 2025
+Através da plataforma CAPES foi consultado os documentos na Web of Science (WoS) e na Scopus (DBs), utilizando as palavras chaves "bioimputs
+"
+ 
+"waste" 
+"residues" "effluents" "wastewater" "organic sediment" "organic matter¨ "aquaculture" "fish farming" "fish culture" "aquaculture production" "freshwater" "freshwater aquaculture" "inland aquaculture" e os operadores booleanos “and” “or”. 
+Na primeira base de dados, WoS, foram encontrados 276 documentos que foram submetidos a um novo filtro para garantir que fossem selecionados apenas artigos científicos. Após utilização dos filtros “artigos” e “pesquisa em todos os campos”, restaram 205 documentos. Foram excluídos 32 artigos de procedimento, 20 artigos de acesso antecipado e 19 artigos de revisão. Na Scopus foram encontrados 299 documentos, utilizando as palavras chaves supracitadas. 
+O filtro utilizado nessa base de dados foram “artigos” e “busca dentro de título do artigo, resumo e palavras-chave com o objetivo de selecionar apenas os trabalhos avaliados por crivo científico mais rigoroso. Foram excluídas 33 análises, 27 artigos de conferência, 13 capítulos de livros e 1 livro, restando 250 artigos. 
+Os dados dos 455 artigos foram exportados no formato Bib Tex e em seguida submetidos ao programa computacional R para gerar um conjunto de dados único. Utilizando o Biblioshiny no pacote Bibliometrix R, o conjunto de dados foi rodado e realizou-se uma nova filtragem manual, em que as metodologias de todos os artigos foram lidas para excluir aqueles que, embora tenham sido aplicados na aquicultura sobre, não estavam relacionados à utilização de bioinsumos e resíduos. Dentre os artigos excluídos estavam aqueles utilizando as palavras chaves, porém em que os estudos foram feitos em outros sistemas de produção como na avicultura, suinocultura, bovinocultura e linhas de pesquisa, ou seja, que não estão ligados à aquicultura. 
+Após essa última filtragem, restaram 159 artigos da Scopus e 89 artigos da WoS, totalizando 248 artigos realacionados ao tema. Esses documentos foram novamente selecionados nas bases de dados, escolhidos pelo título de cada um, e exportados novamente na forma de Bib TeX, e repetindo a análise no R para retirar os documentos duplicados. Foram excluídos 57 artigos duplicados, gerando uma nova base de dados com 191 artigos. O programa não reconheceu alguns artigos como duplicados e um novo filtro manual foi feito, dentro do programa R, excluindo os artigos com o mesmo DOI (Identificador de Objeto Digital), e restaram 153 artigos para realização da análise bibliométrica.
+RESULTADOS
+Quadro 
+1
+- 
+Caracterização de Dejetos, Resíduos e Parâmetros Multivariáveis em Sistemas Aquícolas
+Autoria (Ano)
+Título do Trabalho
+País
+Revista
+Sistema de Cultivo
+Espécie Principal
+Fonte do Resíduo
+Tipo de Dejeto
+Fração Sólida (%) / Conc. Sólidos
+Fração Dissolvida (%) / Conc. Solutos
+Quantidade Estimada / Concentração
+Físico-Químicos Básicos (pH, T, OD, Alcalinidade)
+Matéria Orgânica e Carbono (DBO, DQO, TOC)
+Nutrientes Detalhados (N, P e compostos)
+Íons, Metais e Poluentes
+Biológicos e Específicos
+Belghit et al. (2024)
+Aquaculture sludge as feed for black soldier fly: Transfer of chemical and biological contaminants and nutrients
+Noruega
+Waste Management
+RAS (Água Doce)
+Salmão do Atlântico
+Lodo de decantação / filtro
+Lodo Sólido (Sludge)
+MS: 29,4 a 58,0% do lodo
+N/A (Foco na retenção do filtro)
+~500.000 ton (MS) anuais na Noruega
+ 
+Proteína Bruta (26–28%); Lipídios (14–18%)
+Nitrogênio Total (5–7%); Fósforo
+Cádmio (Cd), Chumbo (Pb), Arsênio, Dioxinas, PCBs
+Bioacumulação e transferência trófica na Mosca Soldado-Negra.
+Stamenković et al. (2021)
+Cultivation and Photophysiological Characteristics of Desmids in Moderately Saline Aquaculture 
+Wastewater
+Suécia e Sérvia
+Journal of Phycology
+Aquicultura Salobra
+Zander
+Efluente final dos tanques
+Água residual filtrada
+N/A (Removido pré-filtração)
+Predominância de sais e NO3
+NO3: 96,6 mg/L; PO4: 1,98 mg/L
+ 
+Quotas celulares de Carbono (POC)
+Nitrato (96,6 mg/L); Fosfato (1,98 mg/L); Amônio
+Na, Cl, Mg, S, K, Zn, Fe, Cu
+Rendimento quântico e Fotofisiologia de algas desmídias.
+Tsukuda et al. (2015)
+Heterotrophic denitrification of aquaculture effluent using fluidized sand biofilters
+EUA
+Aquacultural Engineering
+RAS (Água Doce)
+Truta Arco-íris / Salmão
+Efluente do sistema
+Água residual bruta
+SST: 51 a 183 mg/L
+TN dissolvido predominante
+TN: 14,1–17,5 mg/L; COD: 129–404 mg/L
+Alcalinidade (314–325 mg/L CaCO3)
+DQO (129–404 mg/L); DBO5 carbonácea (51–160 mg/L)
+Nitrogênio Total, NO3-N, TAN, Fósforo Total (7,08 mg/L)
+Sulfato (9,2–28,6 mg/L)
+Desempenho de consórcios bacterianos (Biofilme).
+Mirzaei et al. (2024)
+Biodesalination of saline aquaculture wastewater with simultaneous nutrient removal and biomass production using the microalgae Arthrospira and Dunaliella in a circular economy approach
+Irã
+Desalination
+Aquicultura Salina
+Camarão e Peixes
+Água residual salina
+Efluente líquido
+ 
+TDS: 13.000 a 21.000 mg/L
+DQO: 61–268 mg/L
+pH (8,13–9,40); Condutividade EC (19–31 mS/cm)
+DQO (61,3–268,6 mg/L)
+Nitrogênio Total (1,28–6,68 mg/L); Fosfato (0–0,57 mg/L)
+Cloreto, Sulfato (953–2135 mg/L), Cálcio, Dureza
+Crescimento consorciado de Arthrospira e Dunaliella.
+Fernandes et al. (2024)
+Sulphate removal by membrane filtration minimizes the risk of hydrogen sulphide formation in fixed bed biofilters
+Noruega
+Aquacultural Engineering
+RAS (Marinho/Salobro)
+Salmão do Atlântico
+Efluente de biorreator
+Água residual tratada
+Baixa turbidez pós-membrana
+Altas concentrações de Sulfato
+SO4: 6,0–426 mg/L
+ORP < 0 mV; OD < 1 mg/L
+Demanda Química de Oxigênio Total - TCOD (1,8–34,8 g/reator)
+Nitrato (0–28,8 mg/L); Fosfato (1,0–13,4 mg/L)
+Sulfato (6–426 mg/L); Sulfeto de Hidrogênio letal (até 124,5 mg/L)
+Formação letal de H2S em biofiltros.
+O'Neill et al. (2022)
+Use of next generation sequencing and bioinformatics for profiling freshwater eukaryotic microalgae in a novel peatland integrated multi-trophic aquaculture (IMTA) system: Case study from the Republic of Ireland
+Irlanda
+Sci. of the Total Environ.
+IMTA (Turfeiras)
+Truta e Perca
+Efluente do tanque
+Água residual orgânica
+SST: 38,46 mg/L
+SD (Dissolvidos): 167,7 mg/L
+DBO: 13,36 mg/L
+Temp (12,8 °C); pH (7,77); OD (7,26 mg/L)
+DBO (13,36 mg O2/L)
+Amônio (0,10 mg/L); Nitrato (2,65 mg/L); Ortofosfato (0,05)
+Dureza (105,2 mg CaCO3/L); Condutividade (261 µS/cm)
+Perfilamento por Sequenciamento de Nova Geração (NGS) de microalgas.
+Sharrer et al. (2007)
+Membrane biological reactor treatment of a saline backwash flow from a recirculating aquaculture system
+EUA
+Aquacultural Engineering
+RAS (Intensivo)
+Salmão / Truta
+Água de Retrolavagem
+Concentrado (Backwash)
+Remoção massiva (>99,8%); filtrado < 1,0 mg/L
+Acúmulo de nitrato no filtrado
+NO3: picos de até 95,5 mg/L
+Salinidade (0 a 32 ppt testados)
+Mineralização de particulados
+Amônia - TAN (0–25 mg/L); Acúmulo crônico de Nitrato
+Sais acumulados (afetam a nitrificação)
+Coliformes Totais (8074 cfu) e Bactérias Heterotróficas.
+Cardoso et al. (2024)
+Moving bed biofilm reactor for Pimelodus maculatus reared in RAS: Start-up maturation, bioreactor microbiome and nitrogen removal
+Brasil
+Water Biology and Security
+RAS (MBBR)
+Pintado-amarelo
+Efluente de biorreator
+Água de maturação
+SST e SSV monitorados gravimetricamente
+Acúmulo de nitrogênio dissolvido
+Nitrato atingiu ~60,8 mg/L
+Temp (24–29 °C); pH (~8,7); OD (~7,2 mg/L)
+Carbono Orgânico Total - TOC ajustado para 10 mg/L
+Amônia inicial (1 mg/L); Nitrito; Nitrato (~60,8 mg/L)
+Alcalinidade (~190 mg/L); Salinidade (~0,7‰)
+Microbioma metagenômico (Nitrospira).
+Gregersen et al. (2021)
+Foam fractionation and ozonation in freshwater...
+Dinamarca
+Aquacultural Engineering
+RAS (Água Doce)
+Truta Arco-íris
+Efluente de fracionador
+Água residual espumada
+43% da DQO total e 86% da DBO5
+57% da DQO e 14% da DBO5
+DQO: 37,6 mg/L; DBO5: 6,09 mg/L
+Transmitância UV (51–75%); Turbidez (1,4–7,0 NTU)
+DBO5 (1,5–6,0 mg/L); DQO Total, Particulada e Dissolvida
+Amônio (74–88 µg/L); Nitrito (70–119 µg/L); Nitrato (56 mg/L)
+Peróxido de Hidrogênio (H2O2) residual
+Carga microbiana avaliada por contagem Bactiquant.
+Heldt et al. (2019)
+Stable isotopes as a method for analysis of the contribution of different dietary sources in the production of macrobrachium amazonicum
+Brasil
+Lat. Am. J. Aquatic Research
+Viveiros (Cercados)
+Camarão-da-amazônia
+Sedimento e Água de fundo
+Biofilme e particulados
+Matéria precipitada no fundo
+Nutrientes ciclados na água
+ 
+Temp (27–28 °C); pH (7,6–8,0); OD (5,7–7,3 mg/L)
+Acúmulo/Enriquecimento de Carbono trófico
+Amônia (0,02 mg/L); Nitrito (0,03 mg/L)
+Alcalinidade (110 mg/L); Dureza (28,6 mg/L)
+Assinatura de Isótopos Estáveis (δ13C e δ15N) na teia alimentar.
+Santorio et al. (2022)
+Microalgae-bacterial biomass outperforms PN-anammox biomass for oxygen saving in continuous-flow granular reactors facing extremely low-strength freshwater aquaculture streams
+Espanha
+J. Environ. Chem. Eng.
+RAS (Baixa Carga)
+Truta Arco-íris
+Água de recirculação
+Efluente diluído (Low-strength)
+Baixa concentração (Efluente muito diluído)
+Predominância amoniacal diluída
+Remoção de 81% de Amônia
+Temp (17–26 °C); pH (5,1–6,4); OD (2,9–9,6 mg/L)
+Carbono Orgânico Total - TOC (7,7 mg/L)
+Amônia (1,39 mg/L); Remoção de Nitrito (100%)
+ 
+Dinâmica de Lodo Granular aeróbio.
+Silva et al. (2022/2024)
+Photodegradation of oxolinic acid in aquaculture effluents...
+Portugal
+Chemosphere
+Aquicultura Geral
+N/A (Testes Químicos)
+Efluente Aquícola
+Matriz aquática contaminada
+SST medido no protocolo
+Compostos dissolvidos no fluxo
+ 
+pH; Salinidade; Condutividade elétrica
+Foco na taxa de fotodegradação orgânica do poluente
+ 
+Sulfadiazina (LOD 0,03 mg/L); Ácido Oxolínico (0,06 mg/L)
+Mitigação de atividade antibacteriana.
+Imtiazy et al. (2024)
+In-reservoir transformation of dissolved organic matter as a function of hydrological flow
+Canadá
+J. of Environ. Management
+Reservatórios e Riachos
+ 
+Água de fluxo (Barragens)
+Carga orgânica dissolvida (DOM)
+ 
+Concentrações de DOC e DON
+Razão SR ~0,59
+ 
+Carbono Orgânico Dissolvido (DOC); SUVA254; Razão Espectral
+Nitrogênio Orgânico Dissolvido (DON)
+ 
+Transformação biogeoquímica microbiana/fotolítica.
+Lobanov et al. (2023)
+Simultaneous biomethane production and nutrient remineralization from aquaculture solids
+Suécia e Bélgica
+Aquacultural Engineering
+RAS (Água Doce)
+Peixes/Geral
+Lodo da retrolavagem
+Lodo concentrado
+Sólidos Totais e Voláteis digestíveis
+Fração remineralizada líquida
+Est. global: 1,1 mi ton N
+pH (regulado artificialmente na fase de ácido)
+Ácidos Graxos Voláteis (VFA) extraídos e convertidos a biometano
+Remineralização de N e P no digestato final
+Suplementação com Cloreto de Ferro (FeCl3)
+Tolerância da metanogênese ao choque de sulfatos.
+Fonte:
+ Elaborado pela autora (2026)
+A 
+Quadro
+ 1 sistematiza a caracterização de dejetos, resíduos e parâmetros multivariáveis em sistemas aquícolas, evidenciando que a pesquisa do setor avançou para além da mensuração convencional de qualidade da água, incorporando ecotoxicologia, metagenômica e valorização de coprodutos.
+No que diz respeito às cargas nutricionais, orgânicas e à dinâmica de sólidos, a composição dos efluentes varia conforme o sistema e a salinidade. Em sistemas de recirculação de água doce (RAS), o manejo concentra-se nas altas concentrações de Sólidos Suspensos Totais (SST) e Demanda Química de Oxigênio (DQO), que requerem biofiltros heterotróficos eficientes para a remoção de nitrogênio e fósforo (Tsukuda et al., 2015). Em ambientes salobros e marinhos, águas residuais moderadamente salinas tendem a acumular nitrato e perfis iônicos complexos, funcionando como meio de cultivo para algas adaptadas a altas concentrações de nutrientes inorgânicos (Stamenković et al., 2021). Fluxos de retrolavagem de filtros (
+backwash
+), por sua vez, apresentam picos elevados de nitrato e alta retenção biológica, demandando tecnologias como reatores biológicos de membrana (MBR) para controle de sólidos e carga bacteriana (Sharrer et al., 2007).
+A 
+Quadro
+ registra também preocupação crescente com a toxicidade química. Em biorreatores marinhos fechados, a concentração de sulfatos pode, em condições anóxicas, converter-se em sulfeto de hidrogênio (H₂S), comprometendo a fauna e os biofiltros (Fernandes et al., 2024). No âmbito dos micropoluentes, efluentes aquícolas abrigam resíduos de antibióticos — como sulfadiazina e ácido oxolínico — cuja atividade antibacteriana residual requer técnicas de fotodegradação avançada antes do descarte (Silva et al., 2022/2024).
+Do ponto de vista das ferramentas biológicas, os estudos catalogados adotam metodologias de alta precisão para caracterizar as comunidades microbianas nos sistemas de cultivo. O sequenciamento metagenômico confirmou que bactérias do gênero 
+Nitrospira
+ são as principais responsáveis pela remoção de nitrogênio dissolvido em biofiltros de leito móvel (MBBR) para peixes nativos (Cardoso et al., 2024). Em sistemas integrados de aquicultura multitrófica (IMTA) em turfeiras, o Sequenciamento de Nova Geração (NGS) permitiu traçar o perfil de microalgas eucarióticas e da microbiota em função de variações físico-químicas (O'Neill et al., 2022). Em viveiros abertos, o rastreamento por isótopos estáveis de carbono e nitrogênio (δ¹³C e δ¹⁵N) documentou o aproveitamento do biofilme bentônico pelo camarão ao longo da teia alimentar (Heldt et al., 2019).
+Ainda
+, aponta tendência consolidada de valorização de resíduos como insumos. Lodos de fazendas de salmão, ricos em proteína bruta, lipídios e nitrogênio, são avaliados como substrato para produção de farinha de larva de mosca-soldado-negra, embora a bioacumulação de metais pesados — cádmio, chumbo e arsênio — represente entrave sanitário relevante (Belghit et al., 2024). Outras rotas incluem a digestão anaeróbia de lodos para conversão em biometano via 
+ácidos graxos voláteis (VFA) (Lobanov et al., 2023) e a biodessalinização consorciada ao cultivo de microalgas para recuperação de água e geração de biomassa de interesse (Mirzaei et al., 2024).
+Se 
+o
+ 
+Quadro
+ 1 centrou-se na caracterização físico-química e microbiológica dos efluentes aquícolas, 
+o
+ 
+Quadro 
+2 amplia consideravelmente o escopo analítico, incorporando variáveis que vão do desempenho zootécnico e biomarcadores endócrinos ao estresse oxidativo, perfil nutricional e pegada ambiental dos sistemas de cultivo. Essa expansão reflete uma mudança de perspectiva nos estudos revisados: o efluente deixa de ser tratado apenas como problema de gestão hídrica e passa a ser examinado em sua relação com a saúde dos organismos cultivados, com a dinâmica trófica dos ambientes receptores e com os ciclos de vida dos insumos utilizados na produção. Os 18 estudos sistematizados na 
+Quadro
+ 2 abrangem sistemas e espécies distintas — de RAS de água doce e marinha a viveiros extensivos, sistemas integrados aquicultura-agricultura e ecossistemas lacustres —, reunindo dados produzidos no Brasil, Noruega, China, Egito, Irã, Itália, Suécia, Chile, Canadá e Estados Unidos, o que confere à análise uma dimensão comparativa relevante para a compreensão dos padrões e das especificidades regionais na gestão de resíduos aquícolas.
+Quadro 
+2
+ - 
+Caracterização de Dejetos, Águas Residuais e Matriz Completa de Variáveis Aquícolas
+Autoria (Ano)
+Título do Trabalho
+País
+Revista
+Sist. de Cultivo
+Espécie Principal
+Fonte do Resíduo
+Tipo de Dejeto
+Fração Sólida / Conc.
+Fração Dissolvida / Conc.
+Quantidade / Concentração
+Físico-Químicos
+Matéria Orgânica e Carbono
+Nutrientes (N, P)
+Íons e Metais
+Biológicos e Microbiologia
+Desempenho Zootécnico, Biometria e Sobrevivência
+Biomarcadores Endócrinos, Reprod. e Histológicos
+Estresse Oxidativo e Defesa Enzimática
+Perfil Nutricional, Bioquímico e Digestibilidade
+Pegada Ambiental e Ciclo de Vida (LCA)
+Assinaturas Isotópicas (Ecologia Trófica)
+Parâmetros Hidrológicos e Sedimentos
+Vijayan et al. (2024)
+Utilization of sustainable agri-waste watermelon rind for fishmeal in Labeo rohita diets: Effects on nutritional indices, hemato-biochemical properties, histoar
+chitechtural traits, amino acid and fatty acid profiles
+Índia
+Aquaculture Reports
+Cultivo em Tanques
+Labeo rohita
+Ração / Água
+Matéria dietética residual
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SR (85-100%); SGR (0.31-0.52%); Ganho de Peso (3.8-8.3g); FCR (1.37-2.61); PER (1.09-2.10)
+ 
+ 
+Aminoácidos (Alanina, Arginina); Ácidos Graxos
+ 
+ 
+ 
+Al Eissa et al. (2022)
+Effects of feed formula and farming system on the environmental performance of shrimp production chain from a life cycle perspective
+EUA
+J. of Industrial Ecology
+Viveiros (Extensivos/Intensivos)
+Camarão
+Processos da fazenda
+Emissões gerais
+ 
+ 
+Base: 1000 kg colhidos
+ 
+ 
+ 
+ 
+ 
+Produção baseada na colheita (1000 kg / Unidade Funcional)
+ 
+ 
+ 
+GWP (4025-11992 kg CO
+₂
+eq); TAP (12.9-48.1 kg SO
+₂
+eq); FEP (-11.08 a 6.24 kg P eq)
+ 
+ 
+Heldt et al. (2019)
+Stable isotopes as a method for analysis of the contribution of 
+different dietary sources in the production of macrobrachium amazonicum
+Brasil
+Lat. Am. J. Aquatic Research
+Cercados (Viveiros)
+Camarão-da-amazônia
+Fundo / Sedimento
+Biofilme bentônico
+Matéria precipitada
+Nutrientes ciclados
+ 
+T (27-28°C); pH (7.6-8.0)
+Enriquecimento de Carbono no sistema
+Amônia (0.02 mg/L); Nitrito (0.0
+3 mg/L)
+Alcalinidade (110 mg/L)
+Teia alimentar (micro-organismos)
+FCR otimizada pelo ganho de biomassa via 
+alimento vivo
+ 
+ 
+ 
+ 
+Isótopos Estáveis de Carbono (δ¹³C) e 
+Nitrogênio (δ¹⁵N) revelando 16-32% da contribuição dietética
+ 
+Souza et al. (2019)
+Grape pomace flour alleviates Pseudomonas aeruginosa-induced hepatic oxidative stress in grass carp by improving antioxidant defense
+Brasil
+Microbial Pathogenesis
+Tanques
+Carpa-capim
+Ração / Água
+Suplemento dietético
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Infecção por P. aeruginosa
+ 
+ 
+ACAP (Capacidade Antioxidante); Tiol Não-proteico (NPSH); ROS; NOx
+Composição da farinha: Resveratrol, Ácido Gálico, Quercetina
+ 
+ 
+ 
+Barra et al. (2021)
+Endocrine Disruptor Impacts on Fish From Chile: The Influence of Wastewaters
+Chile
+Frontiers in Endocrinology
+Ecossistemas Lóticos/Costeiros
+Peixes Nativos
+Efluente de Celulose e Esgoto
+Água residual mista
+ 
+Solutos complexos
+ 
+ 
+ 
+ 
+Metais, Agrotóxicos
+Ecotoxicidade geral
+ 
+Expressão gênica ovariana/hepática (VTG, Era); 17β-estradiol; Índice Gonadossomático (GSI); Disrupção em oócitos
+Estresse celular (HSP)
+ 
+ 
+ 
+ 
+Kimera et al. (2024)
+Maximization of brackish water productivity for the sustainable production of striped catfish (Pangasianodon hypophthalmus) and 
+grain sorghum (Sorghum bicolor (L.) 
+Moench) cultivated under an integrated aquaculture–agriculture system
+Egito
+Environ. Sci. Pollut. Res.
+Sistema Integrado (IAAS)
+Bagre / Sorgo
+Água de cultivo
+Efluente para fertirrigação
+ 
+Sais solúveis
+ 
+Salinidade testada (5000 a 15000 ppm)
+ 
+Amônia; Nitrito; Nitrato (60.1 mg/L)
+Cloretos e Sais limitantes
+Resposta ao Fitorremedio
+Altura da planta (72-130 cm); Diâmetro do caule; Área foliar; SPAD
+ 
+ 
+NDF, ADF, Lignina (ADL), Celulose, Proteína Bruta (CP) e Gordura (CF)
+ 
+ 
+ 
+Wang et al. (2022)
+Enrichment of polystyrene microplastics induces histological damage, oxidative stress, Keap1-Nrf2 signaling 
+pathway-related gene expression in loach juveniles (Paramisgurnus dabryanus)
+China
+Ecotoxicol. Environ. Safety
+Aquicultura
+Tilápia / Peixes
+Contaminantes da água
+Exposição a micropoluentes
+ 
+Químicos dissolvidos
+Exposições em μg/L
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Expressão de Nrf2, Keap1, Catalase (CAT), GSH-PX e SOD
+ 
+ 
+ 
+ 
+Bartek et al. (2021)
+Life cycle assessment of fish oil substitute produced by microalgae using food waste
+Suécia
+Sustainable Prod. Consump.
+Reatores Heterotróficos
+Microalgas / Peixes
+Lodo de aquicultura
+Ácidos Graxos Voláteis (VFA)
+Digestato Sólido
+VFA separados
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+GWP (kg CO
+₂
+ eq); Depleção de Ozônio (SOD); Radiação (IR); Acidificação (TA); Eutrofização (FE/ME); Ecotoxicidade
+ 
+ 
+Adams et al. (2019)
+Diatom community responses to long-term multiple stressors at Lake Gusinoye, Siberia
+Reino Unido
+Geo: Geography and Env.
+Ecossistemas Lacustres
+Diatomáceas
+Sedimento
+Histórico de Poluição
+Acúmulo no leito
+ 
+ 
+ 
+ 
+ 
+Fator de Enriquecimento (Cu, Zn, Pb)
+Comunidades indicadoras
+ 
+ 
+ 
+ 
+ 
+ 
+Taxas de acumulação de massa de Carbono (CMAR); Taxa de Sedimentação (SAR); Partículas Carbonáceas (SCP)
+Zarantoniello et al. (2023)
+Growth and Welfare Status of Giant Freshwater Prawn (Macrobrachium rosenbergii) 
+Post-Larvae Reared in Aquaponic Systems and Fed Diets including Enriched Black Soldier Fly (Hermetia illucens) Prepupae Meal
+Itália
+Animals
+Sistemas Fechados
+Peixes
+Farinhas e ingredientes
+Resíduo metabólico
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Crescimento avaliado
+ 
+ 
+Perfil de PUFA (Σn3 = 25.15%), SFA, MUFA, α-tocoferol, β-caroteno, 
+Zeaxantina
+ 
+ 
+ 
+Mirzaei et al. (2024)
+Biodesalination of saline aquaculture wastewater with simultaneous nutrient removal and biomas
+s production using the microalgae Arthrospira and Dunaliella in a circular economy approach
+Irã
+Desalination
+Aquicultura Salina
+Camarão e Peixes
+Água salina
+Líquido bruto
+TDS: 13.000 a 21.000 mg/L
+Nutrientes e sais elevados
+DQO: 61-268 mg/L
+pH (8.1-9.4); Condutividade EC
+DQO (61-268 mg/L)
+N Total (1.2-6.6 mg/L); Fosfato
+Sulfato (até 2135 mg/L), Dureza, Cloreto
+Crescimento consorciado de Arthrospira
+ 
+ 
+ 
+Composição elementar (% de massa) da biomassa algal antes e depois da dessa
+linização (EDX)
+ 
+ 
+ 
+Stamenkovic et al. (2021)
+Cultivation and Photophysiological Characteristics of Desmids in Moderately Saline Aquaculture Wastewater
+Suécia
+J. of Phycology
+Aquicultura Salobra
+Zander
+Efluente de tanques
+Água residual filtrada
+Removidos previamente
+Predominância NO
+₃
+NO
+₃
+: 96.6 mg/L
+ 
+Quotas Celulares de Carbono (POC)
+Nitrato (96.6 mg/L); Fosfato
+Na, Cl, Mg, S, K, Microelementos
+Fisiologia de Desmídias
+Taxa máx. de crescimento (0.27 a 0.29 d
+⁻
+¹); Tempo mínimo de duplicação (2.4 a 2.6 dias)
+ 
+Rendimento Quântico Máximo (Fv/Fm) e Eficiência Fotossintética
+ 
+ 
+ 
+ 
+Belghit et al. (2024)
+Aquaculture sludge as feed for black soldier fly: Transfer of chemical and biological contaminants and nutrients
+Noruega
+Waste Management
+RAS (Água Doce)
+Salmão
+Lodo de decantação
+Lodo Sólido (Sludge)
+MS: 29.4 a 58.0%
+ 
+~500.000 ton anuais
+ 
+ 
+Nitrogênio Total (5-7%); Fósforo
+Cádmio (Cd), Chumbo (Pb), Arsênio
+Bioacumulação larval na Mosca Soldado-Negra
+ 
+ 
+ 
+Proteína Bruta (26-28%); Lipídios (14-18%); Perfil de PUFA, MUFA e N-3/N-6 (EPA/DHA)
+ 
+ 
+ 
+Cardoso et al. (2024)
+Moving bed biofilm reactor for Pimelodus maculatus reared in RAS: Start-up maturation, bioreactor microbiome and 
+nitrogen removal
+Brasil
+Water Biology and Sec.
+RAS (MBBR)
+Pintado
+Efluente de biorreator
+Água de maturação
+SST e SSV
+Acúmulo de N dissolvido
+Nitrato atingiu ~60.8 mg/L
+Temp (24-29°C); pH (8.7); OD
+Carbono Orgânico Total
+Amônia; Nitrito; Nitrato
+Alcalinidade (~190 mg/L)
+Microbioma metagenômico (Nitrospira)
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fernandes et al. (2024)
+Sulphate removal by membrane filtration minimizes the risk of hydrogen sulphide formation in fixed bed biofilters
+Noruega
+Aquacultural Engineering
+RAS (Marinho)
+Salmão
+Efluente de biorreator
+Água residual tratada
+Baixa turbidez
+Sulfato alto
+SO
+₄
+: 6 a 426 mg/L
+ORP < 0 mV; OD < 1 mg/L
+TCOD (1.8-34.8 g/reator)
+Nitrato (0-28.8 mg/L); Fosfato
+Sulfato; Gás Letal Sulfeto de Hidrogênio (H
+₂
+S)
+Risco biológico
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Tsukuda et al. (2015)
+Heterotrophic denitrification of aquaculture effluent using fluidized sand biofilters
+EUA
+Aquacultural Engineering
+RAS (Água Doce)
+Truta / Salmão
+Efluente do sistema
+Água residual bruta
+SST: 51 a 183 mg/L
+TN dissolvido predominante
+COD: 129-404 mg/L
+Alcalinidade (314-325 mg/L)
+DQO; DBO
+₅
+ (51-160 mg/L)
+TN (14.1-17.5 mg/L); NO
+₃
+-N; TAN
+Sulfato
+Desempenho de consórcio desnitrificante
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Sharrer et al. (2007)
+Membrane biological reactor treatment of a saline backwash flow from a recirculating aquaculture system
+EUA
+Aquacultural Engineering
+RAS
+Salmão / Truta
+Água de Retrolavagem
+Concentrado (Backwash)
+Remoção (>99.8%); filtrado <1.0
+Alto pico de N
+NO
+₃
+: até 95.5 mg/L
+Salinidade testada (0 a 32 ppt)
+Mineralização de particulados
+Amônia Total; Acúmulo crônico de Nitrato
+Sais acumulados que afetam nitrificação
+Coliformes Totais; Heterotróficas
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Imtiazy et al. (2024)
+In-reservoir transformation of dissolved organic matter as a function of hydrological flow
+Canadá
+J. Environ. Management
+Reservatórios (Intersecção Aquícola)
+ 
+Água de fluxo (Barragens)
+Carga orgânica dissolvida (DOM)
+ 
+Concentrações de DOC e DON
+Razão SR ~0.59
+ 
+Carbono Orgânico Dissolvido (DOC); SUVA254
+Nitrogênio Orgânico Dissolvido (DON)
+ 
+Transformação biogeoquímica / Fotolítica
+ 
+ 
+ 
+ 
+ 
+ 
+Tempo de residência da água (WRT); Fluxo hidrológico
+Fonte: Elaborado pela Autora (2026)
+A 
+Quadro
+ 2 amplia o escopo analítico da revisão ao reunir 18 estudos que tratam os efluentes e resíduos aquícolas não como subprodutos a serem descartados, mas como matrizes biológicas e químicas passíveis de caracterização aprofundada e reaproveitamento. Os dados sistematizados abrangem sistemas e espécies distintas — de RAS de água doce e marinha a viveiros extensivos, sistemas integrados aquicultura-agricultura e ecossistemas lacustres —, com produções científicas oriundas do Brasil, Noruega, China, Egito, Irã, Itália, Suécia, Chile, Canadá e Estados Unidos.
+Um dos eixos centrais da 
+Quadro
+ diz respeito ao microbioma dos biorreatores e à sua relação com a qualidade dos efluentes. A maturação de reatores de leito móvel (MBBR) em sistemas RAS não se reduz à queda progressiva das concentrações de amônia: trata-se de um processo de sucessão ecológica. O sequenciamento metagenômico de efluentes de 
+Pimelodus maculatus
+ confirmou que o tratamento eficiente do nitrogênio dissolvido depende do estabelecimento de 
+Candidatus Nitrospira defluvii
+ como bactéria dominante no biofilme, responsável por evitar picos letais de compostos nitrogenados (Cardoso et al., 2024). Em sistemas de salinidade variável, biofilmes previamente expostos a choques osmóticos demonstraram capacidade de manter a oxidação de amônia mesmo diante de elevações abruptas de salinidade, fenômeno interpretado como uma forma de memória adaptativa da comunidade nitrificante (Navada et al., 2020). Em efluentes extremamente diluídos, consórcios de microalgas e bactérias em grânulos mostraram desempenho superior aos consórcios convencionais, reduzindo a demanda por aeração mecânica (Santorio et al., 2022).
+A caracterização físico-química dos efluentes revela desafios que variam conforme o sistema e a salinidade. Em RAS de água doce, as concentrações de SST, DQO e frações carbonáceas exigem biofiltros heterotróficos eficientes para a desnitrificação (Tsukuda et al., 2015). Em sistemas marinhos, o acúmulo de sulfatos representa risco biológico grave: em condições anóxicas, a conversão para sulfeto de hidrogênio (H₂S) pode intoxicar os organismos cultivados e comprometer os biofiltros, sendo a filtração por membrana uma das alternativas investigadas para sua contenção (Fernandes et al., 2024). Já os fluxos de retrolavagem de filtros (
+backwash
+) concentram picos elevados de nitrato e alta carga bacteriana, demandando tecnologias como reatores biológicos de membrana (MBR) para seu tratamento (Sharrer et al., 2007). Em efluentes de aquicultura salina, a biodessalinização consorciada ao cultivo de 
+Arthrospira
+ e 
+Dunaliella
+ demonstrou capacidade simultânea de remoção de nutrientes, redução de sólidos dissolvidos e produção de biomassa microalgal, configurando uma rota de valorização alinhada aos princípios da economia circular (Mirzaei et al., 2024).
+A valorização do lodo como matéria-prima para biorrefinarias constitui outro eixo de destaque. Quando submetido à digestão anaeróbia, o lodo proveniente de retrolavagem de RAS é hidrolisado em ácidos graxos voláteis (VFA), que sustentam a produção de biometano com pureza entre 60% e 80%, desde que a toxicidade dos sulfatos marinhos seja neutralizada com cloreto de 
+ferro (Lobanov et al., 2023). Esses mesmos VFAs podem alimentar biorreatores para o cultivo heterotrófico de microalgas como 
+Crypthecodinium cohnii
+, que sintetizam ácido docosahexaenoico (DHA) em volumes expressivos, oferecendo um substituto sustentável ao óleo de peixe selvagem na formulação de rações (Bartek et al., 2021). A Avaliação de Ciclo de Vida (LCA) aplicada a essa rota confirmou redução da pegada de carbono em comparação aos insumos convencionais. Em paralelo, lodos de fazendas de salmão ricos em proteína bruta e lipídios foram avaliados como substrato para produção de farinha de larva de mosca-soldado-negra, embora a bioacumulação de cádmio, chumbo e arsênio represente entrave sanitário que ainda limita a escala dessa aplicação (Belghit et al., 2024).
+No âmbito da fitorremediação, a 
+Quadro
+ registra organismos com tolerância fisiológica notável a efluentes de alta concentração. Desmídias cultivadas em águas salobras ricas em nitrato demonstraram recuperação rápida da eficiência fotossintética após choques em efluentes concentrados, com tempo de duplicação celular de 2,4 dias e ajuste das quotas celulares internas de carbono (Stamenković et al., 2021). A lentilha d'água (
+Lemna
+) mostrou-se eficiente na extração de nitrogênio total e fósforo, convertendo os nutrientes absorvidos em biomassa proteica colhível (Paolacci et al., 2022). No campo da nanotecnologia, matrizes de nanoperóxido de cálcio ancorado em carvão ativado (P-nCaO₂-AC) foram desenvolvidas para captura contínua de fosfato em colunas de adsorção; após saturação, a matriz é aplicada diretamente como fertilizante, promovendo crescimento vegetal mensurável sem uso de insumos químicos comerciais (Vijuksungsith et al., 2023).
+A 
+Quadro
+ incorpora ainda variáveis relacionadas à saúde dos organismos cultivados e à qualidade do produto final. A substituição parcial de farinha de peixe por resíduos agroindustriais — como o pó da casca de melancia — na dieta de 
+Labeo rohita
+ promoveu aumento da área de superfície das vilosidades intestinais e melhorou a digestibilidade sem alterar negativamente o perfil de aminoácidos ou causar danos ao hepatopâncreas (Vijayan et al., 2024). O uso de farinha de larva de mosca-soldado-negra suplementada com microalgas em dietas para 
+Macrobrachium rosenbergii
+ resultou em transferência eficiente de ácidos graxos poli-insaturados (PUFA), β-caroteno e α-tocoferol para os tecidos dos organismos, reforçando o valor nutricional do produto para consumo humano (Zarantoniello et al., 2023). No plano dos biomarcadores, a exposição de peixes a efluentes de celulose e esgoto em ecossistemas costeiros chilenos evidenciou disrupção endócrina mensurável — alterações na expressão de vitelogenina, no índice gonadossomático e na estrutura dos oócitos —, associada à presença de metais pesados e agrotóxicos (Barra et al., 2021). A exposição a microplásticos, por sua vez, ativou a via de sinalização Keap1-Nrf2 em juvenis de 
+Paramisgurnus dabryanus
+, com expressão alterada de enzimas antioxidantes como CAT, GSH-PX e SOD (Wang et al., 2022).
+As dimensões climáticas e hidrológicas também se fazem presentes. Em reservatórios, o tempo de residência da água e o regime de fluxo hidrológico modulam a transformação da matéria 
+orgânica dissolvida (DOM), com implicações diretas para a qualidade dos efluentes que chegam aos sistemas de cultivo a jusante (Imtiazy et al., 2024). A instabilidade climática compromete a previsibilidade biológica de sistemas abertos como os IMTA em turfeiras, reduzindo a confiabilidade da fitorremediação como estratégia de longo prazo (O'Neill et al., 2022). Já a análise isotópica por δ¹³C e δ¹⁵N em viveiros de 
+Macrobrachium amazonicum
+ quantificou que entre 16% e 32% da dieta do camarão provém do biofilme bentônico, documentando o aproveitamento espontâneo de recursos orgânicos sedimentados na teia alimentar (Heldt et al., 2019).
+Ainda
+, a dimensão da pegada ambiental é tratada por dois estudos de ciclo de vida (LCA). A produção de camarão em viveiros extensivos e intensivos apresentou potencial de aquecimento global entre 4.025 e 11.992 kg CO₂eq por tonelada colhida, com variação expressiva conforme a fórmula de ração e o sistema adotado (Al Eissa et al., 2022). A produção de substituto ao óleo de peixe a partir de microalgas heterotróficas alimentadas com VFA de lodo aquícola demonstrou perfil ambiental superior ao insumo convencional nos indicadores de acidificação, eutrofização e ecotoxicidade (Bartek et al., 2021). Em conjunto, esses dados reforçam que a caracterização dos efluentes e resíduos aquícolas extrapola a gestão hídrica: ela mapeia o metabolismo dos sistemas de produção e aponta rotas concretas para sua reconfiguração nos termos da bioeconomia circular.
+Já a Quadro
+ 3 desloca o foco para as respostas tecnológicas e metodológicas desenvolvidas para tratar, valorizar ou reutilizar esses subprodutos. Os 17 estudos reunidos abrangem desde sistemas de tratamento de alta engenharia, como reatores biológicos de membrana (MBR), biofiltros de leito móvel (MBBR) e fotorreatores solares com nanopartículas, até rotas de valorização como a fitorremediação, a bioconversão por insetos, a digestão anaeróbia e a biodessalinização por microalgas. Essa transição  do diagnóstico à intervenção  é precisamente o que estrutura a lógica acumulativa da revisão: compreender a natureza dos resíduos, como feito nas 
+Quadro
+s anteriores, é condição para avaliar com rigor a pertinência, a eficiência e os limites das tecnologias que os tomam como matéria-prima.
+Quadro 
+3
+ - 
+Matriz Completa de Tecnologias, Métodos de Tratamento e Valorização de Dejetos Aquícolas
+Autoria (Ano)
+Título do Trabalho
+País
+Revista
+Categoria Principal
+Tecnologia ou Método
+Descrição do Processo
+Sistema Aquícola
+Parâmetros Operacionais (Fluxo, HRT, Doses, Escala)
+Eficiência de Remoção (Nutrientes, Sólidos e Orgânicos)
+Micropoluentes, Toxicidade e Íons (Remoção/Acúmulo)
+Dados Biológicos e Microbiológicos (Bactérias, Comunidades)
+Subprodutos, Valor Nutricional e Zootecnia
+Métricas Ambientais, Energéticas e Modelagem
+Sharrer et al. (2007)
+Membrane biological reactor treatment of a saline backwash flow from a recirculating aquaculture system
+EUA
+Aquacultural Engineering
+Tratamento
+Reator Biológico de Membrana (MBR)
+Filtração do fluxo concentrado da retrolavagem de filtros.
+RAS (Salmão e Truta)
+Salinidade testada: 0, 8, 16 e 32 ppt.
+Remoção >99,8% de SST (filtrado < 1,0 mg/L); Amônia: 0-25 mg/L no afluente.
+Acúmulo crônico e perigoso de Nitrato (picos de 95,5 mg/L).
+Coliformes Totais (8074 cfu/100 mL); Remoção de Heterotróficas >99,9%.
+ 
+ 
+Tsukuda et al. (2015)
+Heterotrophic denitrification of aquaculture effluent using fluidized sand biofilters
+EUA
+Aquacultural Engineering
+Tratamento
+Biofiltros de Areia Fluidizada
+Desnitrificação heterotrófica utilizando areia como mídia.
+RAS (Água Doce)
+Tempo de Retenção Hidráulica (HRT): ~15 min.
+Remoção eficiente de TN (14-17,5 mg/L) e DBO5 carbonácea (51-160 mg/L).
+Sulfato afluente (9,2-28,6 mg/L).
+Eficiência da comunidade bacteriana fixada no biofilme.
+ 
+Geração e consumo de Alcalinidade (314-325 mg/L CaCO3).
+Davidson et al. (2019)
+Integrating activated sludge membrane biological reactors with freshwater RAS: Preliminary evaluation of water use, water quality, and rainbow trout Oncorhynchus mykiss performance
+EUA
+Aquacultural Engineering
+Tratamento
+Lodo Ativado + MBR
+Filtração submersa por membrana do lodo de cultivo.
+RAS com MBR
+Taxa de renovação de água controlada (Flushing rate).
+Água super limpa (SST < 1,0 mg/L); Amônia Total (TAN) ~0,93 mg/L.
+Acúmulo e monitoramento de metais dissolvidos (ANCOVA).
+ 
+Desempenho produtivo avaliado via sobrevivência do O. mykiss.
+Limpeza frequente por incrustação biológica (Fouling).
+Gregersen et al. (2021)
+Foam fractionation and ozonation in freshwater recirculation...
+Dinamarca
+Aquacultural Engineering
+Tratamento
+Fracionamento de Espuma + Ozônio
+Uso de skimmer de proteína com injeção de O3 para limpar efluente.
+RAS (Água Doce)
+Transmitância UV (UVT): 51 a 75%; Turbidez (1,4-7,0 NTU).
+Remoção: 43% da DQO Total e 86% da DBO5 (fração particulada).
+Resíduos de Peróxido de Hidrogênio - H2O2 (0,08 a 0,84 k-1).
+Contagem microbiana severa via Bactiquant (17.110-77.011 BQV).
+ 
+Redução da carga exigida dos biofiltros sequenciais.
+Fernandes et al. (2024)
+Sulphate removal by membrane filtration minimizes the risk of hydrogen sulphide formation in fixed bed biofilters
+Noruega
+Aquacultural Engineering
+Tratamento
+Filtração por Membrana
+Bloqueio de sulfatos antes de entrar em biofiltros de leito fixo.
+RAS (Marinho/Salobro)
+Condições anóxicas: ORP < 0 mV; OD < 1 mg/L.
+Redução da Demanda Química de Oxigênio (TCOD: 1,8 a 34,8 g/reator).
+Elimina a formação do gás letal Sulfeto de Hidrogênio - H2S (até 124,5 mg/L).
+Previne o colapso e intoxicação do biofilme bacteriano.
+ 
+Altos custos operacionais (OPEX) atrelados à pressão das membranas.
+Santorio et al. (2022)
+Microalgae-bacterial biomass outperforms PN-anammox biomass for oxygen saving in continuous-flow granular reactors facing extremely low-strength freshwater aquaculture streams
+Espanha
+J. Environ. Chem. Eng.
+Tratamento
+Reator Granular de Fluxo Contínuo (CFGR)
+Lodo granular para efluentes de extrema baixa carga.
+RAS (Baixa Carga)
+HRT ultra-curto (14 a 86 min); OD elevado (7,2 a 9,4 mg O2/L).
+Remoção: 81% da Amônia (Infl. 1,39 mg/L) e 100% do Nitrito.
+ 
+Consórcio Microalga-Bactéria estabilizado (Lodo Granular Aeróbio).
+ 
+Tempo de maturação limitante (start-up demorou 55 dias).
+Cardoso et al. (2024)
+Moving bed biofilm reactor for Pimelodus maculatus reared in RAS: Start-up maturation, bioreactor microbiome and nitrogen removal
+Brasil
+Water Biology and Security
+Tratamento
+Biofiltro de Leito Móvel (MBBR)
+Biofiltro com mídias plásticas móveis em maturação.
+RAS (Pintado)
+Carbono ajustado (TOC 10 mg/L) no start-up; Temp (24-29°C).
+Foco na conversão do Nitrogênio (Amônia 1,0 mg/L oxidada a Nitrato).
+Picos de amônia letal controlados (Aclimatação).
+Metagenômica: dominância de Nitrospira (23% da comunidade).
+ 
+ 
+Navada et al. (2020)
+A salty start: Brackish water start-up as a microbial management strategy...
+Noruega
+Sci. of the Total Environ.
+Tratamento / Operacional
+Start-up em Água Salobra
+Inoculação inicial e aclimatação protetiva ao choque osmótico.
+RAS (Salinidade Variável)
+Aumentos graduais de Salinidade (1, 2, 6 e 15 ppt por dia).
+Taxa Máxima de Oxidação de Amônia (AORmax) monitorada.
+Picos tóxicos transitórios de Nitrito gerados pelo estresse do sal.
+Índices Alpha-diversity (Riqueza de OTUs: 116 em água doce vs 64 salgada).
+ 
+ 
+Silva et al. (2024)
+A solar flow photo-reactor for antibiotic removal from aquaculture effluents using 
+TiO2/carbon quantum dots
+Portugal
+Chemosphere
+Tratamento
+Fotorreator Solar com Nanopartículas
+Fotocatálise de fluxo contínuo usando compostos (TiO2/CQDs).
+Efluentes Aquícolas
+Radiação solar natural; Avaliado em PBS e SSS (matriz salina).
+Degradação da carga orgânica ativa ligada ao medicamento.
+Remoção profunda de Sulfadiazina e Ácido Oxolínico (Limites: LOD 0,03 mg/L).
+Inibição e eliminação da Atividade Antibacteriana (Resistência Antimicrobiana).
+ 
+Desafios de engenharia no escalonamento (scale-up) do design solar.
+Vijuksungsith et al. (2023)
+Removal and reuse of phosphorus from aquaculture water using activated carbon-based CaO2 nanoparticles
+Tailândia
+Environ. Technology & In.
+Tratamento
+Adsorção em Coluna (Nanoperóxido nCaO2-AC)
+Adsorção físico-química de leito fixo para tratar efluentes.
+Viveiros
+Vazão (5 a 15 mL/min); Concentração (50 a 100 mg/L PO4).
+Foco em remoção contínua (Adsorção de 47 a 569 mg totais de Fosfato).
+ 
+ 
+ 
+Modelagem Matemática: Parâmetros das equações de Thomas, Adams-Bohart e Yoon-Nelson (q_e até 11,38 mg/g).
+Pham et al. (2021)
+Implementation of a constructed wetland for the sustainable treatment of inland...
+Vietnã
+J. of Environ. Management
+Tratamento Ecológico
+Wetlands Construídos
+Fitometabolismo passivo através de áreas de transição alagadas.
+Viveiros de Camarão
+ 
+Retenção orgânica particulada, ciclagem de N e P.
+ 
+Polimento para contenção da incidência do patógeno Vibrio sp.
+ 
+Exigência alta de área física para implantação (uso de terras).
+Paolacci et al. (2022)
+Wastewater valorisation in an integrated multitroph
+ic aquaculture system; assessing nutrient removal and biomass production by duckweed species
+Irlanda
+Environmental Pollution
+Valorização / Descarte
+Fitorremediação (Lemna)
+Aproveitamento de N e P via plantas flutuantes 
+(Lentilha d'água).
+IMTA (Multitrófico)
+Superfície total de fitorremediação: 12.800 m².
+Remoção avaliada Entrada-Saída (TN: 0,98 mg/L; 
+TP: 0,11 mg/L).
+ 
+ 
+Biomassa produzida contendo >20% de 
+Proteína Bruta.
+Substituição econômica de ração; Balanço 
+de Carga Nutricional.
+O'Neill et al. (2022)
+Use of next generation sequencing and bioinformatics for profiling freshwater eukaryotic microalgae in a novel peatland integrated multi-trophic aquaculture (IMTA) system: Case study from the Republic of Ireland
+Irlanda
+Sci. of the Total Environ.
+Valorização / Descarte
+IMTA em Turfeiras (Peatland)
+Mitigação da carga de tanques direcionada para pântanos.
+IMTA (Turfeiras)
+Condutividade: 261 µS/cm; Dureza: 105 mg CaCO3/L.
+Carga monitorada: DBO (13,36 mg/L); Sólidos Suspensos (38,46 mg/L).
+Monitoramento de Fosfatos (0,05 mg/L) e Nitratos.
+Perfil genético via Sequenciamento de Nova Geração (NGS) de Microalgas Eucarióticas.
+ 
+Vulnerabilidade a variações climáticas em sistemas abertos.
+Wu et al. (2022)
+Bioextractive aquaculture as an alternative nutrient management strategy for water resource recovery facilities
+EUA
+Water Research
+Valorização
+Aquicultura Bioextrativa (Macroalgas)
+Cultivo de Kelp acoplado às descargas para contenção costeira.
+Bioextração
+Absorção contínua (Alcalinidade: 181 mg CaCO3/L).
+Carga retida: DBO5 (13,9 mg/L); SST (9,94 mg/L); TN (9,26 mg/L); TP (1,21 mg/L).
+ 
+ 
+Geração de biomassa algácea para hidrocoloides.
+Prevenção da eutrofização natural.
+Mirzaei et al. (2024)
+Biodesalination of saline aquaculture wastewater with simultaneous nutrient removal and biomass production using the microalgae Arthrospira and Dunaliella in a circular economy approach
+Irã
+Desalination
+Valorização
+Biodessalinização por Microalgas
+Cultivo de algas extremófilas para purificar o efluente e gerar pó.
+Aquicultura Salina
+Efluente bruto super salino (TDS: 13.000 a 21.000 mg/L).
+Retirada de N Total (1,28 a 6,68 mg/L) e DQO (61 a 268 mg/L).
+Sais removidos (Sulfato: 953-2135 mg/L; Cloreto; Dureza Total).
+Cultivo biológico de Arthrospira e Dunaliella.
+Composição elementar (% de massa) testada via espectroscopia (EDX).
+ 
+Belghit et al. (2024)
+Aquaculture sludge as feed for black soldier fly: Transfer of chemical and biological contaminants and nutrients
+Noruega
+Waste Management
+Valorização
+Bioconversão por Insetos
+Uso de lodo de fezes de salmão como alimento para larvas de mosca.
+RAS (Lodo Sólido)
+Aplicação em massa (~500.000 toneladas de matéria seca anuais).
+Assimilação de N (5-7%) e Fósforo diretamente na biomassa da larva.
+Cuidado com bioacumulação de metais: Cádmio, Chumbo (Pb) e Arsênio.
+Avaliação da transferência de toxinas na Mosca Soldado-Negra.
+Proteína Bruta (26-28%); Lipídios (14-18%); Perfil de PUFA, N-3 (EPA/DHA).
+Restrições regulatórias severas para adoção da farinha.
+Lobanov et al. (2023)
+Simultaneous biomethane production and nutrient remineralization from aquaculture solids
+Suécia
+Aquacultural Engineering
+Valorização
+Digestão Anaeróbia
+Processamento de lodo desidratado em reatores anaeróbicos de 2 estágios.
+RAS (Lodo Sólido)
+pH controlado; adição de Cloreto de Ferro (FeCl3) no reator.
+Conversão de Ácidos Graxos Voláteis (VFA). Remineralização do Digestato.
+Intoxicação bacteriana via Sulfatos em alta escala mitigada.
+Aclimatação e resistência da comunidade metanogênica.
+Geração de gás Biometano (CH4) para fins industriais.
+Gargalo econômico (só é viável se houver escala volumétrica gigante).
+Fonte: Elaborado pela autora (2026)
+A 
+Quadro
+ 3 reúne 17 estudos organizados em torno de duas grandes orientações: o tratamento dos efluentes para controle da qualidade da água e a valorização dos resíduos como matéria-prima para novos produtos. Essa distinção, embora analiticamente útil, não é estanque, pois vários estudos transitam entre as duas categorias, o que reflete a própria lógica da bioeconomia circular que orienta a pesquisa aquícola contemporânea.
+No campo dos tratamentos físico-químicos avançados, os Reatores Biológicos de Membrana (MBR) consolidam-se como referência para sistemas de recirculação de alta densidade. Combinados com lodo ativado, alcançam remoção superior a 99,8% de Sólidos Suspensos Totais, restituindo ao sistema uma água de alta pureza (Sharrer et al., 2007; Davidson et al., 2019). O custo dessa eficiência, contudo, é operacional: incrustações biológicas (
+fouling
+) e elevado consumo energético associado à pressão das membranas representam gargalos que limitam a viabilidade econômica em larga escala. Em sistemas marinhos, essas membranas assumem função adicional de biossegurança, barrando a entrada de sulfatos nos biofiltros de leito fixo em condições anóxicas e prevenindo a formação de sulfeto de hidrogênio (H₂S), composto que pode atingir concentrações letais de 124,5 mg/L e comprometer tanto os organismos cultivados quanto a comunidade microbiana dos biorreatores (Fernandes et al., 2024). O fracionamento de espuma conjugado com ozônio constitui outra abordagem físico-química relevante: ao remover 86% da DBO₅ e desinfetar a coluna d'água, alivia a carga orgânica sobre os sistemas biológicos subsequentes, reduzindo a demanda de aeração e o risco de colapso microbiológico (Gregersen et al., 2021).
+O tratamento biológico baseado na engenharia do microbioma representa um dos eixos mais dinâmicos da 
+Quadro
+. Biofiltros de areia fluidizada mantêm desempenho consistente na desnitrificação heterotrófica, com remoção eficiente de nitrogênio total e fração carbonácea, desde que a disponibilidade de substrato orgânico proveniente da hidrólise das fezes seja mantida (Tsukuda et al., 2015). Os Reatores de Biofilme de Leito Móvel (MBBR) avançam nessa lógica ao permitir o controle mais preciso da sucessão ecológica bacteriana: ao ajustar a relação carbono-nitrogênio para 10:1, induziu-se a dominância de 
+Candidatus Nitrospira defluvii
+ em 23% do biofilme, garantindo a oxidação de picos letais de amônia em menos de 30 dias de maturação (Cardoso et al., 2024). Em efluentes extremamente diluídos, onde os grânulos convencionais de PN-anammox perdem atividade, Reatores Granulares de Fluxo Contínuo (CFGR) com consórcios simbióticos de microalgas e bactérias demonstraram superioridade, removendo amônia e convertendo 100% do nitrito com menor demanda de aeração mecânica (Santorio et al., 2022). O manejo da salinidade nos biorreatores revelou outro fenômeno de interesse: a exposição gradual de bactérias de água doce a incrementos controlados de salinidade funciona como condicionamento osmótico, preservando a taxa de oxidação de amônia e evitando o colapso da comunidade nitrificante diante de elevações abruptas de sal no sistema produtivo (Navada et al., 2020).
+No tratamento de micropoluentes, a 
+Quadro
+ documenta avanços que ultrapassam os métodos convencionais de filtração. Fotorreatores solares de fluxo contínuo com nanopartículas de dióxido de titânio acopladas a pontos quânticos de carbono (TiO₂/CQDs) demonstraram degradação completa de sulfadiazina e ácido oxolínico até seus limites de detecção (0,03 mg/L), eliminando a atividade antibacteriana residual e interrompendo a cadeia de resistência antimicrobiana (AMR) no efluente (Silva et al., 2024). Como alternativa à cloração, cujos subprodutos apresentam potencial carcinogênico, a inativação fotodinâmica (PDI) com porfirinas ativadas por luz LED branca reduziu coliformes em mais de 3,0 log₁₀ em 60 minutos, com baixo impacto ambiental (Bartolomeu et al., 2021). Na remoção de fósforo, colunas de adsorção com nanoperóxido de cálcio ancorado em carvão ativado (nCaO₂-AC) operam continuamente na captura de fosfato; após saturação, a matriz é aplicada como fertilizante de liberação lenta, promovendo crescimento vegetal mensurável e fechando o ciclo do nutriente sem uso de insumos químicos externos (Vijuksungsith et al., 2023).
+As estratégias de fitorremediação e integração multitrófica consolidam a baixa demanda operacional como vantagem competitiva. Wetlands construídos atuam na retenção de carga orgânica particulada e na redução ativa de patógenos como 
+Vibrio
+ sp. em viveiros de camarão (Pham et al., 2021). Sistemas IMTA em turfeiras direcionam as descargas de tanques para zonas úmidas naturais monitoradas por Sequenciamento de Nova Geração (NGS), com remoção mensurável de DBO e sólidos suspensos, embora a vulnerabilidade a variações climáticas em sistemas abertos represente risco à estabilidade biológica de longo prazo (O'Neill et al., 2022). A lentilha d'água (
+Lemna
+ sp.) extrai nitrogênio e fósforo dissolvidos em escala expressiva, com estimativas de até 1,7 toneladas de nitrogênio removidas por ciclo, convertendo os nutrientes absorvidos em biomassa com mais de 20% de proteína bruta, passível de reaproveitamento como ingrediente de ração (Paolacci et al., 2022). O cultivo de macroalgas (
+Kelp
+) acoplado a descargas costeiras demonstrou absorção contínua de nitrogênio, fósforo e matéria orgânica dissolvida, gerando biomassa rica em hidrocoloides e prevenindo a eutrofização dos corpos receptores (Wu et al., 2022).
+Na valorização dos resíduos sólidos, três rotas se destacam pela complexidade dos processos e pelos paradoxos que impõem. A biodessalinização por microalgas extremófilas, 
+Arthrospira
+ e 
+Dunaliella
+, introduzidas diretamente em efluentes super salinos com TDS entre 13.000 e 21.000 mg/L, promove simultaneamente a remoção de nitrogênio, DQO, sulfatos e cloretos, enquanto gera biomassa de composição elementar documentada por espectroscopia (Mirzaei et al., 2024). A digestão anaeróbia de lodo desidratado em reatores de dois estágios converte ácidos graxos voláteis (VFA) em biometano de alta pureza, entre 60% e 80%, desde que a toxicidade bacteriana induzida pelos sulfatos marinhos seja neutralizada com adição de cloreto de ferro, condição que limita a viabilidade econômica a operações de escala volumétrica expressiva (Lobanov et al., 2023). Esses mesmos VFAs, quando utilizados como substrato em 
+biorreatores heterotróficos para cultivo de microalgas como 
+Crypthecodinium cohnii
+, sustentam a síntese de ácido docosahexaenoico (DHA) em volumes que permitem substituir o óleo de peixe selvagem na formulação de rações, e a Análise de Ciclo de Vida (LCA) confirmou redução do Potencial de Aquecimento Global (GWP) associado a essa rota em comparação aos insumos convencionais (Bartek et al., 2021). A bioconversão entomológica transforma lodo de salmão em farinha com 26 a 28% de proteína bruta e perfil lipídico rico em PUFA, EPA e DHA por meio das larvas da mosca-soldado-negra; a bioacumulação de cádmio, chumbo e arsênio com fatores superiores a 1, no entanto, colide com as legislações sanitárias vigentes, impedindo a reintrodução direta dessa farinha na cadeia alimentar de animais de corte (Belghit et al., 2024).
+Em conjunto, os estudos da 
+Quadro
+ 3 demonstram que o manejo de efluentes aquícolas consolidou-se como disciplina de bioengenharia de precisão. As tecnologias documentadas não operam de forma isolada: o ajuste estequiométrico que estabiliza o biofiltro, a nanotecnologia que destrói resíduos de antibióticos e a fermentação do lodo que alivia a pressão sobre os estoques pesqueiros oceânicos compõem um encadeamento sistêmico cujos efeitos só se tornam visíveis quando analisados em perspectiva de ciclo de vida. O desafio que persiste é o escalonamento dessas soluções, técnico, econômico e regulatório, para além das condições controladas dos estudos aqui reunidos.
+As tecnologias sistematizadas na 
+Quadro
+ 3 operam predominantemente sobre o efluente como problema a ser resolvido
+,
+ filtrado, desinfetado, estabilizado. A 
+Quadro
+ 4 desloca essa perspectiva: os 14 estudos reunidos partem do resíduo como ponto de origem de uma cadeia produtiva, mapeando os organismos, processos e produtos que emergem dessa transformação. Biometano, farinha de inseto, biomassa microalgal, biofilme bentônico, macroalgas costeiras, pepino-do-mar e sorgo forrageiro figuram como coprodutos documentados, cada um com sua rota de conversão, seus parâmetros operacionais e seus limites técnicos, econômicos ou regulatórios. O que a 
+Quadro
+ evidencia, em conjunto, é que a valorização de dejetos aquícolas já não é hipótese de pesquisa: é um campo de aplicação em consolidação, atravessado por tensões reais entre viabilidade industrial, segurança sanitária e legislação vigente.
+Quadro 
+4
+ - 
+Matriz Completa de Transformação e Valorização de Dejetos Aquícolas em Coprodutos Úteis
+Autoria (Ano)
+Título do Trabalho
+País
+Revista
+Coproduto ou Organismo Cultivado
+Tecnologia / Processo de Transformação
+Matéria-prima (Resíduo Utilizado)
+Aplicação Final / Setor
+Características do Afluente Inicial (C:N, VFA, Sólidos)
+Parâmetros Operacionais de Bioconversão (Escala, T, Salinidade)
+Biometria e Rendimento Físico do Coproduto (Crescimento)
+Composição Nutricional e Bioquímica (PB, Lipídios, Isótopos)
+Eficiência de Remoção (Biorremediação)
+Segurança, Economia e Avaliação de Ciclo de Vida (LCA)
+Lobanov et al. (2023)
+Simultaneous biomethane production and nutrient remineralization from aquaculture solids
+Suécia e Bélgica
+Aquacultural Engineering
+Biometano (Gás Metano CH
+₄
+) e Digestato mineral
+Digestão Anaeróbia sequencial de duplo estágio
+Lodo concentrado extraído de retrolavagem de filtro (RAS)
+Cogeração interna de energia e Fertilizante agrário
+Rico em Ácidos Graxos Voláteis (VFA) em acúmulo temporário
+pH regulado sinteticamente; Dose de suplementação de Ferro (FeCl
+₃
+ a 1000 mg/L)
+Geração robusta de 0.1 a 0.4 NL CH
+₄
+ / g VS (alcançando 57–86% do potencial total)
+Produção de gás com altíssima pureza entre 60% e 80% de CH
+₄
+Conversão maciça de VFA particulado
+Viabilidade de escala industrial dependente; Bactérias tornam-se tolerantes à alta toxicidade de sulfatos marinhos.
+Belghit et al. (2024)
+Aquaculture sludge as feed for black soldier fly: Transfer of chemical and biological contaminants and nutrients
+Noruega
+Waste Management
+Larvas da Mosca Soldado-Negra (Hermetia illucens)
+Bioconversão Entomológica
+Lodo sólido estrito (fezes ricas e ração de Salmão)
+Produção nobre de Ingrediente animal (Aquafeeds)
+Matéria Seca de 29,4 a 58,0%; Nitrogênio total de 5 a 7% da massa
+Projetado para mitigar o gargalo logístico de ~500.000 ton de MS da Noruega
+ 
+Proteína Bruta (26-28%) e Lipídios (14-18%) na base seca; Elevado nível de PUFA, EPA/DHA
+Absorção dos lixiviados de N e P via predação direta
+Acúmulo perigoso de toxinas; Fator de Bioacumulação (BAF) > 1 para Cádmio (Cd) e Chumbo (Pb) barra legislação sanitária europeia.
+Bartek et al. (2021)
+Life cycle assessment of fish oil substitute produced by microalgae using food waste
+Suécia e Alemanha
+Sustainable Prod. and Consumption
+Óleo puro de Microalgas (Crypthecodinium cohnii)
+Fermentação Escura (DF) acoplada a Cultivo Heterotrófico
+Lodo hidrolisado (Ácidos graxos)
+Substituto orgânico para Óleo de Anchova Peruana
+Extração isolada da fase líquida de VFA a partir do lodo decantado
+Escala-modelo processando 240 ton de biomassa residual interligado a turbinas térmicas
+Sistema calculando produtividade virtual da planta focada na extração de 1.0 Ton
+Fração lipídica absurdamente rica em Ácido Docosahexaenoico (DHA)
+Previne descarte cego de energia remanescente latente das moléculas
+Estudo integral em LCA: Avaliações quantitativas de Potencial de Aquecimento Global, Eutrofização, Uso da Terra e preservação severa da biodiversidade oceânica.
+Paolacci et al. (2022)
+Wastewater valorisation in an integrated multitrophic aquaculture system; assessing nutrient removal and biomass production by duckweed species
+Irlanda
+Environmental Pollution
+Biomassa vegetal Flutuante (Lentilha-d'água / Lemna)
+Fitorremediação Multitrófica Integrada (IMTA)
+Efluente enriquecido corrente de matriz continental mista
+Substituto verde para farinhas vegetais terrestres (soja) na alimentação
+Carga nitrogenada impulsionada majoritariamente por amônio (base metabólica predileta das plantas)
+Operação dimensionada para enormes canais de cultivo totalizando área de 12.800 m²
+Produtividade acelerada alcançando 247.424 gramas diárias (Massa Seca) de cobertura celular
+Atinge de 20 a 25% de teor de Proteína (estimativa prospectada à suplementação em ~40%)
+Remoção líquida ativa avaliada Entrada-Saída em: Nitrogênio (0,98 mg/L) e Fósforo (0,11 mg/L)
+Avalizado como mecanismo de barreira que transforma a mitigação ecológica compulsória numa fonte direta de lucros limpos diários.
+Wu et al. (2022)
+Bioextractive aquaculture as an alternative nutrient 
+management strategy for water resource recovery facilities
+EUA
+Water Research
+Macroalgas Costeiras / Kelp (Saccharina e Gracilaria)
+Aquicultura Bioextrativa Marítima (Offshore)
+Pluma difusa de descargas 
+costeiras (WRRF)
+Insumo direto para Produção de Biogás, Hidrocoloides ou 
+Consumo Humano
+Efluente mirado para cumprimento de limites 
+ambientais federais (3 mg-N/L)
+Ocupação de cordas suspensas marinhas em leitos dimension
+ados para cobrir 5,4 hectares
+Equivalência direta em crescimento 
+biológico para suprimir a compra de plantas de desnitrificação
+ 
+Interceptação em rede de cargas residuais brutas: 
+DBO5 (13,9 mg/L) e Nitrogênio/Fósforo Totais
+Avaliação TEA revela net revenue de $0,72/m³ tratado se vendido 
+como alimento vegetal (Sea Vegetables). Redução efetiva do Impacto GWP e FEP ecotoxicológico.
+Wang et al. (2024)
+Increasing fish production in recirculating aquaculture system by integrating a biofloc-worm reactor for protein recovery
+China
+Water Research
+Biomassa de Verme Aquático (Tubificidae / Oligochaeta)
+Reator Biológico Inovador Biofloco-Verme (BWR)
+Flocos microbianos decantados suspensos da piscicultura
+Fornecimento hiper-palatável e de captura contínua usado como ração predatória viva
+Esgoto repleto de Total Suspended Solids (TSS), suplementado via amido em ajuste estrito C:N de 20:1
+Acoplamento volumétrico fracionado em reatores paralelos; Suprimento de oxigenação sob 0,132 m³/L/h
+Recuperação semanal massiva controlando indiretamente o lodo indesejado, permitindo substituição direta na taxa digestiva (NUE)
+Alta conversão orgânica somática retida inteiramente no corpo do Verme.
+Níveis tóxicos neutralizados: Nitrito controlado em <0.28 mg/L e asfixia de amônia limitada.
+Dispensa os elevadíssimos custos logísticos e financeiros da secagem contínua cobrados pela recuperação algal ou bacteriana.
+Mirzaei et al. (2024)
+Biodesalination of saline aquaculture wastewater with simultaneous nutrient removal and 
+biomass production using the microalgae Arthrospira and Dunaliella in a circular economy approach
+Irã
+Desalination
+Biomassa Extrema de Microalgas (Arthrospira e Dunaliella)
+Biodessalinização Fototrófica Celular
+Efluente bruto oriundo de viveiros halinos
+Nutracêutico, pigmentos estéticos e pó enriquecido
+TDS esmagador entre 13.000 e 21.000 mg/L; Altas contaminações refratárias 
+de Cloretos
+Culturas testadas sob pH alcalino extremado e forte estresse de radiação e condutividade
+Aumento e aglutinação gravimétrica dos pós testados diretamente em mg/L 
+após passagem pelos fotorreatores
+Espectroscopia (EDX) identificando precisamente as fatias vitais de % de minerais e carbono absorvido
+Forte decréscimo estagnante na DQO (198 a 268 mg/L); Extrativismo de Sulfatos brutos (até 
+2135 mg/L)
+Microalgas demonstram bloqueio fisiológico blindando sua matriz celular interna contra envenenamento químico 
+direto via metais perigosos presentes na bacia.
+Kimera et al. (2024)
+Maximization of brackish water productivity for the sustainable production of striped catfish (Pangasianodon hypophthalmus) and grain sorghum (Sorghum bicolor (L.) 
+Moench) cultivated under an integrated aquaculture–agriculture system
+Egito
+Environ. Science and Pollution Research
+Biomassa Forrageira de Sorgo (Sorghum bicolor)
+Sistema Integrado Agrícola / Fertirrigação de Solo (IAAS)
+Esgoto concentrado por lixiviação do Bagre listrado
+Pastagem nutritiva e forrageamento volumoso para pecuária em desertos
+Presença abundante de nitratos crônicos chegando a 60,1 mg/L, mas minados pelos Cloretos e Sais excessivos
+Respostas controladas da espécie sob injeções de choques salinos de 5.000 a 15.000 ppm ao longo do plantio
+Produtividade física fenotípica atestada, influenciando o Diâmetro de Caule, SPAD e Altura da Planta (72 a 130 cm)
+Avaliação da qualidade de Fibra em Detergente Neutro (NDF), Detergente Ácido (ADF), Lignina, Celulose e Gorduras Totais.
+Canaliza toda a força do choque salino osmótico diretamente nas raízes agrícolas rasas em vez da destruição de rios de descarte
+Choque osmótico da salinidade dos bagres cria um teto fisiológico agrícola limitando o dimensionamento livre do plantio em áreas semiáridas.
+Heldt et al. (2019)
+Stable isotopes as a method for analysis of the contribution of different dietary sources in the production of macrobrachium amazonicum
+Brasil
+Lat. American Journal of Aquatic Research
+Biofilme Bentônico Espontâneo (Comunidade autotrófica/heterotrófica)
+Estimulação Integrada Subaquática de Substrato (In-situ)
+Chuva orgânica de fezes, farinha e carbono precipitado do cultivo
+Aproveitamento predatorial cru atuando como insumo basal de dieta 24 horas
+Fundo argiloso agindo como receptáculo com enriquecimento natural de Carbono e Nitrito (~0,03 mg/L)
+Monitoramento sob matrizes térmicas tropicais de 27-28°C, pH (7.6-8.0) introduzindo ou ocultando macrófitas como a Elodea
+Geração imediata de economia via aprimoramento da Taxa de Conversão Alimentar (FCR) animal baseada no ganho somático limpo.
+A metodologia pioneira utiliza Isótopos Estáveis de Carbono (δ¹³C) e Nitrogênio (δ¹⁵N) para rastrear o fluxo na teia trófica digestiva.
+Ciclagem invisível das camadas anóxicas devolvendo a molécula inteira para a casca do crustáceo.
+Diminuição dramática e validada da pegada de uso da terra global por confirmar uma economia fisiológica contínua de até 32% de substituição de rações peletizadas importadas.
+Fraissinet et al. (2023)
+Particle uptake by filter-feeding macrofoulers from the Mar Grande of Taranto (Mediterranean Sea, Italy): potential as microplastic pollution bioremediators
+Itália
+Marine Pollution Bulletin
+Comunidades Incrustantes e Biofouling (Ascídias, Bivalves, Esponjas marinhas)
+Suspensão e Cultivo Espontâneo ao redor da fazenda (Mar Grande de Taranto)
+Nuvem de detritos e finos coloides suspensos fugindo das gaiolas pelágicas
+Candidatos de ponta para biofiltros, farmacêutica e biomonitoramento forense
+Frações coloidais repletas de carbono e nitrogênio flutuante em zonas altamente industrializadas costeiras
+Operacionalização por recrutamento biológico espontâneo em ecopainéis fixados nas fazendas em pleno estuário mediterrâneo.
+Desempenho hiper-eficiente do grupo preenchendo sozinhos esmagadores >80% da ocupação primária nas telas.
+ 
+Poder filtrador singular, triturando toda classe de contaminação solta e bactérias na pluma turva e clarificando a costa.
+O estudo demonstra ecotoxicologia gravíssima: a esponja age como uma peneira, super-acumulando fatalmente plásticos invisíveis (microplásticos e PE), barrando qualquer aprovação humana futura.
+Stamenković et al. (2021)
+Cultivation and Photophysiological Characteristics of Desmids in Moderately Saline Aquaculture Wastewater
+Suécia e Sérvia
+Journal of Phycology
+Desmídias Aquáticas (Algas Verdes Eucarióticas Plactônicas)
+Estudo Biotecnológico de Adaptação Fisiológica
+Águas claras e lixiviados de RAS Salobro filtrado (Sander lucioperca)
+Precursores químicos e fitorremediação estuarina focada no espessamento orgânico lipídico industrial
+Efluente bruto super saturado na fração mineral inorgânica primária com predominância de Nitrato livre (96.6 mg/L)
+Aclimatação fisiológica rigorosa contra colapso osmótico provocado pelos teores de salinidade em placas
+Desempenho assombroso da célula evidenciando forte velocidade e o Tempo mínimo de duplicação total atingido nos laboratórios cravado em apenas 2.4 a 2.6 dias.
+Modelação teórica baseada em análises das Quotas Celulares Internas e balanços de Carbono (Relações POC:PON).
+Degradação e predação rápida focando inteiramente o sequestro da alta fração livre de Fosfato iônico na água.
+Análise de viabilidade medida exclusivamente via o atestado de vitalidade da organela através da técnica não-destrutiva e imune de erro do Rendimento Quântico Máximo do fotossistema algal (Fv/Fm).
+O'Neill et al. (2022)
+Use of next generation sequencing and bioinformatics for profiling freshwater eukaryotic microalgae in a novel peatland integrated multi-trophic aquacultur
+e (IMTA) system: Case study from the Republic of Ireland
+Irlanda
+Science of the Total Environment
+Complexo Selvagem de Microalgas Eucarióticas Naturais
+Sistema Dinâmico Contínuo IMTA acomodado em Turfeiras úmidas (Paludicultura)
+Esgotamento natural da base pelágica produtora massiva de Peixes (Truta e Perca)
+Descoberta profunda de biomoléculas e prospecção de Biorrefinarias modernas focadas nas reações ambientais das algas.
+Lançamento diário agressivo monitorando DBO química ininterrupta (~13,36 mg/L) e Sólidos Suspensos medidos (38,46 mg/L) no banhado.
+Vulnerável a eventos operacionais trágicos pois os espelhos fitofílicos carecem de isolamento, estando à mercê das súbitas catástrofes de 
+variações climáticas.
+ 
+Modificação orgânica da própria teia sendo delineada bioquimicamente por adaptações na base perante secas ou inundações da bacia hidrológica.
+Extração macro de nutrientes assentados que estouram a Condutividade e o Sulfato.
+Desafio laboratorial disruptivo superado: introdução pesada e caríssima da base da técnica genética do Sequenciamento Robusto de Nova Geração (NGS), permitindo 
+investigar a ameaça brutal e indetectável de protozoários e surtos fúngicos parasitas sobre essa comunidade biológica circular em áreas úmidas que gerariam o apagão ecossistêmico.
+Lourenço et al. (2024)
+Fatty Acid Profile and Escherichia coli and Salmonella sp. Load of Wild-Caught Seaweed Fly Fucellia maritima (Haliday, 1838) (Diptera: Anthomyiidae)
+Portugal
+Insects
+Farinha Orgânica de Mosca-das-algas Costeira (Fucellia maritima)
+Bioconversão Entomológica Marinha focada no ciclo das praias (Wild-Caught)
+Lixo macroalgal decantado costeiro aglomerado e poluição orgânica submersa varrida ou gerada nas margens marinhas abertas das baías.
+Fomentação massiva, segura e nutricionalmente correta para a manufatura proteica pesada de Dietas Comerciais (Aquafeeds inovadores de engorda).
+Lodo submerso contendo uma química pútrida dominada pela mortandade de bivalves e algas exalando altas taxas orgânicas livres ricas.
+Captura direta das moscardas para a avaliação zootécnica de adequação visando uso em laboratórios formuladores fechados futuros de escalonamento.
+ 
+Validação biológica ímpar em escala revelando carga concentradíssima e farta em matrizes biológicas nobres difíceis: Gorduras e Ácidos Graxos vitais para maricultura (PUFA, excelente fração de Ômega-3 e concentraçõ
+es ativas de EPA cru).
+Remoção física da deterioração estuarina natural do macroambiente pelas dinâmicas predatórias de reprodução dos ovos alí postos pelo inseto nas zonas intertidais decaídas.
+Certificação e biossegurança garantidas laboratorialmente aprovando o ingrediente com ausência irretocável do pânico patológico da Salmonella sp. livre e presença baixíssima do limite regulatório nocivo por Enterobacteriaceae/E. coli.
+Sunde & Christophersen (2022)
+Consumption and assimilation of salmon net pen fouling debris by the red sea cucumber...
+Noruega
+Frontiers in Marine Science
+Biomassa Maciça do Pepino-do-mar comercial (Parastichopus tremulus)
+Fitorremediação e Bioextração Detritívora de profundidade bentônica e escavação de sedimento depositado em policultivos abertos e litorais
+Precipitações espessas colossais derivadas do apodrecimento biológico incrustante das malhas estuarinas de contenção dos filés do poderoso Salmão marinho enclausurado em gaiolas e pens nas costas.
+Enriquecimento industrial da própria matriz econômica, exportação fortíssima e injeção do valioso derivado corporal da matriz holoturiana (pepino-marinho) em toda a fatia mercantil, gastronômica e terapêutica global dos ávidos mercados de luxo asiáticos e chineses.
+Queda gravitacional contínua criando montanhas de restos digestivos que formam tapetes densamente asfixiantes lotados por resíduos complexos da digestão inacabada somada a gordura pesada de Pellets das rações decantadas nas baias de fluxo forte e alto C e 
+N no solo oceânico.
+Fluxos de modelagem testando in-loco o animal solto e isolado no fundo marinho sob as tempestades frias da costa gélida da Noruega lidando com estressores e barreiras reprodutivas severas (não reveladas na base química e controladas pelo instinto biológico selvagem na aquicultura submersa 
+do benthos).
+Confirmação explícita atestando a robustez orgânica de assimilação do crescimento somático gravimétrico dos equinodermos ativada e fomentada singularmente utilizando o consumo fago restrito quase unicamente da chuva inorgânica despren
+dida na estrutura pelágica logo acima.
+ 
+Remoção incalculável e ecologicamente purificadora por via da filtragem viva mineral que suprime a gigantesca camada de sedimento obstrutiva (Lodo Fecal) impedindo o sufocamento e o colapso estuarino na zona morta (Dead-Zone do Benthos).
+Atualmente asfixiado legalmente e impedido por gargalos cruéis e resoluções brutais do corpo jurídico e de governança rígido (legislações de biossegurança de profilaxia cruzada da própria UE/EAA) inviabilizando legalmente o abate ou ingestão humana do peixe filtrador construído estritamente devorando resíduo puro de fezes alheias se isso não sofrer 
+mitigação severa técnica e lavagem antes de exportar e de circular o coproduto orgânico perante o consumidor.
+Zarantoniello et al. (2023)
+Growth and Welfare Status of Giant Freshwater Prawn (Macrobrachium rosenbergii) Post-Larvae Reared in Aquaponic Systems and Fed Diets including Enriched Black Soldier Fly (Hermetia illucens) Prepupae Meal
+Itália
+Animals
+Matriz zootécnica nutricionalmente modificada da Farinha Insetívora Integral e Gorda enriquecida (Prepupas baseadas na mistura BSF+Spirulina)
+Técnica moderna de cruzamento bioativado de insumos alheios e Formulações Sustentáveis Extrudadas (Zero-Waste, Economia Circular Biotecnológica pura) manipulada por cruzamentos biológicos na modelagem das 
+Quadro
+s 
+em matriz em laboratório.
+Resíduo zero triturado convertendo toda classe preterida pelas indústrias adjacentes combinada com os aditivos da Arthrospira em pó sendo inoculados.
+Aplicação audaciosa e visionária que derruba a base da maricultura convencional ao retirar permanentemente a matriz extrativista marinha pelágica global do pilar forrageiro e substituí-lo no suprimento alimentar artificial de cativeiros robustos 
+para o Camarão de Água-doce gigante asiático vivo na aquaponia orgânica comercial (Macrobrachium rosenbergii).
+ 
+Tratamentos estritos focados no delineamento nutricional formulador manipulando o camarão gigante imerso e estabilizado contínuo dentro do sofisticado complexo orgânico (Biofiltro em Aquaponia), isento de choques climáticos, num tempo analítico contínuo estrito de 60 dias in-
+vivo no crescimento aquático.
+Conservação e imunidade zootécnica comprovada demonstrando que todos as variáveis de biometria massal de abate (peso final, ganho livre somático do corpo e metabolismo basal) no lote experim
+ental final de camarão são integralmente resguardados iguais à ração comercial original mas com custo financeiro menor e menor footprint para o ecossistema do bioma.
+Detalhamento estrito da bioquímica do crustáceo super-proteico que consumiu essa matriz convertida e bioacumulando picos altos da classe complexa orgânica nas estruturas corpóreas em PUFA livre saudável gigantesco (Σn-3 espetacular tocando nos 25,15%), bem como balanços precisos das moléculas 
+SFA (gorduras saturadas) e Vitamina A, Betacaroteno biológico valioso, alastramento das funções MUFA somada às presenças ricas fisiológicas imunitárias dos complexos da α-tocoferol livre reativas na amostra celular e retenção orgânica integral dos ativos raros fitocromo/Zeaxantina.
+ 
+Extermínio validado global das predatórias e instáveis linhas de esgotamento industrial do suprimento natural da extração descontrolada oceânica via pescados industriais de arrasto raso e do uso de terras agricultáveis finitas de monocultivos baseadas apenas na queima de florestas para produção desenfreada das sojas 
+artificiais como únicas matrizes proteicas para as velhas produções obsoletas atuais de carne de pisciculturas ao redor dos hemisférios; consolidando e entregando o pilar econômico e orgânico de fechamento holístico moderno ambiental seguro nas fábricas biológicas circulares.
+Fonte: Elaborado pela autora (2026)
+.
+A 
+Quadro
+ 4 reúne 14 estudos que documentam rotas concretas de transformação de dejetos aquícolas em coprodutos com aplicação nas indústrias de energia, alimentação animal, agricultura e biotecnologia. Os organismos e produtos mapeados são diversos 
+como o
+ biometano, óleos microalgais, farinhas entomológicas, biomassa vegetal, biofilme bentônico, macroalgas costeiras e equinodermos e cada rota carrega seus próprios parâmetros operacionais, limitações bioquímicas e condicionantes regulatórios.
+A bioconversão entomológica concentra parte expressiva dos estudos e ilustra com clareza a tensão entre potencial nutricional e risco toxicológico. A mosca-soldado-negra (
+Hermetia illucens
+) processa lodo sólido oriundo do cultivo de salmão e produz biomassa larval com 26 a 28% de proteína bruta e 14 a 18% de lipídios na base seca, perfil que a torna candidata relevante para a formulação de rações aquícolas (Belghit et al., 2024). O obstáculo está na biologia do próprio inseto: por atuar como acumulador não seletivo, a larva incorpora cádmio e chumbo presentes no lodo com Fator de Bioacumulação superior a 1, o que inviabiliza sua reintrodução direta na cadeia alimentar sob as legislações sanitárias europeias vigentes. Como alternativa, a mosca-das-algas costeira (
+Fucellia maritima
+), cujas larvas se desenvolvem sobre depósitos de macroalgas em decomposição nas praias, apresenta perfil lipídico rico em PUFA e ômega-3 sem incidência de 
+Salmonella
+ sp., validando seu potencial como insumo seguro para rações marinhas (Lourenço et al., 2024). Quando farinhas entomológicas são enriquecidas com microalgas como 
+Spirulina
+ e incorporadas a dietas para 
+Macrobrachium rosenbergii
+ em sistemas de aquaponia, transferem perfis complexos de lipídios e antioxidantes, incluindo frações expressivas de PUFA (Σn-3 de 25,15%), β-caroteno e α-tocoferol, sustentando crescimento e bem-estar animal comparáveis aos obtidos com ração comercial convencional (Zarantoniello et al., 2023).
+A validação desses coprodutos exige rastreamento biológico preciso. A integridade do hepatopâncreas dos crustáceos funciona como parâmetro central para avaliar se a substituição proteica compromete o metabolismo e a imunidade do animal. Em 
+Macrobrachium amazonicum
+, a técnica de isótopos estáveis de carbono (δ¹³C) e nitrogênio (δ¹⁵N) acoplada a modelos bayesianos comprovou que até 32% da biomassa do camarão deriva da predação sobre o biofilme bentônico decantado no fundo dos cercados, fração assimilada por uma maquinaria enzimática adaptada com celulases, endo-beta-mananases e beta-endoglucanases ativas no hepatopâncreas (Heldt et al., 
+2019). Esse resultado tem implicação econômica direta: a capacidade do animal de extrair nutrientes do próprio ambiente reduz a dependência de ração peletizada importada.
+Na rota das biorrefinarias microalgais, o lodo decantado é submetido à fermentação escura para extração de ácidos graxos voláteis (VFA), que alimentam biorreatores cultivando 
+Crypthecodinium cohnii
+ em regime heterotrófico. Essa microalga sintetiza ácido docosahexaenoico (DHA) em concentrações que viabilizam a substituição do óleo de anchova peruana na formulação de rações (Bartek et al., 2021). A Avaliação de Ciclo de Vida (LCA) aplicada a essa rota demonstrou redução do Potencial de Aquecimento Global (GWP) e contenção do esgotamento biótico marinho, protegendo populações de anchoveta e mitigando a perda de biodiversidade oceânica. Em ambientes hipersalinos, microalgas extremófilas como 
+Arthrospira
+ e 
+Dunaliella
+ realizam a biodessalinização fototrófica de efluentes com TDS entre 13.000 e 21.000 mg/L, assimilando sulfatos, cloretos e nitratos enquanto geram biomassa com potencial nutracêutico documentado por espectroscopia (Mirzaei et al., 2024). As desmídias cultivadas em efluentes salobros complementam esse quadro, apresentando tempo de duplicação celular de 2,4 dias e vitalidade fotossintética monitorada pelo rendimento quântico máximo do fotossistema II (Fv/Fm), indicador não destrutivo da eficiência metabólica das células (Stamenković et al., 2021).
+A digestão anaeróbia do lodo concentrado de retrolavagem de sistemas RAS produz biometano com pureza entre 60% e 80%, desde que a toxicidade bacteriana induzida por sulfatos marinhos seja neutralizada com cloreto de ferro (Lobanov et al., 2023). O digestato resultante é aplicado como fertilizante agrário, fechando o ciclo dos nutrientes. A viabilidade econômica dessa rota, contudo, está condicionada à escala volumétrica da operação, o que restringe sua adoção a unidades produtivas de grande porte.
+Na interface entre aquicultura e agricultura, o efluente superconcentrado do cultivo de bagre em água salobra foi direcionado para a fertirrigação de sorgo (
+Sorghum bicolor
+) em zonas áridas do Egito (Kimera et al., 2024). A avaliação bioquímica das plantas foi além da biometria convencional e quantificou as frações de Fibra em Detergente Neutro (NDF), Fibra em Detergente Ácido (ADF) e Lignina em Detergente Ácido (ADL), parâmetros que determinam a digestibilidade real da forragem para ruminantes. Apesar do estresse osmótico imposto pela salinidade, os resultados confirmaram rendimento agronômico suficiente para viabilizar a alimentação de gado 
+com resíduo aquícola, ampliando o alcance da economia circular para além dos limites da fazenda.
+Nos sistemas de cultivo aberto em ambiente marinho, comunidades de biofouling compostas por esponjas e ascídias fixadas nas telas das gaiolas demonstraram capacidade de depurar a pluma orgânica gerada pela piscicultura (Fraissinet et al., 2023). Sua eficiência filtradora, no entanto, é acompanhada de um paradoxo toxicológico: por serem filtradoras não seletivas, essas comunidades acumulam microplásticos e contaminantes microscópicos em concentrações que inviabilizam qualquer aproveitamento biotecnológico ou alimentar do material. O pepino-do-mar (
+Parastichopus tremulus
+), cultivado no fundo de fazendas de salmão em policultivos abertos, processa o lodo fecal e os resíduos de ração decantados, prevenindo a formação de zonas anóxicas no sedimento bentônico (Sunde & Christophersen, 2022). Seu valor comercial nos mercados asiáticos é expressivo, mas sua certificação sanitária esbarra nas legislações de biossegurança da União Europeia, que condicionam a aprovação para consumo humano à comprovação de que o animal não acumulou contaminantes presentes nos dejetos que consumiu.
+Em conjunto, os estudos da 
+Quadro
+ 4 demonstram que a valorização de resíduos aquícolas atingiu um nível de maturidade científica que ultrapassa a prova de conceito. As rotas documentadas são operacionalmente diversas e complementares, mas convergem para um conjunto comum de exigências: estabilidade genética e metabólica dos organismos bioconversores, controle rigoroso da transferência de contaminantes ao longo da cadeia trófica e marcos regulatórios que acompanhem o ritmo da inovação tecnológica. A distância entre o que a ciência demonstra ser possível e o que a legislação permite comercializar constitui, atualmente, o principal gargalo para a consolidação da biorrefinaria aquícola em escala industrial.
+Enquanto 
+o
+ 
+Quadro
+ 4 acompanha o resíduo aquícola em sua trajetória de transformação — do lodo bruto ao coproduto comercializável —, 
+o
+ 
+Quadro
+ 5 recua a um passo anterior e examina a qualidade da água e do ambiente como condição de base para qualquer processo produtivo ou de valorização. Os 18 estudos sistematizados cobrem matrizes hídricas distintas: sistemas de recirculação de água doce e marinha, viveiros extensivos, canais de fitorremediação, reservatórios, rios urbanos e zonas costeiras. O que os articula é a necessidade comum de monitorar, com precisão crescente, os parâmetros físico-químicos, microbiológicos e emergentes que determinam se um sistema está em equilíbrio ou em colapso. Nesse sentido, 
+o
+ 
+Quadro
+ 5 não apenas complementa as 
+anteriores: ela fornece o referencial de qualidade a partir do qual as tecnologias de tratamento e valorização documentadas n
+o
+s 
+Quadro
+s 3 e 4 devem ser avaliadas.
+Quadro 
+5
+ - 
+Matriz Completa de Indicadores de Qualidade da Água e Ambientais
+Autoria (Ano)
+Título do Trabalho
+País
+Revista
+Sistema / Matriz Avaliada
+Físico-Químicos Básicos (T, pH, OD, Condutividade, Dureza)
+Nitrogênio e Fósforo (Amônia, Nitrito, Nitrato, TN, TP)
+Carbono, Orgânicos e Sólidos (DBO, DQO, DOC, TSS)
+Íons, Sais e Metais Pesados (mg/L ou µg/L)
+Microbiologia e Patógenos
+Micropoluentes, Fármacos e Contaminantes Emergentes
+Indicadores Ópticos, Isotópicos e Avaliação de Ciclo de Vida (LCA)
+O'Neill et al. (2022)
+Use of next generation sequencing and bioinformatics for profiling freshwater eukaryotic microalgae in a novel peatland integrated multi-trophic aquaculture (IMTA) system: Case study from the Republic of Ireland
+Irlanda
+Sci. of the Total Environ.
+IMTA em Turfeiras / Água do Tanque
+Temp (12,8 ± 0,8 °C); pH (7,77 ± 0,06); OD (7,26 ± 0,22 mg/L); Condutividade (261,4 µS/cm); Dureza (105,2 mg CaCO₃/L); Alcalinidade (124,3 mg CaCO₃/L)
+Amônio (0,10 mg/L); Nitrato (2,65 mg/L); Nitrito (0,07 mg/L); Ortofosfato (0,05 mg/L)
+DBO₅ (13,36 mg O₂/L); Sólidos Suspensos - TSS (38,46 mg/L); Sólidos Dissolvidos - TDS (167,7 mg/L)
+ 
+Sequenciamento NGS mapeando a dinâmica de Eucariotos e parasitas zoospóricos letais
+ 
+ 
+Fernandes et al. (2024)
+Sulphate removal by membrane filtration minimizes the risk of hydrogen 
+sulphide formation in fixed bed biofilters
+Noruega
+Aquacultural Engineering
+RAS (Marinho/Salobro) / Efluente de biorreator
+Salinidade (14,7 a 15,6 ppt); pH (7,6 a 7,7); Alcalinidade (1,14 a 4,47 
+mEq/L); OD (< 1 mg/L); ORP (< 0 mV)
+Amônio (0,0 a 2,3 mg N/L); Nitrato (0,0 a 28,8 mg N/L); 
+PO₄³⁻ (1,0 a 13,4 mg P/L)
+DQO Total - TCOD (17,7 a 42,9 mg/L); DQO Solúvel - sCOD (14,7 a 28,7 mg/L)
+Sulfato (28 a 426 mg/L); Ca (84 a 200 mg/L); Cl (9 g/L); Mg (97 a 580 
+mg/L); Na (4,9 a 5,3 g/L); Cu (1,5 a 3,0 µg/L); Zn (13 a 21 µg/L)
+Sulfeto de Hidrogênio - H₂S (b.d.l a 124,5 mg/L) usado como indicador de 
+falha e intoxicação do biofilme
+ 
+ 
+Fox et al. (2022)
+A case study: The deployment of a novel in situ fluorimeter for monitoring biological contamination within the urban surface waters of Kolkata, India
+Índia
+Sci. of the Total Environ.
+Rio Hooghly e Canais / Água Bruta
+Temp (29,37 °C); pH (7,98); OD (5,37 mg/L); Condutividade (343,0 µS/cm); Turbidez (94,36 FNU)
+NH₄ (0,159 mg/L); NO₂ (0,060 mg/L); NO₃ (1,572 mg/L); N Dissolvido Total (1,018 mg/L); P Total (0,044 mg/L); SRP (0,005 mg/L)
+Carbono Orgânico Dissolvido - DOC (2,73 mg/L)
+Cloreto (21,58 mg/L); Fluoreto (0,273 mg/L); Sulfato (22,23 mg/L)
+Coliformes totais (1,15 × 10⁷ Log10 cfu/100 mL); E. coli (3,07 × 10⁶ Log10 cfu/100 mL)
+ 
+Matéria Orgânica Aquática Fluorescente: Clorofila-a (13,49 QSU); Pico T (11,16 QSU); Pico C (11,98 QSU); Absorbância (0,174)
+Jug-Dujaković et al. (2024)
+(Heavy metals in integrated slaughterhouse and fish production)
+Croácia (USA/Internacional)
+Water
+Viveiros e Canal de Irrigação (Pós-abatedouro) / Água e Peixe
+ 
+ 
+ 
+Água: Arsênio - As (14 a 16 µg/L); Cádmio - Cd (0,52 a 0,56 µg/L); Mercúrio - Hg (0,94 a 0,98 µg/L); 
+Chumbo - Pb (<0,1 µg/L); Cobre - Cu (0,4 µg/L); Ferro - Fe (131 a 136 µg/L); Zinco - Zn (6,7 a 6,8 µg/L)
+ 
+Bioacumulação de metais na Carne do C. carpio: As (0,59 mg/kg); Cd (0,03 a 0,04 mg/kg); Hg (0,008 mg/kg); Pb 
+(0,08 a 0,82 mg/kg)
+ 
+Mirzaei et al. (2024)
+Biodesalination of saline aquaculture wastewater with simultaneous nutrient removal and biomass production using the microalgae Arthrospira and Dunaliella in a circular economy approach
+Irã
+Desalination
+Aquicultura Salina / Efluente Líquido
+pH (8,13 a 9,40); Condutividade - EC (19,4 a 31,5 mS/cm); Dureza Total (2858 a 6408 mg/L)
+Nitrogênio Total (1,28 a 6,68 mg/L); Fosfato - PO₄³⁻ (0 a 0,57 mg/L)
+DQO (61,3 a 268,6 mg/L); Sólidos Totais Dissolvidos - TDS (13.000 a 21.000 mg/L)
+Cloreto (5241 a 11255 mg/L); Sulfato - SO₄²⁻ (953 a 2135 mg/L); Ca (12 a 583 mg/L); Mg (53 a 1032 mg/L); Na (4662 a 11017 mg/L); K (35 a 51 mg/L)
+Crescimento das microalgas marinhas Arthrospira e Dunaliella
+ 
+ 
+Imtiazy et al. (2024)
+In-reservoir transformation of dissolved organic matter as a function of hydrological flow
+Canadá
+J. of Environ. Management
+Reservatórios e Água de Barragem / Matriz hídrica
+Tempo de residência da água (WRT); Fluxos e correntes hidráulicas (Caudal)
+Nitrogênio Orgânico Dissolvido (DON)
+Carbono Orgânico Dissolvido (DOC); Razão DOC:DON
+ 
+Transformações biogeoquímicas por microrganismos frente às 
+dinâmicas hidráulicas
+ 
+Indicadores Ópticos e Fotolíticos: SUVA254 (3,25 a 4,00); 
+Razão E4:E6 (~0,97); Razão Espectral - SR (~0,59 ± 0,22)
+Gregersen et al. (2021)
+Foam fractionation and ozonation in freshwater recirculation...
+Dinamarca
+Aquacultural Engineering
+RAS (Truta Arco-íris) / Água de Fracionador
+Transmitância UV - UVT (51 a 75%); Turbidez (1,49 a 7,02 NTU); Área de Sup. de Partículas (5,2 a 30,3 mm²/mL); Vol. de Partículas (0,009 a 0,037 mm³/mL)
+Amônio (74,7 a 88,5 µg/L); Nitrito (70 a 119 µg/L); Nitrato (56,6 a 57,5 mg/L)
+DBO₅ Total (1,5 a 6,0 mg/L); DBO₅ Particulado (0,8 a 5,2 mg/L); DQO Total (16 a 37 mg/L); DQO Particulado vs Dissolvido
+Peróxido de Hidrogênio - H₂O₂ (0,08 a 0,84 k⁻¹)
+Contagem microbiana extrema via análise fluorescente Bactiquant (17.110 a 77.011 BQV)
+ 
+ 
+Heldt et al. (2019)
+Stable isotopes as a method for analysis of the contribution of different dietary sources in the production of macrobrachium amazonicum
+Brasil
+Lat. Am. J. of Aquatic Research
+Cercados e Viveiros (Camarão) / Água e Sedimento
+Temp (27,2 a 28,2 °C); pH (7,6 a 8,0); OD (5,7 a 7,3 mg/L); Alcalinidade (36 a 110 mg/L); Dureza (23 a 38 mg/L); Condutivida
+de (126 a 143 µS/cm)
+Amônia Total (0,02 a 0,20 mg/L); Nitrito (0,01 a 0,03 mg/L)
+Acúmulo e Enriquecimento de Carbono no substrato
+ 
+Dinâmica do biofilme bentônico consumido pelo camarão M. amazonicum
+ 
+Ecologia Trófica Forense: Assinatura de Isótopos Estáveis de Carbono (δ¹³C) e Nitrogênio (δ¹⁵N) revelando 
+substituição de ração
+Cardoso et al. (2024)
+Moving bed biofilm reactor for Pimelodus maculatus reared in RAS: Start-up maturation, bioreactor microbiome and nitrogen removal
+Brasil
+Water Biology and Security
+RAS (MBBR) / Água de Cultivo (Start-up)
+Temp (24,7 a 29,3 °C); OD (~7,2 mg/L); Condutividade (1550 a 1638 µS/cm); pH (~8,7); Alcalinidade (até ~250 mg/L); Salinidade (~0,7 ‰)
+Amônia Inicial ajustada (1,0 mg/L); Picos de Nitrito letais mitigados; Nitrato (acúmulo progressivo até ~70 mg/L)
+Carbono Orgânico Total - TOC (ajustado em 10 mg/L para relação C:N); Sólidos Suspensos Totais (TSS) e Voláteis (VSS) (2,0 a 10,0 mg/L)
+ 
+Estrutura do Microbioma: Dominância absoluta do gênero Candidatus Nitrospira defluvii (23%) nas mídias móveis
+ 
+ 
+Tsukuda et al. (2015)
+Heterotrophic denitrification of aquaculture effluent using fluidized sand biofilters
+EUA
+Aquacultural Engineering
+RAS (Água Doce) / Efluente Bruto
+Alcalinidade (314 a 325 mg/L CaCO₃)
+Nitrogênio Total - TN (14,1 a 17,5 mg/L); NO₃-N (10,5 a 14,4 mg/L); Nitrito (0,03 a 1,23 mg/L); TAN (1,23 a 5,33 
+mg/L); P Total (7,08 mg/L); DRP (2,30 mg/L)
+DQO (129 a 404 mg/L); DBO₅ carbonácea (51 a 160 mg/L); Sólidos Suspensos Totais - SST (51 a 183 mg/L)
+Sulfato (9,2 a 28,6 mg/L)
+Atividade desnitrificante de consórcios bacterianos heterotróficos
+ 
+ 
+Vanderzwalmen et al. (2022)
+The Effect of Substrate on Water Quality in Ornamental Fish Tanks
+Reino Unido
+Animals
+Tanques Ornamentais / Água de Aquário
+Temp, pH, OD medidos contínua e estatisticamente via ANOVA
+Nitrogênio Amoniacal Total (TAN); Amônia Não-Ionizada (tóxica); Nitrato (efeitos sazonais)
+ 
+Avaliação em espectrômetro ICP-OES: Cálcio (Ca²⁺), Cobre (Cu), Potássio (K⁺), Magnésio (Mg²⁺), Sódio (Na⁺), Chumbo (Pb) e Alumínio (Al)
+Ciclagem bacteriana intrínseca ao cascalho e substrato do aquário
+ 
+ 
+Silva et al. (2022 / 2024)
+Photodegradation of oxolinic acid in aquaculture effluents under solar...
+Portugal
+Chemosphere
+Efluentes de Aquicultura (Geral)
+pH (9,7 a 10,4); Condutividade e Sólidos Totais Dissolvidos (TDS) base
+ 
+ 
+ 
+Eliminação e inibição da Atividade Antibacteriana persistente na água
+Concentrações críticas de Antibióticos e limites de detecção: Sulfadiazina (LOD 0,03 mg/L) e Ácido Oxolínico - 
+OXA (LOD 0,06 mg/L)
+ 
+Le Gal et al. (2024)
+Morphological variations and demographic responses of the Mediterranean pond turtle Mauremys leprosa to heterogeneous aquatic habitats
+França
+Environ. Pollut.
+Rios e Zonas Úmidas / Efluente Urbano (WWTP)
+Temp, pH, OD, Condutividade medidos no campo (Sonda HQ40D)
+Nitrito (associado ao alto consumo de OD em efluentes de péssima qualidade)
+ 
+Metais e Agrotóxicos capturados na foz do rio
+ 
+Avaliação de contaminação por Fármacos: Presença crônica de Metformina (potente desregulador endócrino aquático)
+Respostas Fisiológicas (Índice de Massa Corporal / Crescimento) de Quelônios como biomonitores vivos
+Paolacci et al. (2022)
+Wastewater valorisation in an integrated multitrophic aquaculture system; assessing nutrient removal and biomass production by duckweed species
+Irlanda
+Environmental Pollution
+IMTA / Canais de fitorremediação
+Temp (29,5 a 29,8 °C); OD (6,60 a 7,04 mg/L); Salinidade (16,2 a 16,6 ppt)
+NO₃+NO₂ (4,3 a 15,8 mg/L); NH₄ (0,27 a 1,64 mg/L); N Orgânico (0,0 a 0,31 mg/L); TN (4,6 a 17,8 mg/L); TP (0,35 a 1,99 mg/L)
+Foco estrito em N e P (Matéria Seca foliar colhida)
+ 
+Supressão de Cianobactérias e sombreamento
+ 
+ 
+Lu et al. (2024)
+The relationship between riparian vegetation buffer size and unionid mussel habitats
+Ásia-Pacífico
+Marine Pollution Bulletin
+Zonas Costeiras e Poros de Sedimento
+Temperatura e Oxigênio Dissolvido induzindo hipóxia em substratos
+Equação Preditiva de Intoxicação: Porcentagem e concentração severa de Amônia Não-Ionizada (NH₃) baseada no pKa do pH e Temp
+ 
+ 
+Composição algal através de Citometria de Fluxo e Imageamento
+ 
+ 
+Stamenković et al. (2021)
+Cultivation and Photophysiological Characteristics of Desmids in Moderately Saline Aquaculture Wastewater
+Suécia e Sérvia
+Journal of Phycology
+Aquicultura Salobra / Efluente de Tanques
+ 
+Nitrato (96,6 mg/L); Fosfato (1,98 mg/L); NH₄⁺ (0,01 mg/L); NO₂⁻ (0,006 mg/L)
+Quotas Molares Celulares de Carbono (POC:PON:POP)
+Elevada matriz iônica: Na (540 mg/L); Cl (655 mg/L); Mg (69); S (48); K (21); Microelementos traço (Zn, Fe, Cu, Mn, B)
+Dinâmica fisiológica extrema das Desmídias (Algas verdes)
+ 
+Avaliação de Estresse e Vitalidade da Célula: Rendimento Quântico Máximo (Fv/Fm) e Taxa Máxima de Transporte de Elétrons (rETRmax)
+Sharrer et al. (2007)
+Membrane biological reactor treatment of a saline backwash flow from a recirculating aquaculture system
+EUA
+Aquacultural Engineering
+RAS / Retrolavagem (Backwash)
+Salinidade rigorosamente modulada em fases de estresse (0, 8, 16 e 32 ppt)
+Amônia - TAN (0 a 25 mg/L); NO₂-N; Surto severo e crônico de Nitrato (picos de 95,5 mg/L)
+Remoção absoluta de Sólidos Suspensos - SST (> 99,8%; efluente limpo < 1,0 mg/L)
+Inibição estuarina via acúmulo de íons de sal
+Retenção biológica letal: Coliformes Totais (8074 cfu/100 mL); Remoção de >99,9% das Heterotróficas
+ 
+ 
+Bartek et al. (2021) / Al Eissa et al. (2022)
+Life cycle assessment of fish oil substitute produced by microalgae using food waste
+Suécia / EUA
+Sustain. Prod. Consump. & J. Ind. 
+Ecol.
+Ciclo de Vida Global / Extrativismo e Reatores
+ 
+Fatores de balanço global de Nitrogênio e Fósforo emitidos por tonelada colhida
+ 
+ 
+ 
+Pegada ecotoxicológica severa mapeada em kg de equivalentes de Diclorobenzeno (1,4-DCB)
+Métrica Padrão Ouro Sustentável (LCA): GWP (Aquecimento Global - kg CO₂eq); TA (Acidificação Terrestre - kg SO₂eq); FE/ME (Eutrofização Doce e Marinha); e Extinção de 
+Espécies (species.yr)
+Fonte: Elaborado pela autora (2026).
+O Quadro
+ 5 sistematiza 18 estudos que monitoram a qualidade da água e do ambiente em sistemas aquícolas e corpos hídricos receptores, cobrindo desde RAS marinhos e de água doce até viveiros extensivos, canais de fitorremediação, reservatórios, rios urbanos e zonas costeiras. O que distingue ess
+o Quadro
+ das anteriores não é apenas a diversidade das matrizes avaliadas, mas a profundidade instrumental com que cada parâmetro é mensurado. A definição operacional de "qualidade da água" nos estudos catalogados extrapola amplamente os indicadores convencionais de pH, oxigênio dissolvido e temperatura, incorporando espectroscopia óptica, sequenciamento genômico, ecotoxicologia farmacológica e avaliação de ciclo de vida em escala global.
+No campo da matéria orgânica dissolvida, a DBO e a DQO, historicamente suficientes para caracterizar o grau de poluição orgânica de um efluente, cedem espaço a índices espectroscópicos de maior resolução interpretativa. Em reservatórios sob variação hidrológica, a matéria orgânica dissolvida (DOM) é rastreada por meio do Carbono Orgânico Dissolvido (DOC), do índice SUVA254, da razão E4:E6 e da Razão Espectral (SR), parâmetros que distinguem a origem da matéria orgânica e indicam se ela está sofrendo transformação biogeoquímica ou fotolítica ao longo da bacia (Imtiazy et al., 2024). Em rios urbanos densamente poluídos, como o Hooghly, na Índia, fluorímetros in situ capturam simultaneamente a presença de clorofila-a, picos de fluorescência de matéria orgânica aquática (Pico T e Pico C) e absorbância óptica, permitindo monitoramento contínuo de contaminação biológica em tempo real (Fox et al., 2022).
+A dinâmica iônica em sistemas de salinidade elevada representa um dos desafios analíticos mais críticos d
+o Quadro
+. Em RAS marinhos e salobros, concentrações de sulfato podem atingir 426 mg/L e, em condições anóxicas nos biofiltros, converter-se em sulfeto de hidrogênio (H₂S) com valores letais de até 124,5 mg/L, comprometendo tanto os organismos cultivados quanto a integridade microbiana dos reatores (Fernandes et al., 2024). Em efluentes hipersalinos destinados à biodessalinização por microalgas, os valores de TDS oscilam entre 13.000 e 21.000 mg/L, com cargas iônicas de cloreto, sulfato, cálcio, magnésio e sódio que inviabilizariam qualquer tratamento biológico convencional (Mirzaei et al., 2024). Nesses ambientes, a vitalidade das células microalgais é avaliada não pelo crescimento observável, mas pelo Rendimento Quântico Máximo do fotossistema II (Fv/Fm) e pela Taxa Máxima de Transporte de Elétrons (rETRmax), indicadores não destrutivos que comprovam a integridade da maquinaria fotossintética sob estresse iônico extremo (Stamenković et al., 2021).
+O monitoramento microbiológico também abandonou a contagem em placas como método exclusivo. Em sistemas de fracionamento por espuma com ozonização, a quantificação bacteriana é feita por fluorescência enzimática via Bactiquant, que detecta variações nas Unidades de Quantificação Bacteriana (BQV) em tempo real, registrando valores entre 17.110 e 77.011 BQV na água de recirculação de trutas (Gregersen et al., 2021). Em biofiltros de leito móvel (MBBR), o sequenciamento metagenômico estabeleceu que a eficiência na remoção de nitrogênio está diretamente correlacionada à dominância de 
+Candidatus Nitrospira defluvii
+, que atinge 23% da comunidade do biofilme nas mídias plásticas no período de maturação (Cardoso et al., 2024). Em sistemas abertos como os IMTA em turfeiras, o Sequenciamento de Nova Geração (NGS) perfila comunidades de microalgas eucarióticas e parasitas zoospóricos letais, antecipando falhas ecológicas que seriam indetectáveis por métodos convencionais (O'Neill et al., 2022). A descoberta de 
+Candidatus
+ Nitrosotenuis aquarius em biofiltros de aquários de água doce, identificada por sequenciamento do gene 16S rRNA, deslocou o entendimento sobre quem efetivamente sustenta a oxidação de amônia nesses sistemas, atribuindo esse papel central a uma arqueia, não a uma bactéria.
+A ecotoxicologia farmacológica ocupa posição de destaque n
+o Quadro
+, refletindo a preocupação crescente com a persistência de antibióticos em efluentes aquícolas. Fotorreatores solares com nanopartículas de TiO₂ acopladas a pontos quânticos de carbono demonstraram degradação de sulfadiazina e ácido oxolínico até seus limites de detecção instrumentais, respectivamente 0,03 mg/L e 0,06 mg/L, eliminando a atividade antibacteriana residual e reduzindo o risco de emergência de genes de resistência antimicrobiana (ARG) no efluente (Silva et al., 2022/2024). O impacto dessa contaminação sobre a fauna silvestre é documentado por meio de biomonitores: tartarugas nativas (
+Mauremys leprosa
+) expostas cronicamente a efluentes contendo metformina, um desregulador endócrino farmacológico, apresentam alterações morfológicas e demográficas mensuráveis, atestando a extensão do dano biológico provocado pelo lançamento de esgoto em rios (Le Gal et al., 2024). Em viveiros integrados com abatedouros, a bioacumulação de arsênio, cádmio, mercúrio e chumbo na musculatura de 
+Cyprinus carpio
+ foi quantificada em paralelo às concentrações na água, estabelecendo correlações diretas entre a qualidade do efluente e a segurança alimentar do produto final (Jug-Dujaković et al., 2024).
+As assinaturas isotópicas complementam esse conjunto analítico ao rastrear o fluxo de matéria orgânica na teia alimentar com precisão forense. A análise de δ¹³C e δ¹⁵N 
+na água e no sedimento de viveiros de 
+Macrobrachium amazonicum
+ comprovou que entre 16% e 32% da biomassa do camarão deriva da predação sobre o biofilme bentônico, demonstrando que o nitrogênio depositado no fundo pelos dejetos é efetivamente reincorporado ao sistema produtivo sem mediação de ração (Heldt et al., 2019). Esse resultado tem implicações diretas sobre o balanço de nitrogênio do sistema e sobre a eficiência real de uso dos recursos.
+Na escala global, os indicadores de qualidade da água são integrados à Avaliação de Ciclo de Vida (LCA), metodologia que quantifica os impactos ambientais de um sistema produtivo desde os insumos até o descarte. Os estudos catalogados revelam uma contradição relevante: fazendas extensivas de camarão, que prescindem de infraestrutura elétrica e parecem menos impactantes, geram Potencial de Aquecimento Global entre 4.025 e 11.992 kg CO₂eq por tonelada colhida, desempenho inferior ao de sistemas intensivos quando avaliado em perspectiva de ciclo de vida completo (Al Eissa et al., 2022). A produção de substituto ao óleo de peixe a partir de microalgas heterotróficas alimentadas com lodo aquícola apresentou impactos menores nos indicadores de acidificação terrestre, eutrofização e esgotamento biótico marinho, reforçando que a sustentabilidade de um sistema não pode ser avaliada pelos parâmetros locais da água isoladamente, mas requer a contabilização de toda a cadeia produtiva (Bartek et al., 2021).
+Em conjunto, os estudos d
+o Quadro
+ 5 demonstram que o monitoramento da qualidade da água na aquicultura consolidou-se como uma disciplina de múltiplas escalas: da cinética iônica nos biofiltros à ecotoxicologia farmacológica nos rios receptores, do sequenciamento do microbioma às emissões globais de carbono. Cada litro de efluente lançado conecta processos que vão da transcrição genética nas comunidades microbianas ao impacto sobre a biodiversidade oceânica, o que torna a gestão hídrica não apenas uma exigência técnica, mas uma responsabilidade ambiental de alcance sistêmico.
+O Quadro
+ 5 demonstrou que o monitoramento da qualidade da água evoluiu para uma leitura multiescalar do ambiente aquícola, integrando parâmetros moleculares, ópticos e planetários. 
+O Quadro
+ 6 desloca o eixo analítico para as consequências práticas desse monitoramento e das intervenções documentadas ao longo das tabelas anteriores: o que efetivamente muda na produção, na economia e na operação de um sistema quando os resíduos são reaproveitados, os efluentes são tratados e os insumos são substituídos. Os seis estudos reunidos cobrem contextos distintos da aquicultura artesanal brasileira monitorada por sensores IoT ao cultivo integrado de bagre e sorgo no Egito, dos sistemas RAS noruegueses com bioconversão entomológica aos viveiros extensivos de camarão 
+avaliados por LCA , e têm em comum a tentativa de traduzir escolhas tecnológicas em resultados mensuráveis de desempenho zootécnico, custo operacional, viabilidade ambiental e aceitação de mercado.
+Quadro 
+6
+ - 
+Supermatriz de Efeitos Produtivos, Econômicos e Operacionais do Reaproveitamento
+Autoria (Ano)
+Título do Trabalho
+País
+Revista
+Sistema e Organismo Cultivado
+Efeitos Produtivos e Biométricos (Desempenho, FCR)
+Efeitos Econômicos e Financeiros (Redução de Custos, OPEX)
+Efeitos Operacionais e de Manejo (Automação, Mão de Obra)
+Sustentabilidade e Efeitos Ambientais (LCA, IoT)
+5. Nova: Valoração Econômica e Comportamental (WTP / Aceitação)
+6. Nova: Qualidade Agronômica Avançada na Integração (IAAS)
+Danso et al. (2017)
+Households' Willingness-to-pay for fish product attributes and implications for market feasibility of wastewater-based aquaculture businesses in Hanoi, Vietnam
+Vietnã
+Resources
+Viveiros (Águas Residuais vs Água Doce) / Peixes
+ 
+ 
+A tecnologia atual de tratamento necessita ser visível ou ter selo oficial para evitar perda de mercado.
+O uso de esgoto tratado visa a preservação de recursos hídricos em zonas urbanas crescentes.
+Disposição a Pagar (WTP): Modelos Random Parameter Logit provam que o consumidor paga prêmios sobre o preço base (USD 2,18 a 2,77 / kg) caso o peixe de reuso tenha certificação oficial de segurança.
+ 
+Kimera et al. (2024)
+Maximization of brackish water productivity for the sustainable production of striped catfish (Pangasianodon hypophthalmus) and grain sorghum (Sorghum 
+bicolor (L.) 
+Moench) cultivated under an integrated aquaculture–agriculture system
+Egito
+Environ. Science and Pollut. Res.
+Sistema Integrado (IAAS) / Bagre e Sorgo Forrageiro
+Altura da planta variou de 125 a 130 cm dependendo da salinidade.
+Otimização do uso da água salobra residual.
+Canalização direta do efluente salinizado das fazendas de bagre para o campo de irrigação.
+Reaproveitamento total de efluentes aquícolas no deserto.
+ 
+Métricas Nutricionais Forrageiras: O efluente altera Fibra em Detergente Neutro (NDF: 51-55%), Fibra em Detergente Ácido 
+(ADF: 29-35%), Lignina (ADL: 3,9-5,2%) e Proteína Bruta, atestando viabilidade animal.
+Ramanathan et al. (2023)
+Using IoT Sensor Technologies to Reduce Waste and Improve Sustainability in Artisanal Fish Farming in Southern Brazil
+Reino Unido e Brasil
+Sustainability
+Aquicultura Artesanal / Peixes (Tilápia)
+Mitigação de mortalidade aguda via sensores de tempo real.
+Economia imediata de ração (evitando sobras) e uso inteligente de energia dos aeradores.
+Monitoramento 24/7: Sensores SNE cortam o trabalho braçal exaustivo de aferição manual da água.
+Integração via nuvem ligando parâmetros aquícolas a padrões climáticos globais.
+ 
+ 
+Belghit et al. (2024)
+Aquaculture sludge as feed for black soldier fly: Transfer of chemical and biological contaminants and nutrients
+Noruega
+Waste Management
+RAS / Mosca Soldado-Negra
+Biomassa entomológica atingiu 26-28% de Proteína Bruta à base do lodo.
+Transforma custos logísticos rigorosos de aterro/secagem em bioproduto (farinha).
+Atenua a estocagem de ~500.000 ton de lodo produzidos anualmente.
+Ciclagem direta e agressiva de Nitrogênio/Fósforo.
+ 
+ 
+Heldt et al. (2019)
+Stable isotopes as a method for analysis of the contribution of different dietary sources 
+in the production of macrobrachium amazonicum
+Brasil
+Lat. Am. J. Aquatic Research
+Viveiros (Cercados) / Camarão-da-amazônia
+Substituição primária na dieta atestada em 16 a 32% pelo biofilme local.
+Redução direta da Taxa de Conversão Alimentar (FCR), cortando 
+compra de rações.
+Dispensa excesso de limpeza mecânica do substrato, 
+usando a trama natural.
+Diminuição da Pegada de Carbono gerada por ração importada.
+ 
+ 
+Al Eissa et al. (2022)
+Effects of feed formula and farming system on the environmental performance of shrimp production chain from a life cycle perspective
+EUA
+Journal of Industrial Ecology
+Viveiros (Extensivos vs Intensivos) / Camarão
+FCR revelou alta disparidade (1,14 a 1,8 kg) segundo a formulação de pelete escolhida.
+Trade-off de OPEX (Eletricidade versus Gastos com uso e compra de Terras).
+Modelos extensivos simplificam as máquinas, mas complicam balanços químicos por área.
+Avaliação LCA: GWP (Aquecimento Global) dispara de 4025 para 11992 kg CO₂eq nos extensivos.
+ 
+ 
+Fonte: Elaborado pela autora (2026)
+O Quadro
+ 6 reúne seis estudos que avaliam os efeitos produtivos, econômicos e operacionais do reaproveitamento de resíduos aquícolas, traduzindo em métricas de desempenho e viabilidade o que as tabelas anteriores documentaram em termos tecnológicos e ambientais. O que distingue esses estudos é a exigência de que a circularidade produtiva se justifique para além do laboratório: o resíduo reaproveitado precisa gerar ganho zootécnico mensurável, reduzir custo operacional real, ser aceito pelo mercado consumidor e apresentar pegada ambiental favorável em perspectiva de ciclo de vida.
+A dimensão econômica da aceitação de mercado é abordada com rigor econométrico por Danso et al. (2017), que investigaram a disposição a pagar (WTP) de consumidores vietnamitas por peixes cultivados em sistemas alimentados por águas residuais tratadas. Utilizando modelos de Parâmetro Aleatório Logit e Análise de Classes Latentes, o estudo identificou que a aceitação do produto não é uniforme e está condicionada à comunicação da segurança sanitária. Um segmento específico de consumidores, classificado como famílias de alta certificação, demonstrou disposição a pagar prêmios entre USD 2,18 e USD 2,77 por quilograma acima do preço base, desde que o produto carregue um selo governamental que ateste a qualidade da água utilizada no cultivo. A certificação sanitária, nesse contexto, não é apenas uma exigência regulatória: é o mecanismo econômico que viabiliza o modelo de negócio baseado em reuso. Sem ela, a origem do produto em efluentes tratados opera como redutor de utilidade percebida pelo consumidor, inviabilizando a precificação competitiva.
+No plano operacional, a automação por Internet das Coisas (IoT) emerge como fator de viabilidade para sistemas de pequena escala. A implementação de redes de sensores (SNE) conectadas a plataformas em nuvem na aquicultura artesanal do sul do Brasil permitiu monitoramento contínuo dos parâmetros hídricos, com acionamento de aeradores sob demanda e bloqueio de alimentação em períodos de estresse (Ramanathan et al., 2023). Os efeitos operacionais foram duplos: redução imediata do desperdício de ração e de consumo energético, e mitigação de mortalidades agudas causadas por picos de amônia e hipóxia. Do ponto de vista social, a automação transferiu a gestão da percepção sensorial manual para uma gestão baseada em dados, aliviando a carga de trabalho do produtor familiar sem exigir escala industrial. A conectividade com padrões climáticos regionais via nuvem adiciona uma camada preditiva que amplia a capacidade de resposta a eventos ambientais externos.
+A interface entre aquicultura e agricultura em zonas áridas produz resultados que ultrapassam a biometria convencional das plantas. No sistema integrado avaliado por Kimera et al. (2024) no Egito, o efluente salobro da criação de bagres foi direcionado para a fertirrigação de sorgo (
+Sorghum bicolor
+), e a avaliação da forragem resultante atingiu o nível bioquímico da cadeia produtiva pecuária. As frações de Fibra em Detergente Neutro (NDF entre 51% e 55%), Fibra em Detergente Ácido (ADF entre 29% e 35%) e Lignina em Detergente Ácido (ADL entre 3,9% e 5,2%) determinam diretamente a digestibilidade real da planta no trato digestivo dos 
+ruminantes que a consumirão, correlacionando-se com a Energia Líquida disponível e com a Proteína Microbiana sintetizável no rúmen. O efluente aquícola, nesse caso, converte-se em ativo agropecuário de qualidade documentada, transformando um passivo de gestão hídrica em insumo forrageiro com valor nutritivo atestado para regiões onde a produção convencional de forragem é inviável.
+A bioconversão entomológica do lodo de salmão pela mosca-soldado-negra (
+Hermetia illucens
+) apresenta viabilidade técnica consolidada — farinha com 26 a 28% de proteína bruta e 14 a 18% de lipídios na base seca —, mas expõe um gargalo logístico que condiciona toda a escalabilidade econômica do processo (Belghit et al., 2024). A Noruega gera aproximadamente 500.000 toneladas anuais de matéria seca de lodo de aquicultura, volume que exige infraestrutura descentralizada de secagem para viabilizar o processamento entomológico. A secagem prévia do lodo úmido representa o principal custo termodinâmico e financeiro do processo, e sua ausência inviabiliza o modelo. A bioconversão, portanto, só se sustenta economicamente em operações de escala suficiente para absorver esse custo fixo, o que limita sua adoção por produtores de menor porte.
+A ecologia trófica bentônica, documentada por Heldt et al. (2019) em viveiros de 
+Macrobrachium amazonicum
+, demonstrou que a introdução de substratos para fixação de biofilme nos cercados não apenas melhora a qualidade da água, mas fornece alimento efetivamente assimilado pelos camarões. A técnica de isótopos estáveis (δ¹³C e δ¹⁵N) acoplada a modelos bayesianos comprovou que entre 16% e 32% da dieta do camarão deriva do biofilme bentônico formado sobre os dejetos orgânicos depositados no fundo, reduzindo a Taxa de Conversão Alimentar (FCR) sem intervenção adicional do produtor. A tradução econômica é direta: menor aquisição de ração comercial, menor pegada de carbono associada ao transporte e à produção dos ingredientes da ração, e aproveitamento de um recurso que o próprio sistema produz espontaneamente.
+A Avaliação de Ciclo de Vida aplicada à cadeia produtiva do camarão por Al Eissa et al. (2022) revelou um paradoxo que reorganiza a percepção sobre sustentabilidade em aquicultura. Sistemas extensivos, que prescindem de infraestrutura elétrica intensa e aparentam menor impacto ambiental imediato, apresentaram Potencial de Aquecimento Global entre 4.025 e 11.992 kg CO₂eq por tonelada produzida, desempenho significativamente pior que o dos sistemas intensivos. A explicação está na Taxa de Conversão Alimentar: o FCR mais elevado dos sistemas extensivos exige volumes maiores de ração, o que desloca a pegada ambiental do ambiente aquático para o terrestre, via desmatamento e uso de fertilizantes para a produção dos ingredientes. O Potencial de Acidificação Terrestre (TAP) acompanha essa trajetória, chegando a 48,1 kg SO₂eq nos sistemas extensivos, impulsionado principalmente pelo cultivo de soja como ingrediente base da ração. O LCA demonstra, dessa forma, que a intensificação tecnológica dos 
+sistemas de cultivo não é contraditória com a sustentabilidade ambiental: em perspectiva de ciclo de vida completo, ela pode ser sua condição.
+Em conjunto, os estudos d
+o Quadro
+ 6 estabelecem que a viabilidade da aquicultura circular depende de uma convergência de fatores que raramente são avaliados de forma integrada: desempenho zootécnico dos organismos cultivados, custo operacional real do reaproveitamento, qualidade dos coprodutos gerados, aceitação e disposição a pagar do consumidor final, e impacto ambiental mensurado em escala de ciclo de vida. A biologia do processo é condição necessária, mas não suficiente. O que 
+o Quadro
+ 6 documenta é que a consolidação da economia circular na aquicultura exige que cada elo dessa cadeia seja economicamente justificável e socialmente aceito, sob pena de que tecnologias robustas permaneçam restritas ao ambiente controlado da pesquisa.
+Já
+ 
+o Quadro
+ 7 examina o que impede esses ganhos de se realizarem em escala. Os seis estudos reunidos mapeiam barreiras de naturezas distintas
+,
+ técnicas, econômicas, logísticas, sanitárias, epidemiológicas e psicológicas  que atuam, frequentemente de forma simultânea, sobre os mesmos sistemas que as tabelas anteriores apresentaram como tecnicamente viáveis. A justaposição entre as duas tabelas é, por si só, analiticamente reveladora: uma tecnologia pode ser eficiente na remoção de poluentes, gerar coprodutos de alto valor nutricional e apresentar pegada ambiental favorável e, ainda assim, ser bloqueada por um Fator de Bioacumulação superior a 1 para cádmio, por uma legislação sanitária que não acompanhou o ritmo da inovação, pelo custo do frete de lodo úmido ou pela simples menção da palavra "esgoto" no momento da compra. 
+O Quadro
+ 7 não contradiz o que foi documentado anteriormente: ela delimita o perímetro dentro do qual essas soluções efetivamente operam.
+Quadro 
+7
+ - 
+Supermatriz de Barreiras Técnicas, Logísticas, Econômicas e Sanitárias
+Autoria (Ano)
+Título do Trabalho
+País
+Revista
+Sistema e Organismo
+Barreiras Técnicas (Engenharia)
+Barreiras Econômicas (CAPEX/OPEX)
+Barreiras Logísticas e Regulatórias
+4. Nova: Avaliação de Risco Quantitativo em Saúde Humana (THQ/TR)
+5. Nova: Barreira Epidemiológica (Resistência Antimicrobiana - AMR)
+6. Nova: Barreira Psicológica e de Percepção (PCA)
+Salgado-Caxito et al. (2022)
+Qualitative Risk Assessment for Antimicrobial Resistance among Humans from Salmon Fillet Consumption Due to the High Use of Antibiotics against Bacterial Infections in Farmed Salmon
+Chile
+Antibiotics
+Salmonicultura Industrial (Gaiolas e Lagos)
+ 
+ 
+O amplo uso veterinário colide com tratados internacionais de biossegurança marinha.
+ 
+Nós de Probabilidade (1 a 9): A barreira é o risco cruzado direto da transferência de Bactérias e Genes Resistentes (ARB/ARG) do salmão que causem falha terapêutica e óbito no ser humano.
+ 
+Corrias et al. (2021)
+(Heavy metals and metalloids bioaccumulation in tissues...)
+Itália
+Environ. Monit. Assess.
+Rios/Bacias Cársticas Naturais / Truta Marrom
+ 
+ 
+Proibição de abate devido aos depósitos geológicos naturais em áreas vulcânicas intocadas.
+Risco de Câncer e Toxicológico: Valores alarmantes do Quociente de Risco (THQ) no peixe inteiro chegam a 18,93 para Arsênio e 66,14 para Mercúrio. Risco 
+de Câncer (TR) do trato intestinal atinge 8,52 × 10⁻³.
+ 
+ 
+Danso et al. (2017)
+Households' Willingness-to-pay for fish product attributes and implications for market feasibility of wastewater-based aquaculture businesses in Hanoi, Vietnam
+Vietnã
+Resources
+Viveiros Baseados em Efluentes / Peixes
+ 
+Ocultar o método de produção cria riscos judiciais; rotular sem selo governamental cria prejuízo comercial de recusa.
+Falta de órgãos acreditadores em países em desenvolvimento (Ásia) para validar peixes de águas de reuso.
+ 
+ 
+Análise de Componentes Principais (PCA): A simples menção da palavra "esgoto" causa uma severa perda de utilidade no momento da compra se não for compensada por atestados oficiais rigorosos.
+Belghit et al. (2024)
+Aquaculture sludge as feed for black soldier fly: Transfer of chemical and biological contaminants and nutrients
+Noruega
+Waste Management
+Bioconversão de Lodo (Mosca Soldado-Negra)
+ 
+Custos estranguladores de frete de lodo úmido pesando milhares de toneladas.
+Interdição severa de uso animal na UE.
+Fator de Bioacumulação (BAF) > 1 para metais super-tóxicos como Cádmio e Chumbo transferidos para a farinha do inseto.
+ 
+ 
+Fraissinet et al. (2023)
+Particle uptake by filter-feeding macrofoulers from the Mar Grande of Taranto (Mediterranean Sea, Italy): potential as microplastic pollution bioremediators
+Itália
+Marine Pollution Bulletin
+Biofiltros e Esponjas Marinhas (Policultivo)
+Impossibilidade técnica de manusear excessos (telas com mais de 80% de incrustação).
+ 
+Impedimento estrito legal para venda farmacêutica da biomassa oriunda desse filtro.
+Biomagnificação de Plástico: Esponjas acumulam concentrações mortais de microplásticos indetectáveis retirados da pluma aquícola costeira.
+ 
+ 
+Fernandes et al. (2024)
+Sulphate removal by membrane filtration minimizes the risk of hydrogen sulphide formation in fixed bed biofilters
+Noruega
+Aquacultural Engineering
+Filtração em Membranas MBR / Salmão
+Colapso por entupimento rápido (fouling) em águas turvas.
+Despesas massivas com a pressão das bombas forçando água pela membrana.
+ 
+Prevenção da formação de Sulfeto de Hidrogênio (H₂S) mortal até 124,5 mg/L no próprio tanque.
+ 
+ 
+Fonte: Elaborado pela autora (2026).
+O Quadro
+ 7 reúne seis estudos que documentam as barreiras que obstaculizam a consolidação da economia circular na aquicultura, organizadas em seis categorias: técnicas, econômicas, logísticas, regulatórias, epidemiológicas e psicológicas. O que os estudos revelam, em conjunto, é que essas barreiras raramente operam de forma isolada. Em geral, uma tecnologia viável enfrenta simultaneamente um gargalo físico, um entrave regulatório e uma resistência de mercado, e a superação de qualquer um desses obstáculos individualmente não garante a viabilidade do sistema como um todo.
+No campo das barreiras sanitárias e toxicológicas, a bioacumulação de metais pesados representa o bloqueio mais recorrente n
+o Quadro
+. A análise ecotoxicológica de trutas marrons expostas a rios com substrato vulcânico e mineralizado, conduzida por Corrias et al. (2021), demonstrou que os metais pesados não se distribuem uniformemente nos tecidos do animal: a carga lipídica do trato intestinal apresentou correlação elevada com cádmio (0,72) e mercúrio (0,75), enquanto os ácidos graxos poli-insaturados (PUFA) mostraram correlação negativa com a absorção de alumínio e cádmio, indicando alguma proteção celular. O resultado toxicológico, porém, é inaceitável do ponto de vista do consumo humano: o Quociente de Risco Alvo (THQ) para arsênio atinge 18,93 e para mercúrio 66,14 no consumo de vísceras, com Risco de Câncer (TR) intestinal de 8,52 × 10⁻³. Esses valores impõem barreira legal imediata para qualquer rota de valorização que envolva efluentes ou subprodutos sem tratamento químico prévio rigoroso. A bioconversão entomológica de lodo de salmão enfrenta obstáculo análogo: a larva de mosca-soldado-negra apresenta Fator de Bioacumulação superior a 1 para cádmio e chumbo presentes no lodo, o que a converte em um concentrador involuntário de toxinas e inviabiliza a aprovação da farinha resultante para uso na cadeia alimentar animal sob a legislação sanitária europeia (Belghit et al., 2024). O custo logístico adicional do frete de aproximadamente 500.000 toneladas anuais de lodo úmido agrava a inviabilidade econômica do processo em escala industrial.
+A barreira epidemiológica associada à resistência antimicrobiana (AMR) introduz uma dimensão de risco que ultrapassa os limites da fazenda e se insere no campo da saúde pública global. O estudo de Salgado-Caxito et al. (2022) na salmonicultura industrial chilena modelou esse risco por meio de nós de probabilidade encadeados, rastreando a trajetória de um gene de resistência desde sua mutação no biofilme da fazenda até a potencial falha terapêutica no consumidor humano. A cadeia inclui a transferência do gene para um patógeno no filé do peixe, a sobrevivência ao processamento térmico e à acidez estomacal, e a colonização intestinal com consequências clínicas. Sob a 
+perspectiva da Saúde Única (
+One Health
+), a aquicultura deixa de ser avaliada apenas como fonte de proteína e passa a ser examinada como potencial incubador de bactérias resistentes com impacto direto sobre a eficácia de tratamentos hospitalares. Esse enquadramento obriga a revisão de legislações profiláticas internacionais que até então tratavam o uso de antibióticos veterinários como questão estritamente setorial.
+As barreiras técnicas e financeiras dos sistemas de filtração por membrana expõem um conflito entre eficiência de biossegurança e viabilidade operacional. Em RAS marinhos, concentrações de sulfato de até 426 mg/L podem ser convertidas em sulfeto de hidrogênio (H₂S) em condições anóxicas, atingindo valores letais de 124,5 mg/L nos biofiltros. A filtração por membrana (MBR) bloquearia a entrada desses sulfatos nos reatores, mas o fenômeno de incrustação biológica (
+fouling
+) — adesão de matéria orgânica e consórcios bacterianos aos poros da membrana — exige pressões de bombeamento crescentes para manter o fluxo, elevando o custo operacional energético a patamares que inviabilizam a adoção em larga escala (Fernandes et al., 2024). A tecnologia resolve um problema crítico de biossegurança e cria outro de sustentabilidade econômica, sem que haja, nos estudos disponíveis, solução consolidada para esse trade-off.
+O uso de comunidades de biofouling como biofiltros naturais em sistemas de maricultura esbarra em uma contradição intrínseca à biologia desses organismos. Esponjas e ascídias fixadas nas telas das gaiolas demonstraram capacidade de depurar a pluma orgânica com eficiência superior a 80% de ocupação primária nas estruturas (Fraissinet et al., 2023). Essa mesma eficiência filtradora, no entanto, opera sem seletividade: em ambientes costeiros com emissões urbanas, os organismos acumulam microplásticos e fragmentos de polietileno em concentrações que inviabilizam qualquer aproveitamento biotecnológico, farmacêutico ou cosmético da biomassa. A barreira jurídica resultante é intransponível no contexto regulatório atual europeu, e a impossibilidade de manejar o excesso de incrustação nas telas adiciona uma barreira técnica operacional que torna o sistema difícil de manter em condições funcionais contínuas.
+A barreira psicológica, quantificada econometricamente por Danso et al. (2017), revela que a percepção do consumidor constitui um obstáculo tão concreto quanto qualquer limitação técnica. A Análise de Componentes Principais (PCA) aplicada às respostas de compradores vietnamitas isolou a palavra "esgoto" como gatilho de perda de utilidade percebida no momento da compra, independentemente da qualidade laboratorial 
+comprovada do produto. Modelos de Parâmetro Aleatório Logit e de Classe Latente identificaram que apenas o segmento de consumidores classificado como famílias de alta certificação está disposto a pagar prêmios de USD 2,18 a USD 2,77 por quilograma, e somente mediante apresentação de atestado governamental de sanidade. A ausência de órgãos acreditadores em países em desenvolvimento capazes de emitir essa certificação cria um bloqueio institucional que desconecta a viabilidade técnica do produto de sua aceitação comercial. Rotular o produto sem certificação oficial gera prejuízo comercial por rejeição; ocultar a origem gera risco jurídico. A regulação inadequada, portanto, opera simultaneamente como barreira econômica e logística.
+Em conjunto, os estudos d
+o Quadro
+ 7 demonstram que as barreiras à consolidação da economia circular na aquicultura são sistêmicas e interdependentes. Uma rota de valorização pode ser bloqueada por um Fator de Bioacumulação desfavorável, pelo custo energético de manter membranas operacionais, pela ausência de infraestrutura regulatória para certificação, pelo risco epidemiológico de transferência de genes de resistência ou pela rejeição psicológica do consumidor final. A superação isolada de qualquer uma dessas barreiras não garante a viabilidade do sistema: ela apenas revela a próxima camada de complexidade que precisa ser enfrentada para que o coproduto de um tanque de peixes chegue, de forma segura e economicamente sustentável, ao mercado.
+O que 
+o Quadro
+ 7 deixa evidente, ao final, é que o principal adversário da aquicultura circular não é a falta de soluções técnicas
+,
+as tabelas anteriores documentaram um repertório considerável delas , mas a simultaneidade dos bloqueios que essas soluções enfrentam quando saem do laboratório. Um Fator de Bioacumulação desfavorável, o custo energético de manter membranas operacionais, a ausência de infraestrutura regulatória para certificação, o risco epidemiológico de transferência de genes de resistência antimicrobiana e a rejeição psicológica do consumidor não se apresentam em sequência, permitindo que sejam resolvidos um a um: eles coexistem. E é precisamente essa coexistência que torna a escala o problema central da área
+,
+ não a escala produtiva, mas a escala da resposta institucional, regulatória e científica necessária para que um coproduto de efluente aquícola percorra, com segurança e viabilidade econômica, o caminho até o mercado.
+Quadro 
+8
+ -
+Supermatriz de Lacunas de Conhecimento e Oportunidades de Pesquisa
+Autoria (Ano)
+Título do Trabalho
+País
+Revista
+Tema e Escopo Científico
+Lacunas de Engenharia, Biologia e Automação
+Lacunas de Ecotoxicologia e LCA
+Inovações Tecnológicas (IA, IoT, Genética)
+4. Nova: Lacunas em Epidemiologia (Saúde Pública e AMR)
+5. Nova: Oportunidades de Valoração Social e Mercadológica (WTP)
+Salgado-Caxito et al. (2022)
+Qualitative Risk Assessment for Antimicrobial Resistance among Humans from Salmon Fillet Consumption Due to the High Use of Antibiotics against Bacterial Infections in Farmed Salmon
+Chile
+Antibiotics
+Biossegurança Integrada e Profilaxia Aquícola
+ 
+Ocultamento estatístico da real fração de antibióticos (oxitetraciclina, etc.) que alcançam mar aberto pelos peletes de salmão.
+ 
+Conexão Direta ao Óbito Humano: Escassez crítica de modelos quantitativos que liguem a origem de uma infecção humana fatal à cepa bacteriana nascida na gaiola do peixe.
+ 
+Danso et al. (2017)
+Households' Willingness-to-pay for fish product attributes and implications for market feasibility of wastewater-based aquaculture businesses in Hanoi, Vietnam
+Vietnã
+Resources
+Valoração e Economia Circular Rural
+Falta de rastreabilidade física simples que demonstre aos compradores que a água foi, de fato, purificada antes de tocar no animal.
+ 
+ 
+ 
+Uso de Modelos de Classe Latente (LCM): Existe o gap de cruzar a idade, instrução e gênero das pessoas para segmentar "nichos premium" 
+dispostos a pagar a mais por peixes criados com matriz circular sustentável.
+Ramanathan et al. (2023)
+Using IoT Sensor Technologies to Reduce Waste and Improve Sustainability in Artisanal Fish Farming in Southern Brazil
+Reino Unido
+Brasil / Sustainability
+Aquicultura 4.0 em Comunidades Artesanais
+Omissão da literatura de softwares simplificados e com redundância energética para a realidade precária elétrica do trópico.
+Falta de métricas base-line de impacto ambiental geradas pela aquicultura informal não-registrada.
+Integração Digital: Cruza o uso bruto de sensores (SNE) com a aplicação de Redes Neurais Predutivas (IA) e E-learning para pescadores.
+ 
+Oportunidade de transição formal em cooperativas: conectar a qualidade atestada pela IA com novos preços de mercado direto.
+Al Eissa et al. (2022)
+Effects of feed formula and farming system on the environmental performance of shrimp production chain from a life cycle perspective
+EUA
+Journal of Industrial Ecology
+Balanço de Massa Global via Avaliação de Ciclo de Vida (LCA)
+Dificuldade nos softwares de equilibrar consumo rural elétrico versus gastos distantes marítimos.
+Sub-representação da "pesca de redução" e mineração de fósforo usados na farinha que vai ao camarão.
+Modelagem Intercontinental LCA: Projetos que amarrem diretamente o desmatamento terrestre por soja à rede logística de transporte intensivo pesqueiro.
+ 
+ 
+Belghit et al. (2024)
+Aquaculture sludge as feed for black soldier fly: Transfer of chemical and biological contaminants and nutrients
+Noruega
+Waste Management
+Reaproveitamento Entomológico Nutricional
+Imprecisão de como pausar a bioacumulação no intestino larval mantendo o 
+alto rendimento de lipídios.
+Cegueira sobre as taxas crônicas de Cádmio e Arsênio originados 
+exclusivamente de lodos de salinidade variável.
+ 
+Segurança Alimentar na Base: Precisamos entender se a farinha de 
+mosca contaminada transferiria metais aos frangos/suínos antes destes chegarem ao prato do cidadão europeu.
+ 
+Fonte: Elaborado pela autora (2026).
+O Quadro
+ 8 sistematiza as lacunas de conhecimento e as oportunidades de pesquisa identificadas a partir dos cinco estudos que compõem seu corpus, organizados em torno de eixos que vão da epidemiologia molecular à economia comportamental. O que 
+o Quadro
+ evidencia, de forma transversal, é que as fronteiras do desconhecido na ciência aquícola atual não se encontram na ausência de tecnologias, mas na incapacidade de modelar, conectar e comunicar os processos que essas tecnologias envolvem.
+A lacuna epidemiológica mais crítica documentada diz respeito à resistência antimicrobiana. Embora a presença de antibióticos como florfenicol e oxitetraciclina nos efluentes de salmonicultura seja amplamente registrada, faltam modelos quantitativos que conectem, com rigor probabilístico, a fração exata de antibiótico liberada nas gaiolas à emergência de genes de resistência (ARG) no ambiente marinho e, subsequentemente, ao desenvolvimento de infecções refratárias em pacientes hospitalares (Salgado-Caxito et al., 2022). O que a literatura atual oferece são elos isolados dessa cadeia causal; o que ela ainda não construiu é o modelo de probabilidade condicional que feche o ciclo da Saúde Única (
+One Health
+) de forma matematicamente rastreável. Sem esse modelo, as legislações profiláticas internacionais sobre uso de antimicrobianos na aquicultura continuam operando sobre estimativas, não sobre evidências quantitativas do risco real de óbito humano associado a cada nó da cadeia produtiva.
+Na bioconversão entomológica, a lacuna central é de natureza metabólica. A literatura demonstrou que as larvas de mosca-soldado-negra processam lodo aquícola e geram biomassa com perfil nutricional relevante, mas não explicou como bloquear a rota de bioacumulação intestinal de cádmio e chumbo sem comprometer a retenção de ácidos graxos poli-insaturados (Belghit et al., 2024). Trata-se de um problema de precisão bioquímica: o mesmo mecanismo que torna o inseto um concentrador eficiente de nutrientes o torna também um concentrador de toxinas. A isso se soma um ponto cego de segurança alimentar ainda mais amplo: não há dados suficientes para garantir que farinhas entomológicas marginalmente contaminadas não transferirão toxinas de forma crônica e silenciosa aos plantéis de aves e suínos que as consumirem, antes que o produto final chegue ao consumidor humano. A oportunidade de pesquisa reside no desenvolvimento de protocolos de expurgo laboratorial
+,
+ possivelmente de base genética ou mecânica
+,
+ capazes de dissociar essas duas rotas metabólicas antes da peletização da farinha.
+As ferramentas de Avaliação de Ciclo de Vida (LCA) apresentam limitações metodológicas que comprometem a precisão dos balanços ambientais em escala intercontinental. Os softwares tradicionais subestimam o peso ecotoxicológico da pesca 
+de redução — extração em larga escala de peixes selvagens para produção de farinha — e da mineração de fósforo utilizados na cadeia produtiva do camarão (Al Eissa et al., 2022). A oportunidade identificada é o desenvolvimento de matrizes LCA de nova geração capazes de integrar, em um único cálculo, o desmatamento provocado pelo plantio de soja em ecossistemas terrestres à rede logística transoceânica da fazenda extensiva marinha, sem fragmentar esses impactos em inventários setoriais desconectados. A lacuna atual não é de dados, mas de arquitetura computacional para articulá-los.
+No campo da valoração econômica e da aceitação de mercado, a lacuna identificada por Danso et al. (2017) é de rastreabilidade física acessível. As tecnologias circulares demonstraram sua eficiência em laboratório, mas ainda não produziram mecanismos simples e de baixo custo capazes de comprovar ao comprador, no ponto de venda, que a água de reuso foi efetivamente purificada antes de contatar o animal. Sem essa comprovação tangível, o estigma associado à origem em efluentes opera como redutor de utilidade percebida independentemente da qualidade real do produto. A oportunidade metodológica está no uso de Modelos de Classe Latente (LCM) para segmentar, com precisão econométrica, os nichos de mercado dispostos a pagar prêmios por alimentos de base circular certificada, cruzando variáveis de idade, escolaridade e renda para identificar os grupos com maior disposição à adoção antes de qualquer investimento em comunicação ou certificação.
+A lacuna tecnológica mais evidente na interface entre automação e aquicultura artesanal diz respeito ao viés geográfico da produção científica sobre Internet das Coisas (IoT). A literatura sobre sensores e monitoramento automatizado está fortemente orientada para a realidade da aquicultura corporativa no hemisfério norte, com soluções que pressupõem infraestrutura elétrica estável e conectividade contínua (Ramanathan et al., 2023). Para o produtor artesanal tropical, que opera em condições de precariedade elétrica e telecomunicacional, essas soluções são inaplicáveis sem adaptação profunda. A ausência de registros sistemáticos da aquicultura informal impossibilita ainda a construção de linhas de base de poluição para essas bacias, tornando invisível o impacto ambiental de um segmento produtivo que, em países como o Brasil, responde por parcela significativa da produção total. A oportunidade está no cruzamento de redes de sensores simplificados com redes neurais preditivas e módulos de aprendizado digital (
+e-learning
+) adaptados à realidade de pequenas cooperativas, permitindo a antecipação de eventos críticos, a otimização do uso de ração e a transição gradual para a formalidade econômica.
+Em perspectiva ampla, o que 
+o Quadro
+ 8 mapeia é uma fronteira científica que já não se define pela ausência de dados brutos, mas pela incapacidade de integrá-los em modelos que atravessem disciplinas. A cadeia que vai do gene de resistência no biofilme de uma gaiola norueguesa ao óbito hospitalar, ou do lodo de salmão ao prato do consumidor europeu, passando pelo intestino de uma larva de inseto, exige que epidemiologia, genômica, ciências sociais, economia comportamental e engenharia de sistemas operem sobre os mesmos objetos de pesquisa ao mesmo tempo. É essa integração que define o horizonte investigativo da aquicultura sustentável na próxima década.
+Quadro 
+9
+ - Dejetos nas forragens ou em outras culturas
+Autoria
+(Sobrenome, Ano)
+Título do Trabalho
+País
+Revista
+Qual resíduo de origem animal
+foi utilizado?
+Em qual sistema produtivo
+foi aplicado?
+Qual a forma e dose
+de aplicação?
+Houve melhoria na qualidade
+do solo/pastagem?
+Reflete na nutrição e desempenho
+dos animais?
+Houve impacto no
+desempenho animal?
+Belghit et al. (2024)
+Aquaculture sludge as feed for black soldier fly: Transfer of chemical and biological contaminants and nutrients
+Noruega
+Waste Management
+Lodo e fezes residuais da criação de salmão
+Criação de insetos (Mosca Soldado-Negra)
+Alimentação massiva e direta do lodo às larvas
+N/A (Foco na biomassa animal)
+Sim, originou larvas ricas com 26-28% de proteína bruta e lipídios
+Negativo comercialmente; larvas bioacumularam Cádmio e Chumbo do dejeto, limitando uso seguro na Europa
+Lobanov et al. (2023)
+Simultaneous biomethane production and nutrient remineralization from aquaculture solids
+Suécia e Bélgica
+Aquacultural Engineering
+Sólidos/lodo desidratados de aquicultura
+Reatores anaeróbios (Biogás)
+Tratamento de lodo denso em duplo estágio com FeCl₃
+Sim, o digestato final mineralizado serve para uso agronômico
+N/A
+Extrema geração de biometano para cogeração de energia e abatimento de custos rurais
+Kimera et al. (2024)
+Maximization of brackish water productivity for the sustainable 
+production of striped catfish and grain sorghum...
+Egito
+Environ. Science and Pollution Research
+Efluente de cultivo de bagres 
+carregado com dejetos
+Sistema Integrado IAAS (Agricultura/Aquicultura)
+Fertirrigação salobra variando de 5000 a 15000 ppm na 
+lavoura de sorgo
+Otimização nutritiva do solo no deserto sem 
+queimar a terra
+Sim, alterou os perfis forrageiros NDF (51-58%), ADF e 
+melhorou a digestibilidade verde
+Maior energia metabólica e proteína microbiana viável para 
+gado ruminante que pastejar
+Paolacci et al. (2022)
+Wastewater valorisation in an integrated multitrophic aquaculture system; assessing nutrient removal and biomass production...
+Irlanda
+Environmental Pollution
+Água residual densa de viveiros de peixe
+Fitorremediação Multitrófica
+Escoamento livre nos canais de Lemna (12.800 m²)
+N/A (Conversão direta em biomassa verde)
+Produziu pasto aquático (frondes) com >20% de proteína bruta
+Cria insumo forrageiro substituto para baratear matrizes zootécnicas locais
+Al Eissa et al. (2022)
+Effects of feed formula and farming system on the environmental performance of shrimp production chain...
+EUA
+Journal of Industrial Ecology
+Farinha de subprodutos de aves (Poultry by-product meal)
+Cultivo Intensivo de Camarão (Carcinicultura)
+Inclusão de 0 a 114 g/kg na formulação de peletes
+N/A
+Atingiu taxas normais, porém a FCR oscilou entre 1,14 e 1,8 conforme a dieta
+Positivo para ciclo de vida global; reduziu as imensas áreas desmatadas exigidas pelo farelo de soja 
+no balanço LCA
+Sunde & Christophersen (2022)
+Consumption and assimilation of salmon net pen fouling debris by the red sea cucumber...
+Noruega
+Frontiers in Marine Science
+Massas de fezes de salmão e sobras orgânicas pelágicas
+Policultivo bentônico offshore
+Consumo in natura depositado no fundo das gaiolas
+Biorremediação prevenindo o apodrecimento e colapso anóxico no leito marinho
+Houve assimilação gravimétrica exata da matriz fecal pelo intestino do Pepino-do-mar
+Produção independente de ração gerando nova biomassa valorizada para mercados de luxo asiáticos
+Chang et al. (2023)
+Cultivation of Brackish Water Microalgae for Pig Manure Liquid Digestate Recycling
+Taiwan
+Sustainability
+Digestato líquido massivo de esterco de suínos
+Cultivo de Microalgas (Economia Circular)
+Solução enriquecida adicionada ao meio algal salobro
+N/A
+Geração agressiva de biomassa para ser oferecida a rotíferos, copépodes e bivalves
+Transforma a carga poluidora letal dos suínos em um superalimento base das teias aquícolas
+Dao & Kim (2011)
+Scaled-up bioconversion of fish waste to 
+liquid fertilizer...
+Coreia do Sul
+Journal of Environmental 
+Management
+Resíduos de refugo/abate de peixes
+Biorreatores para Agricultura
+Processamento de conversão de 
+líquidos em fitossanitários
+Recuperou de maneira veloz os solos 
+agrícolas aplicados
+N/A (Focado na planta)
+Aumentos de colheita sustentáveis 
+provados em estufas
+Illera-Vives et al. (2015)
+Evaluation of compost from seaweed and fish waste as a fertilizer for horticultural use
+Espanha
+Scientia Horticulturae
+Refugo de processamento de peixes misturado a algas
+Compostagem Hortícola
+Condicionador de solo aplicado na semeadura
+Excelente condicionamento e retenção húmica do terreno testado
+N/A
+Aliviou os impactos industriais de descarte com reuso verde na horticultura
+Haque et al. (2016)
+Reuse of fish pond sediments as fertilizer for fodder grass production...
+Bangladesh
+Agriculture, Ecosystems & Environment
+Lodo e fezes sedimentados nos viveiros
+Plantação forrageira
+Espalhamento das lamas de arrasto diretamente nas lavouras
+Suprimento orgânico intenso e estrutural para solos degradados
+Cultivou uma pastagem visivelmente mais robusta de capim forrageiro
+Intensificação nutritiva comprovada para uso de pastoreio bovino local
+Psofakis et al. (2020)
+Effect of fishmeal replacement by hydrolyzed feather meal on growth performance...
+Global
+Aquaculture
+Farinha de penas hidrolisada da cadeia de frangos
+Nutrição Aquícola (Dourada do mar)
+Substituição escalonada contra a farinha de peixe na matriz
+N/A
+A digestibilidade proteica, composição e expressão gênica do animal não 
+sofreram perdas
+Taxas biológicas saudáveis, cortando a dependência do estresse predatório no mar
+Rawles et al. (2009)
+Evaluation of poultry byproduct meal in commercial diets for hybrid striped bass...
+EUA
+Journal of the World Aquaculture Society
+Farinha originada dos subprodutos mistos de aves domésticas
+Criação de robalos híbridos em lagos
+Ração completa testada nas planícies intensivas de engorda
+N/A
+Suportou total preenchimento dos níveis de aminoácidos necessários à conversão basal
+Não acarretou depressão de peso, funcionando perfeitamente como principal matriz rentável
+St-Hilaire et al. (2007)
+Fish offal recycling by the black soldier fly produces a foodstuff high in omega-3...
+EUA
+Journal of the World Aquaculture Society
+Vísceras e restos indesejáveis do processamento de pescados
+Biorrefinaria via Mosca Soldado-Negra
+Substrato de alimentação direta em tanques de insetos
+N/A
+Transfere uma carga expressiva de Ácidos Graxos Poli-insaturados às larvas
+Gera uma farinha insetívora inovadora fortificada em Ômega-3 sem uso de insumos químicos extras
+Rossi et al. (2023)
+Fresh aquaculture sludge management with black soldier fly larvae...
+Europa
+Scientific Reports
+Lodo recolhido dos fundos de RAS aquícola
+Criação Entomológica
+Biorremediação com instâncias imaturas atacando a biomassa fresca
+Cria excremento (Frass) padronizado como adubo rural valioso
+Nutrição proteica formidável de retorno após bioconversão orgânica
+Abate dramático da ocupação logística da fazenda de peixes consumindo o resíduo vivo
+Schmitt et al. (2019)
+Growth and safety assessment of feed streams for black soldier fly larvae...
+EUA/Noruega
+Animals
+Matriz de efluente adensado de aquicultura de peixes
+Bioconversão larvicultora
+Oferta como feed stream (substrato dietético testado)
+N/A
+Monitoramento atestou assimilação energética com sucesso e retenção calórica pela larva
+Elevada sobrevivência com perfil seguro para entrar na conversão de poedeiras e aquicultura menor
+Lunda et al. (2020)
+Recycling biofloc waste as novel protein source for crayfish with special reference to 
+nutritional standards...
+República Tcheca
+Scientific Reports
+Lixo bacteriano/fecal (waste floc) retirado das purgas decantadas
+Carcinicultura (Lagostins)
+Reintroduzido como matriz peletizada
+N/A
+Cobriu inteiramente o arcabouço lipídico exigido pelo 
+fisiologismo crustáceo
+O crustáceo alcançou crescimento acelerado poupando uso 
+de grãos limpos
+Mulbry et al. (2008)
+Treatment of dairy manure effluent using freshwater algae: algal productivity and recovery...
+EUA
+Bioresource Technology
+Efluentes crus de currais do gado leiteiro (Dairy manure)
+Tratamento de Águas (Algal Turf Scrubbers)
+Diluição nos painéis de crescimento fotossintético
+N/A
+Geração de biomassa verde estocável super-rica
+Recupera o passivo de Fósforo bovino para reintegrar nas dietas avícolas suplementares
+Pizarro et al. (2002)
+Nitrogen and phosphorus removal rates using small algal turfs grown with dairy manure
+EUA
+Journal of Applied Phycology
+Estrume de esterqueiras leiteiras
+Sistemas algáceos
+Lavagem de escoamento no efluente contaminado
+N/A
+As algas perifíticas absorveram taxas expressivas de macronutrientes do esterco
+Otimização na limpeza da bacia, prevenindo o sufocamento biológico rio abaixo
+Kebede-Westhead et al. (2006)
+Treatment of swine manure effluent using freshwater algae: production, 
+nutrient recovery...
+EUA
+Journal of Applied Phycology
+Efluentes massivos liberados nas suinoculturas intensivas
+Limpeza com tapetes de perifíton e algas flutuantes
+Inundação programada de efluentes digeridos variando por 
+taxas contínuas
+N/A
+Geração de torta com grande poder bioacumulador em 
+composição elementar
+Eficiência expressiva mitigando o estrangulamento químico das 
+fezes nas vias rurais
+Wang et al. (2019)
+Influence and characteristics of Bacillus stearothermophilus in ammonia reduction during layer manure composting
+China
+Ecotoxicology and Environmental Safety
+Esterco acumulado de galinhas poedeiras de bateria
+Indústria de Compostos Agrícolas
+Inoculação dirigida de bactérias para suprimir putrefação
+O adubo tornou-se ecologicamente mais estável, bloqueando nitritos severos do campo
+N/A
+O ar mais limpo aumentou a resiliência no galpão, limitando o estresse aviário tóxico do gás amônia
+Pu et al. (2018)
+Impact of direct application of biogas slurry and residue in fields: in situ analysis of antibiotic resistance genes...
+China
+Journal of Hazardous Materials
+Lama anaeróbia do biogás rica em fezes de suínos curadas
+Agronomia
+Pulverização in natura nos campos rasos após fermentação gasosa
+Retribuiu potássio/fósforo, porém disseminou cargas de Genes de Resistência
+N/A
+Demonstrou falhas na vigilância: antibióticos intactos cruzaram do rebanho para os vegetais consumidos
+Resende et al. (2016)
+Seasonal variation on microbial 
+community and methane production during anaerobic digestion of cattle manure...
+Brasil
+Microbial Ecology
+Estrume de gado 
+confinado em galpão
+Digestores Centrais Metanogênicos
+Fermentação escura do 
+pasto semi-digerido cru
+O lodo secundário expurgado 
+gerou um bio-chá fértil
+N/A
+Promove a bio-segurança da fazenda 
+gerando eletricidade sem uso de combustível caro na entressafra
+Kandhro et al. (2022)
+Seasonal variation in biogas production in reinforced concrete dome biogas plants with buffalo dung
+Paquistão
+Biomass Conversion and Biorefinery
+Fezes brutas em regime sazonal de rebanhos de búfalo (Dung)
+Usinas rurais cúpula de concreto (Biogás)
+Lavagem massiva dentro dos biodigestores operando no campo
+Transforma esterco parasítico em pó seguro de adubagem rica
+N/A
+Revoluciona comunidades ao usar o búfalo para aquecer a cadeia de forma renovável nas vilas
+Hubbard et al. (2004)
+Use of floating vegetation to remove nutrients from swine lagoon wastewater
+EUA
+Transactions of the ASAE
+Escoamentos da lagoa de suinocultura anaeróbia
+Biorremediação rural de fitofiltros
+Cobertura flutuante capta a poluição no fluxo superficial da lagoa
+Lixiviou maciçamente matrizes para posterior compostagem da forragem tirada
+N/A
+Abatimento das nuvens poluentes, salvando a mortalidade de macrófitas periféricas
+Ghaly et al. (2013)
+Fish processing wastes as a potential source of proteins, amino acids and oils: a critical review
+Canadá
+Journal of Microbial and Biochemical Technology
+Resíduos cadavéricos triturados (espinhas, peles e caldos de abate)
+Indústria de Aquafeed Global
+Prensagem e hidrólise bioquímica dos ossos e peles cruas em fábrica
+N/A
+Cria blocos concentrados repletos de Ômegas nobres inatingíveis no plantio comum
+Permite crescimentos biometabólicos intensos em plantéis de frangos, peixes e suínos
+Usman et al. (2022)
+Gelatin extraction from fish waste and potential applications in food sector
+Global
+International Journal of Food Science and Technology
+Peles fibrosas e dejetos industriais da raspagem do pescado
+Manufaturação de Ligantes Racionais
+Hidrólise para extrair colágeno peptídico e gelatina estrutural da carcaça
+N/A
+Ótima utilidade na peletização, mantendo a dieta coesa sem derreter na água
+Maximiza a digestibilidade inibindo o desperdício turvo e facilitando a mastigação integral no tanque
+Desai et al. (2022)
+Utilization of Fish Waste as a Value-Added Ingredient: Sources and Bioactive Properties of 
+Fish Protein Hydrolysate
+Internacional
+Sustainable Fish Production and Processing (Livro)
+Rejeitos subaproveitados das margens da pesca
+Formulações Zootécnicas Imunológicas
+Aplicação liofilizada como Hidrolisado de Proteína de Peixe (FPH)
+N/A
+Entrega Peptídeos Bioativos cruciais induzindo respostas 
+anti-radicais celulares
+Impacta suprimindo mortalidades virais secundárias, blindando o trato do 
+animal alimentado
+Chaijaroen & Thongruang (2016)
+Extraction, characterization and activity of digestive enzyme from Nile tilapia viscera waste
+Tailândia
+International Food Research Journal
+Purgas intestinais e vísceras estripadas de abates das Tilápias-do-nilo
+Indústria de Biorrefinaria Bioquímica
+Isolamento molecular em pastas para pré-digerir sementes cruas nas rações comerciais
+N/A
+Multiplica severamente a digestibilidade enzimática nas farinhas grosseiras oferecidas nos currais
+Corta as constipações dos peixes intensos mantendo as calhas metabólicas fluindo de forma limpa
+Duan et al. (2020)
+Life Cycle Assessment of Anaerobic Digestion of Pig Manure Coupled with Different Digestate Treatment Technologies
+China
+Environment International
+Carga do chorume gerado nas fazendas suínas intensivas
+Macro-Metanogênese
+Confinamento do caldo com matrizes tecnológicas de digestato final combinadas
+Variou: mitiga GEEs, mas o excesso não oxidado gerou contaminações secundárias no solo
+N/A
+Validou na perspectiva global que fechar esse ciclo salva a bacia, não asfixiando os mananciais hídricos por lixiviação
+Tigini et al. (2016)
+Is Digestate Safe? A Study on Its Ecotoxicity and Environmental Risk on a Pig Manure
+Itália
+Science of the Total Environment
+Pastas de digestato cruas e efluentes semi-ativos da digestão de suínos
+Engenharia Agronômica
+Escoamentos na irrigação superficial de mudas submetidas à análise bio-indicadora
+Provou ser tolerável até certos limites de Nitrogênio na rizosfera sem ser letal aos brotos
+N/A
+Previne mortes por acidificação nas estufas integradas, validando a sustentabilidade desse uso cíclico
+Zhao et al. (2022)
+Attached Cultivation of Microalgae on Rational Carriers for Swine Wastewater Treatment and Biomass Harvesting
+China
+Bioresource Technology
+Caldos das águas poluídas pós-tratamento suíno com excessos de N
+Aquicultura Algal Fixada
+Painéis transportadores de biofilme algal filtrando a poluição de passagem
+N/A
+Ofereceu colheitas massivas mais enxutas para serem moídas e servidas aos onívoros
+Redução contundente de bactérias necróticas na água provando um habitat purificado colateral
+Zhou et al. (2019)
+Pretreatment of Pig Manure Liquid Digestate for Microalgae 
+Cultivation via Innovative Flocculation-Biological Contact Oxidation...
+China
+Science of the Total Environment
+Licores fecais escuros vindos da digestão suína sem 
+pré-tratamento (Digestate)
+Bio-Fotobiorreatores
+Carga poluidora clareada antecipadamente por 
+contato de oxidação bruta e floculação
+N/A
+Removeu a opacidade destrutiva propiciando florações 
+puras de ração estuarina densa
+Permitiu triplicar as cinéticas fotossintéticas da biomassa 
+alimentícia em dias sem uso químico cego
+Lee & Tsai (2020)
+Valorization of Value-Added Resources from the Anaerobic Digestion of Swine-Raising Manure for Circular Economy...
+Taiwan
+Fermentation
+Despejos sanitários dos criadouros superpopulosos de porcos
+Matrizes de Circularidade Hídrica Governamental
+Conversão massiva de lagoas em tanques anaeróbios e usinas térmicas interligadas rurais
+Converteu toda a química instável do adubo sintético importado para lama de alta adesão agrária nacional
+N/A
+Melhoria dos balanços macroambientais das granjas suínas mitigando infrações por maus cheiros na bacia urbana vizinha
+Pena et al. (2017)
+Potential of duckweed for swine wastewater nutrient removal and biomass valorisation through 
+anaerobic co-digestion
+Portugal
+Journal of Sustainable Development of Energy, Water and Environment Systems
+Lama líquida vazada da alta engorda de suínos em lagoas rasas eutrofizadas
+Integração com Macrófitas
+Mantas foliares densas esticadas em consórcio para consumir as nuvens de N/P seguidas 
+por re-digestão anaeróbia
+Retribuiu um extrato húmico perfeito sem patógenos agressivos
+Retém proteína verde passível de voltar nos cochos aviários se 
+tratada contra verminoses
+Extraiu a poluição estranguladora da zona, garantindo zero descarte sujo ao corpo 
+d'água adjacente
+da Borso et al. (2021)
+Biomethane potential of sludges from a brackish water fish hatchery
+Itália
+Applied Sciences
+Rejeitos e matrizes dos berçários de peixe salobros decantadas
+Biometanogênese Energética
+Oferta em bio-digestores sob inóculos tolerantes à altíssimas salinidades limitantes
+Subproduto gerado sem a corrosão do sal na estabilização biológica secundária
+N/A
+Sucesso de conversão energética onde o alto sal mataria reatores de estercos convencionais paralisando fazendas litorâneas
+Conroy & Couturier (2010)
+Dissolution of minerals during hydrolysis of fish waste solids
+Canadá
+Aquaculture
+Fezes puras precipitadas de engorda truteira estrita
+Hidrodinâmica Química de RAS
+Retenções nos hidrolisadores de purga por lodos ativados para evitar acidificação
+N/A
+Ressuscitou massas essenciais de micro-íons alcalinos minerais voltando para a coluna 
+hídrica dos filhotes
+Acabou com os picos asfixiantes sem gastos em tamponadores corretivos e salvou a sanidade global dos 
+cultivos intensos
+Summerfelt et al. (1999)
+Aquaculture sludge removal and stabilization within created wetlands
+EUA
+Aquacultural Engineering
+Lama lixiviada de altas baterias de pesca concentradas na truticultura americana
+Pantanais Construídos passivos (Wetlands ecológicos)
+Inundação gravitacional dos córregos simulando biomas alagadiços estáticos
+Converteu toda matriz asfixiante num solo turfoso úmido, perfeito para vida biológica silvestre
+N/A
+Barreira ecológica isolou infecções colaterais com alta produtividade verde, fechando ciclo rural sem usar elétricos
+Hendrickx et al. (2009)
+The effect of operating conditions on aquatic worms eating waste sludge
+Holanda
+Water Research
+Restolhos viscosos (Waste Sludge) entupidores em tubos clarificadores dos peixes
+Vermicompostagem Hídrica Viva
+Infestação direcionada de oligoquetas engolindo toneladas das calhas do sistema
+N/A
+Criou isca de proteína zootécnica recolhida das fezes convertidas nos intestinos da minhoca aquática
+Depreciou agressivamente todo o gasto local do produtor, devolvendo energia ao filé servindo de superalimento
+Moursy et al. (2019)
+Potentials of the use of brackish ground water in integrated aqua-agriculture systems
+Egito
+J Egypt Acad Soc Environ Dev
+Água salobra suja da recria massiva de peixes densos no semi-árido
+Sistemas Integrados em Zonas Desérticas (IAAS)
+Bombeamento bruto aos pés de canteiros folhosos nas areias de regiões com escassez hídrica
+Reteve toda a umidade orgânica com Nitrogênio blindado transformando o pó estéril em viveiros vegetais férteis
+Crescimento vegetal massivo gerando forragens para mastigação bovina na escassez hídrica
+Solucionou a perda poluidora de resíduo, convertendo-a em pilar da segurança alimentar nacional
+Fonte: Elaborado pela autora (2026)
+O Quadro
+ 9 sistematiza 38 estudos que documentam o uso de resíduos animais — provenientes da aquicultura, da avicultura, da suinocultura e da pecuária bovina — como insumos em sistemas produtivos cruzados. O que distingue ess
+o Quadro
+ das anteriores é o alcance das cadeias envolvidas: os resíduos não circulam apenas dentro da aquicultura, mas atravessam fronteiras setoriais, convertendo dejetos de uma atividade em matéria-prima de outra. Essa integração, documentada em contextos que vão do semiárido egípcio às fazendas de salmão norueguesas, consolida empiricamente o modelo da bioeconomia integrativa.
+A valorização bioquímica de vísceras e carcaças de peixes representa uma das rotas mais consolidadas d
+o Quadro
+. A hidrólise de ossos e peles cruas gera matrizes ricas em aminoácidos e óleos com aplicação direta na indústria global de aquafeed, eliminando parte da dependência da pesca de redução como fonte de farinha (Ghaly et al., 2013). Em nível molecular, as enzimas digestivas extraídas das vísceras descartadas de tilápia, incluindo celulases, proteases e lipases, foram aplicadas na pré-digestão de sementes cruas incorporadas às rações, aumentando a digestibilidade e prevenindo constipações em peixes confinados (Chaijaroen & Thongruang, 2016). O processamento desses rejeitos na forma de Hidrolisados de Proteína de Peixe (FPH) produz peptídeos bioativos que fortalecem a imunidade do trato digestivo dos animais alimentados, suprimindo respostas inflamatórias e virais celulares (Desai et al., 2022). A extração de colágeno e gelatina das carcaças complementa esse conjunto, com aplicação na peletização das rações: a gelatina mantém a dieta fisicamente coesa na água, reduz a turbidez do tanque e maximiza a assimilação pelo animal (Usman et al., 2022).
+A bioconversão entomológica e bentônica expõe, com clareza, a tensão entre potencial nutricional e risco toxicológico que percorre toda 
+o Quadro
+. A alimentação direta de larvas de mosca-soldado-negra com lodo de salmão gera biomassa com 26 a 28% de proteína bruta e perfil lipídico rico, mas as larvas bioacumulam cádmio e chumbo presentes no lodo, tornando a farinha resultante inapta para uso na cadeia alimentar europeia (Belghit et al., 2024). Quando as mesmas moscas se alimentam de sobras de abate, matriz biologicamente mais limpa, ocorre transferência expressiva de ácidos graxos poli-insaturados sem a contaminação metálica, validando a rota entomológica desde que a qualidade do substrato seja controlada (St-Hilaire et al., 2007). O processamento de lodo fresco de RAS pelas larvas foi também avaliado por Rossi et al. (2023) e Schmitt et al. (2019), que documentaram assimilação energética adequada e geração de frass com valor agronômico como adubo. No ambiente bentônico marinho, o pepino-do-mar (
+Parastichopus tremulus
+) assimila o carbono das fezes de salmão depositadas no leito das gaiolas, prevenindo a formação de zonas anóxicas e gerando coproduto com valor comercial expressivo nos mercados asiáticos (Sunde & Christophersen, 2022). Em sistemas de recirculação, oligoquetas aquáticas desentopem ativamente lodos espessos em biorreatores, gerando biomassa proteica de alto valor que pode ser reintroduzida diretamente como alimento vivo nos tanques de peixes (Hendrickx et al., 2009).
+A integração entre aquicultura e agricultura em zonas áridas e semiáridas documenta uma das aplicações mais estratégicas d
+o Quadro
+. O efluente salobro de cultivos intensivos de bagre, ao ser direcionado para a fertirrigação de sorgo em zonas desérticas do Egito, não apenas viabilizou o crescimento da planta em condições de escassez hídrica, mas alterou favoravelmente a composição das frações de Fibra em Detergente Neutro (NDF) e Fibra em Detergente Ácido (ADF), resultando em forragem de alta digestibilidade para ruminantes (Kimera et al., 2024). Em contexto análogo, a aplicação de águas salobras de piscicultura na irrigação de canteiros no semiárido egípcio demonstrou que o passivo hídrico da 
+aquicultura pode ser convertido em pilar da segurança alimentar regional (Moursy et al., 2019). Em sistemas de fitorremediação multitrófica, a lentilha-d'água (
+Lemna
+ sp.) processa o escoamento dos canais de peixe e produz frondes com teor proteico bruto superior a 20%, reduzindo o custo de aquisição de ração sem comprometer a qualidade nutricional do sistema (Paolacci et al., 2022). O lodo acumulado nos fundos de viveiros de peixe, quando espalhado diretamente sobre lavouras forrageiras, forneceu suprimento orgânico estrutural a solos degradados e resultou em pastagem de capim com crescimento superior ao controle, com impacto nutricional comprovado para bovinos em regime de pastoreio (Haque et al., 2016).
+A valorização de licores suínos e leiteiros por meio de microalgas representa um eixo de fronteira com implicações que extrapolam o setor aquícola. Digestatos líquidos de suinocultura, quando diluídos e adicionados ao meio de cultivo de microalgas em água salobra, sustentam crescimento algal expressivo sem diferença significativa em relação a fertilizantes químicos convencionais, gerando biomassa aplicável na alimentação de rotíferos, copépodes e bivalves (Chang et al., 2023). O problema da opacidade e toxicidade dos digestatos brutos, que inibiriam a fotossíntese, foi contornado por pré-tratamento via floculação e oxidação biológica por contato, o que possibilitou triplicar as cinéticas de crescimento algal nos biorreatores iluminados (Zhou et al., 2019). Tapetes fixos de algas (
+Algal Turf Scrubbers
+) inundados por efluentes de gado leiteiro promoveram crescimento acelerado de biomassa perifítica rica em fósforo, com dupla função: bloqueio da eutrofização nas bacias receptoras e recuperação do nutriente para reintegração em formulações de rações avícolas (Pizarro et al., 2002; Mulbry et al., 2008; Kebede-Westhead et al., 2006). A lentilha-d'água em consórcio com codigestão anaeróbia capturou integralmente o nitrogênio e o fósforo de lagoas de suinocultura eutrofizadas, gerando extrato húmico sem patógenos e biomassa proteica com potencial de reintrodução nos cochos aviários (Pena et al., 2017).
+A metanogênese a partir de dejetos animais documenta ganhos energéticos expressivos, mas também expõe riscos epidemiológicos que se estendem para além da fazenda. O processamento de estercos bovinos, suínos e de búfalos em biodigestores de cúpula em regiões rurais da Ásia, Brasil e China viabilizou aquecimento local e redução de custos elétricos durante as entressafras (Kandhro et al., 2022; Resende et al., 2016; Lee & Tsai, 2020). Na aquicultura, a digestão anaeróbia dupla com cloreto de ferro (FeCl₃) extraiu volumes expressivos de biometano de lodos de retrolavagem de RAS, com o digestato resultante aplicado como fertilizante agrário (Lobanov et al., 2023). Avaliações de Ciclo de Vida (LCA) confirmaram que o confinamento do chorume suíno em digestores reduz substancialmente as emissões de gases de efeito estufa em perspectiva global (Duan et al., 2020). O risco emerge na etapa seguinte: a aspersão do digestato cru sobre campos de cultivo como adubo demonstrou ser insuficiente para bloquear a migração de antibióticos intactos e genes de resistência antimicrobiana (ARG) dos rebanhos para a superfície dos vegetais, configurando um vetor direto de contaminação da cadeia alimentar humana (Pu et al., 2018). Esse achado reposiciona a gestão do digestato como questão de saúde pública, não apenas de engenharia agronômica.
+Do ponto de vista da substituição de insumos convencionais, 
+o Quadro
+ documenta a viabilidade de farinhas de subprodutos avícolas como substitutos da farinha de peixe na alimentação de espécies aquícolas. Em douradas do mar, a substituição escalonada por farinha de penas hidrolisada não comprometeu a digestibilidade proteica, a composição corporal nem a expressão gênica dos animais (Psofakis et al., 2020). Em robalos híbridos, a farinha de subprodutos de aves supriu integralmente os níveis de aminoácidos necessários à conversão basal sem deprimir o ganho de peso (Rawles et al., 2009). A 
+Avaliação de Ciclo de Vida aplicada à cadeia do camarão confirmou que a substituição da farinha de peixe por essas alternativas reduz as áreas desmatadas exigidas pelo farelo de soja no balanço global de emissões (Al Eissa et al., 2022).
+Em conjunto, os estudos d
+o Quadro
+ 9 estabelecem que a bioeconomia integrativa entre setores produtivos deixou de ser uma promessa conceitual e passou a ser um campo de aplicação documentado em múltiplos contextos geográficos e zootécnicos. A condição que permanece é a mesma identificada nas tabelas anteriores: ao entrelaçar lodos aquáticos, efluentes de granjas e organismos necrófagos de volta aos cochos de ração, o produtor assume o dever contínuo de rastrear a migração de metais tóxicos e de genes de resistência bacteriana ao longo de cadeias que, por sua própria natureza integrativa, ampliam o alcance de qualquer contaminante que não seja adequadamente interceptado
+CONSIDERAÇÕES FINAIS
+Esta revisão sistemática de literatura reuniu e sistematizou um corpus expressivo de estudos sobre a valorização de dejetos e resíduos aquícolas, organizando-os em nove quadros temáticos que percorreram, progressivamente, a caracterização dos efluentes, as tecnologias de tratamento, as rotas de valorização em coprodutos, os indicadores de qualidade da água, os efeitos produtivos e econômicos do reaproveitamento, as barreiras à consolidação em escala, as lacunas de conhecimento e, por fim, a integração intersetorial com a agricultura, a avicultura e a suinocultura. O percurso analítico construído ao longo dos quadros permite afirmar, com base empírica sólida, que a gestão de resíduos aquícolas deixou de ser uma questão periférica de manejo ambiental para ocupar posição central na discussão sobre a sustentabilidade e a viabilidade econômica do setor.
+Os resultados da RSL confirmaram a hipótese que orientou este trabalho: os efluentes e resíduos gerados pela aquicultura carregam valor biológico, químico e energético que pode ser recuperado e reintegrado ao sistema produtivo. Essa recuperação foi documentada em múltiplas rotas — biogás, farinha entomológica, biomassa microalgal, forragem agrícola, biofilme bentônico, óleos ricos em DHA — e em contextos geográficos e produtivos bastante distintos, do semiárido egípcio à costa norueguesa, dos sistemas de recirculação de água doce aos viveiros salobros de camarão. A diversidade de abordagens encontrada na literatura reforça que não existe uma solução única e universalizável: o tipo de resíduo, a escala da operação, o sistema de cultivo e o marco regulatório local condicionam, de forma determinante, qual rota de valorização é técnica e economicamente viável.
+A análise integrada dos quadros revelou, contudo, um padrão que atravessa toda a literatura revisada: a tensão persistente entre o que a ciência demonstra ser possível e o que as condições reais de produção permitem implementar. Tecnologias como os reatores biológicos de membrana, os fotorreatores solares para degradação de antibióticos e os sistemas de biodessalinização por microalgas extremófilas apresentaram resultados promissores em condições controladas, mas esbarram em custos operacionais elevados, exigências de escala volumétrica expressiva ou limitações de infraestrutura que restringem sua adoção pelos produtores, especialmente os de menor porte. O mesmo padrão se repete na valorização entomológica: a mosca-soldado-negra processa lodo aquícola com eficiência nutricional comprovada, mas 
+a bioacumulação de metais pesados a distancia da aprovação regulatória europeia, e o volume de lodo úmido gerado anualmente só viabiliza o processamento em operações de escala industrial.
+A dimensão regulatória emergiu, ao longo da revisão, como uma das principais variáveis de controle sobre a consolidação da bioeconomia circular na aquicultura. A distância entre o avanço científico e os marcos legais vigentes é documentada em múltiplos contextos: a farinha de inseto impedida de circular na cadeia alimentar europeia por bioacumulação de cádmio; o pepino-do-mar de valor comercial expressivo aguardando certificação sanitária que sua origem bentônica dificulta; os peixes cultivados em águas residuais tratadas enfrentando rejeição de mercado por ausência de órgãos acreditadores em países em desenvolvimento. Em todos esses casos, a solução técnica precede a resposta institucional, e a lacuna entre as duas representa, na prática, a diferença entre uma inovação que permanece em laboratório e uma que chega ao mercado.
+A questão da resistência antimicrobiana merece destaque particular nas considerações desta revisão. Os estudos de Salgado-Caxito et al. (2022) e Pu et al. (2018) demonstraram que o uso de antibióticos na aquicultura e a aplicação de digestatos contaminados em campos agrícolas configuram vetores de transferência de genes de resistência que ultrapassam os limites da fazenda e alcançam a saúde pública humana. Esse achado reposiciona a gestão de efluentes aquícolas como uma questão de Saúde Única, exigindo que as estratégias de valorização de resíduos incorporem protocolos rigorosos de rastreamento e mitigação de contaminantes biológicos, sob pena de que a circularidade produtiva amplifique, em vez de conter, riscos epidemiológicos relevantes.
+Do ponto de vista metodológico, esta RSL identificou lacunas significativas que devem orientar a agenda de pesquisa do setor na próxima década. A fragmentação dos estudos disponíveis, a ausência de protocolos padronizados para produção e aplicação de bioinsumos derivados de resíduos aquícolas e a escassez de dados comparativos robustos entre esses bioinsumos e os insumos comerciais convencionais continuam sendo obstáculos à adoção em larga escala. As ferramentas de Avaliação de Ciclo de Vida disponíveis apresentam limitações na integração de impactos intercontinentais, subestimando a pegada da pesca de redução e da mineração de fósforo utilizadas na cadeia de insumos. A literatura sobre automação e Internet das Coisas está fortemente orientada para contextos de aquicultura corporativa no hemisfério norte, deixando sem resposta adequada as necessidades do produtor artesanal tropical, que opera sob restrições de infraestrutura elétrica e conectividade que tornam as soluções disponíveis inaplicáveis sem adaptação profunda.
+A investigação empírica conduzida a partir dos achados da RSL, com a aplicação de um bioinsumo desenvolvido a partir de efluentes de piscicultura, indicou redução da carga orgânica nos efluentes, melhoria das condições de cultivo e crescimento superior dos organismos testados em relação aos controles. Esses resultados, embora preliminares, são convergentes com a tendência documentada na literatura revisada e reforçam a viabilidade técnica da rota proposta. A consolidação desses achados em estudos com maior escala, maior diversidade de espécies e avaliação abrangente de ciclo de vida é condição para que a proposta avance em direção à aplicação prática.
+O modelo conceitual para sistemas aquícolas integrados proposto neste trabalho, orientado pelos princípios da economia circular, parte do pressuposto de que o efluente não é o fim do processo produtivo, mas o início de outro. Biofiltros microbianos, fitorremediação multitrófica, bioconversão entomológica, 
+digestão anaeróbia e fertirrigação agrícola compõem rotas complementares que, articuladas em função das características de cada sistema e do contexto regulatório local, permitem aproximar a aquicultura de um modelo de produção que minimiza perdas, reduz a dependência de insumos externos e distribui valor ao longo de toda a cadeia. A viabilidade desse modelo, contudo, não depende apenas da ciência: ela exige investimento público em infraestrutura regulatória, programas de certificação acessíveis, formação técnica dos produtores e instrumentos econômicos que tornem a circularidade financeiramente competitiva em relação aos insumos convencionais.
+A aquicultura sustentável não se resolve em um único quadro analítico nem em uma única tecnologia. Ela se constrói na convergência entre o rigor científico que caracteriza as melhores pesquisas reunidas nesta revisão e a capacidade institucional de transformar esse conhecimento em políticas, protocolos e práticas que cheguem até o produtor — inclusive e especialmente aquele que opera nas margens do sistema formal, sem acesso às soluções de ponta documentadas nos estudos do hemisfério norte. Preencher essa distância é, possivelmente, o desafio mais relevante que este campo tem diante de si.
+REFERÊNCIAS
+ADAMS, C. I. M. et al. 
+Diatom community responses to long-term multiple stressors at Lake Gusinoye, Siberia. 
+Geography and Environment
+, v. 6, n. 1, e00060, 2019.
+AL EISSA, A.; CHEN, P.; BROWN, P. B.; HUANG, J.-Y. Effects of feed formula and farming system on the environmental performance of shrimp production chain from a life cycle perspective. 
+Journal of Industrial Ecology
+, v. 26, n. 6, p. 2006–2019, 2022.
+BARRA, R. et al. Endocrine disruptor impacts on fish from Chile: the influence of wastewaters. 
+Frontiers in Endocrinology
+, v. 12, n. 611281, 2021.
+BARTEK, L.; STRID, I.; HENRYSON, K. et al. Life cycle assessment of fish oil substitute produced by microalgae using food waste. 
+Sustainable Production and Consumption
+, v. 27, p. 2002–2021, 2021.
+BARTOLOMEU, M. et al. Photodynamic inactivation of microorganisms in different water matrices. 
+Photochemical & Photobiological Sciences
+, v. 20, p. 1149–1165, 2021.
+BELGHIT, I. et al. Aquaculture sludge as feed for black soldier fly: transfer of chemical and biological contaminants and nutrients. 
+Waste Management
+, v. 187, p. 39–49, 2024.
+CARDOSO, A. C.; BURATTO, V. M.; TENFEN, H.; OWATARI, M. S.; LAPA, K. R. Moving bed biofilm reactor for 
+Pimelodus maculatus
+ reared in RAS: start-up maturation, bioreactor microbiome and nitrogen removal. 
+Water Biology and Security
+, v. 3, n. 100251, 2024.
+CHAIJAROEN, T.; THONGRUANG, C. Extraction, characterization and activity of digestive enzyme from Nile tilapia (
+Oreochromis niloticus
+) viscera waste. 
+International Food Research Journal
+, v. 23, n. 4, p. 1432–1438, 2016.
+CHANG, J. et al. Cultivation of brackish water microalgae for pig manure liquid digestate recycling. 
+Sustainability
+, v. 15, n. 16278, 2023.
+CONROY, J.; COUTURIER, M. Dissolution of minerals during hydrolysis of fish waste solids. 
+Aquaculture
+, v. 298, n. 3-4, p. 220–225, 2010.
+CORRIAS, F. et al. Heavy metals and metalloids bioaccumulation in tissues of brown trout (
+Salmo trutta
+) caught in Sardinian rivers: assessment of human health risk. 
+Environmental Monitoring and Assessment
+, v. 193, n. 585, 2021.
+DA BORSO, F. et al. Biomethane potential of sludges from a brackish water fish hatchery. 
+Applied Sciences
+, v. 11, n. 6, p. 2470, 2021.
+DANSO, G. et al. Households' willingness-to-pay for fish product attributes and implications for market feasibility of wastewater-based aquaculture businesses in Hanoi, Vietnam. 
+Resources
+, v. 6, n. 30, 2017.
+DAO, T. S.; KIM, Y. K. Scaled-up bioconversion of fish waste to liquid fertilizer using a 5 L bioreactor. 
+Journal of Environmental Management
+, v. 92, n. 10, p. 2441–2446, 2011.
+DAVIDSON, J. et al. Integrating activated sludge membrane biological reactors with freshwater RAS: preliminary evaluation of water use, water quality, and rainbow trout 
+Oncorhynchus mykiss
+ performance. 
+Aquacultural Engineering
+, v. 87, n. 102032, 2019.
+DESAI, A. S. et al. Utilization of fish waste as a value-added ingredient: sources and bioactive properties of fish protein hydrolysate. In: RAVISHANKAR, C. N.; GOPAL, T. K. S. (ed.). 
+Sustainable Fish Production and Processing
+. London: Academic Press, 2022. p. 239–266.
+DUAN, N. et al. Life cycle assessment of anaerobic digestion of pig manure coupled with different digestate treatment technologies. 
+Environment International
+, v. 137, n. 105522, 2020.
+FAO. 
+The State of World Fisheries and Aquaculture 2022
+: towards blue transformation. Rome: FAO, 2022.
+FERNANDES, P. M. et al. Sulphate removal by membrane filtration minimizes the risk of hydrogen sulphide formation in fixed bed biofilters. 
+Aquacultural Engineering
+, v. 106, n. 102426, 2024.
+FOX, B. G. et al. A case study: the deployment of a novel in situ fluorimeter for monitoring biological contamination within the urban surface waters of Kolkata, India. 
+Science of the Total Environment
+, v. 813, n. 151893, 2022.
+FRAISSINET, S. et al. Particle uptake by filter-feeding macrofoulers from the Mar Grande of Taranto (Mediterranean Sea, Italy): potential as microplastic pollution bioremediators. 
+Marine Pollution Bulletin
+, v. 188, n. 114613, 2023.
+GHALY, A.; RAMAKRISHNAN, V.; BROOKS, M.; BUDGE, S.; DAVE, D. Fish processing wastes as a potential source of proteins, amino acids and oils: a critical review. 
+Journal of Microbial and Biochemical Technology
+, v. 5, n. 4, p. 107–129, 2013.
+GREGERSEN, K. J. et al. Foam fractionation and ozonation in freshwater recirculating aquaculture systems. 
+Aquacultural Engineering
+, v. 95, n. 102195, 2021.
+HAQUE, M. M. et al. Reuse of fish pond sediments as fertilizer for fodder grass production in Bangladesh: potential for sustainable intensification and improved resource use efficiency. 
+Agriculture, Ecosystems & Environment
+, v. 216, p. 172–179, 2016.
+HELDT, A.; SUITA, S.; DUTRA, F. M.; PEREIRA, A. L.; BALLESTER, E. L. C. Stable isotopes as a method for analysis of the contribution of different dietary sources in the production of 
+Macrobrachium amazonicum
+. 
+Latin American Journal of Aquatic Research
+, v. 47, n. 2, p. 282–291, 2019.
+HENDRICKX, T. L. G. et al. The effect of operating conditions on aquatic worms eating waste sludge in a continuous system. 
+Water Research
+, v. 43, n. 4, p. 943–950, 2009.
+HUBBARD, R.; GASCHO, G.; NEWTON, G. Use of floating vegetation to remove nutrients from swine lagoon wastewater. 
+Transactions of the ASAE
+, v. 47, p. 1963–1972, 2004.
+ILLERA-VIVES, M.; SEOANE LABANDEIRA, S.; BRITO, L. M.; LÓPEZ-FABAL, A.; LÓPEZ-MOSQUERA, M. E. Evaluation of compost from seaweed and fish waste as a fertilizer for horticultural use. 
+Scientia Horticulturae
+, v. 186, p. 101–107, 2015.
+IMTIAZY, M. N. et al. In-reservoir transformation of dissolved organic matter as a function of hydrological flow. 
+Journal of Environmental Management
+, v. 352, n. 120099, 2024.
+JUG-DUJAKOVIĆ, J. et al. Heavy metals in integrated slaughterhouse and fish production. 
+Water
+, v. 16, n. 94, 2024.
+KANDHRO, B. et al. Seasonal variation in biogas production in reinforced concrete dome biogas plants with buffalo dung in Pakistan. 
+Biomass Conversion and Biorefinery
+, p. 1–15, 2022.
+KEBEDE-WESTHEAD, E. et al. Treatment of swine manure effluent using freshwater algae: production, nutrient recovery and elemental composition. 
+Journal of Applied Phycology
+, v. 18, p. 223–230, 2006.
+KIMERA, F.; MUGWANYA, M.; MADKOUR, K.; DAWOOD, M. A. O.; SEWILAM, H. Maximization of brackish water productivity for the sustainable production of striped catfish (
+Pangasianodon hypophthalmus
+) and grain sorghum (
+Sorghum bicolor
+ (L.) Moench) cultivated under an integrated aquaculture–agriculture system. 
+Environmental Science and Pollution Research
+, v. 31, p. 31878–31895, 2024.
+LE GAL, A.-S. et al. Morphological variations and demographic responses of the Mediterranean pond turtle 
+Mauremys leprosa
+ to heterogeneous aquatic habitats. 
+Environmental Pollution
+, v. 340, n. 122838, 2024.
+LEE, C.-H.; TSAI, W.-T. Valorization of value-added resources from the anaerobic digestion of swine-raising manure for circular economy in Taiwan. 
+Fermentation
+, v. 6, n. 4, p. 1–14, 2020.
+LOBANOV, V. P. et al. Simultaneous biomethane production and nutrient remineralization from aquaculture solids. 
+Aquacultural Engineering
+, v. 101, n. 102328, 2023.
+LOURENÇO, F.; CALADO, R.; MEDINA, I.; AMEIXA, O. M. C. C. Fatty acid profile and 
+Escherichia coli
+ and 
+Salmonella
+ sp. load of wild-caught seaweed fly 
+Fucellia maritima
+ (Haliday, 1838) (Diptera: Anthomyiidae). 
+Insects
+, v. 15, n. 163, 2024.
+LU, J. et al. Nutrient metrics to compare algal photosynthetic responses to point and non-point sources of nitrogen pollution. 
+Ecological Indicators
+, v. 158, n. 111425, 2024.
+LUNDA, R. et al. Recycling biofloc waste as novel protein source for crayfish with special reference to nutritional standards for crayfish production. 
+Scientific Reports
+, v. 10, n. 17337, 2020.
+MIRZAEI, M.; JAZINI, M.; AMINIERSHAD, G.; REFARDT, D. Biodesalination of saline aquaculture wastewater with simultaneous nutrient removal and biomass production using the microalgae 
+Arthrospira
+ and 
+Dunaliella
+ in a circular economy approach. 
+Desalination
+, v. 581, n. 117564, 2024.
+MOURSY, M. et al. Potentials of the use of brackish ground water in integrated aqua-agriculture systems. 
+Journal of the Egyptian Academy of Society for Environmental Development
+, v. 20, p. 117–130, 2019.
+MULBRY, W. et al. Treatment of dairy manure effluent using freshwater algae: algal productivity and recovery of manure nutrients using pilot-scale algal turf scrubbers. 
+Bioresource Technology
+, v. 99, n. 17, p. 8137–8142, 2008.
+NAVADA, S. et al. A salty start: brackish water start-up as a microbial management strategy for nitrifying bioreactors with variable salinity. 
+Science of the Total Environment
+, v. 739, n. 139934, 2020.
+O'NEILL, E. A. et al. Use of next generation sequencing and bioinformatics for profiling freshwater eukaryotic microalgae in a novel peatland integrated multi-trophic aquaculture (IMTA) system: case study from the Republic of Ireland. 
+Science of the Total Environment
+, v. 851, n. 158392, 2022.
+PAOLACCI, S.; STEJSKAL, V.; TONER, D.; JANSEN, M. A. K. Wastewater valorisation in an integrated multitrophic aquaculture system: assessing nutrient removal and biomass production by duckweed species. 
+Environmental Pollution
+, v. 302, n. 119059, 2022.
+PENA, L.; OLIVEIRA, M.; FRAGOSO, R.; DUARTE, E. Potential of duckweed for swine wastewater nutrient removal and biomass valorisation through anaerobic co-digestion. 
+Journal of Sustainable Development of Energy, Water and Environment Systems
+, v. 5, n. 2, p. 127–138, 2017.
+PHAM, T. T. H.; COCHEVELOU, V.; DINH, H. D. K.; BREIDER, F.; ROSSI, P. Implementation of a constructed wetland for the sustainable treatment of inland shrimp farming water. 
+Journal of Environmental Management
+, v. 279, n. 111782, 2021.
+PIZARRO, C. et al. Nitrogen and phosphorus removal rates using small algal turfs grown with dairy manure. 
+Journal of Applied Phycology
+, v. 14, p. 455–460, 2002.
+PRANCKUTĖ, R. Web of Science (WoS) and Scopus: the titans of bibliographic information in today's academic world. 
+Publications
+, v. 9, n. 1, p. 12, 2021.
+PSOFAKIS, P. et al. Effect of fishmeal replacement by hydrolyzed feather meal on growth performance, proximate composition, digestive enzyme activity, haematological parameters and growth-related gene expression of gilthead seabream (
+Sparus aurata
+). 
+Aquaculture
+, v. 521, n. 735006, 2020.
+PU, C. et al. Impact of direct application of biogas slurry and residue in fields: in situ analysis of antibiotic resistance genes from pig manure through the biogas process. 
+Journal of Hazardous Materials
+, v. 344, p. 441–449, 2018.
+RAMANATHAN, R. et al. Using IoT sensor technologies to reduce waste and improve sustainability in artisanal fish farming in Southern Brazil. 
+Sustainability
+, v. 15, n. 2078, 2023.
+RAWLES, S. D. et al. Evaluation of poultry by-product meal in commercial diets for hybrid striped bass, 
+Morone chrysops
+ × 
+M. saxatilis
+, raised in a recirculating system. 
+Journal of the World Aquaculture Society
+, v. 40, n. 1, p. 141–152, 2009.
+RESENDE, J. A. et al. Seasonal variation on microbial community and methane production during anaerobic digestion of cattle manure in Brazil. 
+Microbial Ecology
+, v. 71, p. 735–746, 2016.
+ROSSI, G.; OJHA, S.; MÜLLER-BELECKE, A.; SCHLÜTER, O. K. Fresh aquaculture sludge management with black soldier fly (
+Hermetia illucens
+ L.) larvae: investigation on bioconversion performances. 
+Scientific Reports
+, v. 13, n. 20982, 2023.
+SALGADO-CAXITO, M. et al. Qualitative risk assessment for antimicrobial resistance among humans from salmon fillet consumption due to the high use of antibiotics against bacterial infections in farmed salmon. 
+Antibiotics
+, v. 11, n. 535, 2022.
+SANTORIO, S. et al. Pilot-scale continuous flow granular reactor for the treatment of extremely low-strength recirculating aquaculture system wastewater. 
+Journal of Environmental Chemical Engineering
+, v. 10, n. 107247, 2022.
+SCHMITT, E. et al. Growth and safety assessment of feed streams for black soldier fly larvae: a case study with aquaculture sludge. 
+Animals
+, v. 9, n. 189, 2019.
+SHARRER, M. J.; TAL, Y.; FERRIER, D.; HANKINS, J. A.; SUMMERFELT, S. T. Membrane biological reactor treatment of a saline backwash flow from a recirculating aquaculture system. 
+Aquacultural Engineering
+, v. 36, p. 159–176, 2007.
+SILVA, V.; INVÊNCIO, I.; SILVA, C. P.; OTERO, M.; LIMA, D. L. D. Photodegradation of oxolinic acid in aquaculture effluents under solar irradiation: is it possible to enhance efficiency by the use of TiO₂/carbon quantum dots composites? 
+Chemosphere
+, v. 308, n. 136522, 2022.
+SILVA, V. et al. A solar flow photo-reactor for antibiotic removal from aquaculture effluents using TiO₂/carbon quantum dots. 
+Chemosphere
+, v. 348, n. 140723, 2024.
+SOUZA, C. F. et al. Grape pomace flour alleviates 
+Pseudomonas aeruginosa
+-induced hepatic oxidative stress in grass carp by improving antioxidant defense. 
+Microbial Pathogenesis
+, v. 135, n. 103621, 2019.
+ST-HILAIRE, S. et al. Fish offal recycling by the black soldier fly produces a foodstuff high in omega-3 fatty acids. 
+Journal of the World Aquaculture Society
+, v. 38, n. 2, p. 309–313, 2007.
+STAMENKOVIĆ, M.; STEINWALL, E.; NILSSON, A. K.; WULFF, A. Cultivation and photophysiological characteristics of desmids in moderately saline aquaculture wastewater. 
+Journal of Phycology
+, v. 57, p. 726–741, 2021.
+SUMMERFELT, S. T. et al. Aquaculture sludge removal and stabilization within created wetlands. 
+Aquacultural Engineering
+, v. 19, n. 2, p. 81–92, 1999.
+SUNDE, J.; CHRISTOPHERSEN, G. Consumption and assimilation of salmon net pen fouling debris by the red sea cucumber 
+Parastichopus tremulus
+. 
+Frontiers in Marine Science
+, v. 9, n. 1052968, 2022.
+TIGINI, V. et al. Is digestate safe? A study on its ecotoxicity and environmental risk on a pig manure and on a pig manure/maize mixture. 
+Science of the Total Environment
+, v. 551-552, p. 127–132, 2016.
+TSUKUDA, S. et al. Heterotrophic denitrification of aquaculture effluent using fluidized sand biofilters. 
+Aquacultural Engineering
+, v. 64, p. 49–59, 2015.
+USMAN, M. et al. Gelatin extraction from fish waste and potential applications in food sector: a review. 
+International Journal of Food Science and Technology
+, v. 57, n. 7, p. 4051–4063, 2022.
+VANDERZWALMEN, M. et al. The effect of substrate on water quality in ornamental fish tanks. 
+Animals
+, v. 12, n. 2679, 2022.
+VIJAYAN, L. et al. Utilization of sustainable agri-waste watermelon rind for fishmeal in 
+Labeo rohita
+ diets: effects on nutritional indices, hemato-biochemical properties, histoarchitechtural traits, amino acid and fatty acid profiles. 
+Aquaculture Reports
+, v. 36, n. 102045, 2024.
+VIJUKSUNGSITH, P. et al. Removal and reuse of phosphorus from aquaculture water using activated carbon-based CaO₂ nanoparticles. 
+Environmental Technology & Innovation
+, v. 32, n. 103327, 2023.
+WANG, X. et al. Enrichment of polystyrene microplastics induces histological damage, oxidative stress, Keap1-Nrf2 signaling pathway-related gene expression in loach juveniles (
+Paramisgurnus dabryanus
+). 
+Ecotoxicology and Environmental Safety
+, v. 237, n. 113540, 2022.
+WANG, Y. et al. Increasing fish production in recirculating aquaculture system by integrating a biofloc-worm reactor for protein recovery. 
+Water Research X
+, v. 24, n. 100246, 2024.
+WANG, Z. et al. Influence and characteristics of 
+Bacillus stearothermophilus
+ in ammonia reduction during layer manure composting. 
+Ecotoxicology and Environmental Safety
+, v. 183, n. 109593, 2019.
+WU, J. et al. Bioextractive aquaculture as an alternative nutrient management strategy for water resource recovery facilities. 
+Water Research
+, v. 220, n. 118673, 2022.
+ZARANTONIELLO, M. et al. Growth and welfare status of giant freshwater prawn (
+Macrobrachium rosenbergii
+) post-larvae reared in aquaponic systems and fed diets including enriched black soldier fly (
+Hermetia illucens
+) prepupae meal. 
+Animals
+, v. 13, n. 715, 2023.
+ZHAO, Y. et al. Attached cultivation of microalgae on rational carriers for swine wastewater treatment and biomass harvesting. 
+Bioresource Technology
+, v. 350, n. 126948, 2022.
+ZHOU, W. et al. Pretreatment of pig manure liquid digestate for microalgae cultivation via innovative flocculation-biological contact oxidation. 
+Science of the Total Environment
+, v. 694, n. 133566, 2019.
