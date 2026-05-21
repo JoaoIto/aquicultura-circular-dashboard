@@ -17,6 +17,7 @@ export interface QuadroSectionProps {
   charts: ChartDef[];
   filterKey?: string;
   filterLabel?: string;
+  forceView?: 'tabela' | 'graficos';
 }
 
 export function QuadroSection({
@@ -28,9 +29,11 @@ export function QuadroSection({
   columns,
   charts,
   filterKey,
-  filterLabel
+  filterLabel,
+  forceView
 }: QuadroSectionProps) {
   const [activeTab, setActiveTab] = useState<'tabela' | 'graficos'>('tabela');
+  const currentView = forceView || activeTab;
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedPais, setSelectedPais] = useState('Todos');
   const [selectedFilter, setSelectedFilter] = useState('Todos');
@@ -75,11 +78,12 @@ export function QuadroSection({
         <p className="text-gray-600 max-w-4xl">{descricao}</p>
       </div>
 
+      {!forceView && (
       <div className="bg-white border border-gray-200 p-1 rounded-xl shadow-sm mb-6 inline-flex">
         <button
           onClick={() => setActiveTab('tabela')}
           className={`flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
-            activeTab === 'tabela' ? 'bg-blue-50 text-blue-700 shadow-sm' : 'text-gray-600 hover:bg-gray-50'
+            currentView === 'tabela' ? 'bg-blue-50 text-blue-700 shadow-sm' : 'text-gray-600 hover:bg-gray-50'
           }`}
         >
           <TableIcon className="w-4 h-4" />
@@ -89,7 +93,7 @@ export function QuadroSection({
           <button
             onClick={() => setActiveTab('graficos')}
             className={`flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
-              activeTab === 'graficos' ? 'bg-blue-50 text-blue-700 shadow-sm' : 'text-gray-600 hover:bg-gray-50'
+              currentView === 'graficos' ? 'bg-blue-50 text-blue-700 shadow-sm' : 'text-gray-600 hover:bg-gray-50'
             }`}
           >
             <BarChart2 className="w-4 h-4" />
@@ -97,6 +101,7 @@ export function QuadroSection({
           </button>
         )}
       </div>
+      )}
 
       {/* Filters Area */}
       <div className="bg-gray-50 border border-gray-200 rounded-xl p-4 mb-6 flex flex-col md:flex-row gap-4 items-center">
@@ -145,7 +150,7 @@ export function QuadroSection({
 
       {/* Content Area */}
       <div className="animate-in fade-in slide-in-from-bottom-4 duration-500">
-        {activeTab === 'tabela' ? (
+        {currentView === 'tabela' ? (
           <DataTable data={filteredData} columns={columns} />
         ) : (
           <div className={`grid grid-cols-1 ${charts.length > 1 ? 'lg:grid-cols-2' : ''} gap-6`}>

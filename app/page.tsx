@@ -2,6 +2,8 @@
 
 import React, { useState, useMemo } from "react";
 import { 
+  Table as TableIcon,
+  BarChart2,
   FileText, 
   Globe, 
   Fish, 
@@ -21,6 +23,10 @@ import { quadro2Data, quadro3Data, quadro4Data, quadro5Data, quadro6Data, quadro
 
 export default function Dashboard() {
   const { data, circularityData, loading } = useDashboardData();
+
+  // Navigation State
+  const [activeQuadro, setActiveQuadro] = useState<number>(1);
+  const [globalView, setGlobalView] = useState<'tabelas' | 'graficos'>('tabelas');
 
   // Filters state
   const [searchTerm, setSearchTerm] = useState("");
@@ -168,20 +174,60 @@ export default function Dashboard() {
 
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
         
-        {/* Navigation Anchors */}
-        <div className="bg-white border border-gray-200 rounded-xl p-2 shadow-sm overflow-x-auto whitespace-nowrap flex gap-2 sticky top-24 z-10">
-          <a href="#q1" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q1: Geral</a>
-          <a href="#q2" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q2: Variáveis</a>
-          <a href="#q3" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q3: Tratamento</a>
-          <a href="#q4" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q4: Coprodutos</a>
-          <a href="#q5" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q5: Água</a>
-          <a href="#q6" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q6: Efeitos</a>
-          <a href="#q7" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q7: Barreiras</a>
-          <a href="#q8" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q8: Lacunas</a>
-          <a href="#q9" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q9: Integração</a>
+        {/* Top Level View Toggle */}
+        <div className="flex justify-center mb-8">
+          <div className="bg-white border border-gray-200 p-1 rounded-xl shadow-sm inline-flex">
+            <button
+              onClick={() => setGlobalView('tabelas')}
+              className={`flex items-center gap-2 px-6 py-3 rounded-lg font-medium transition-colors ${
+                globalView === 'tabelas' ? 'bg-blue-50 text-blue-700 shadow-sm' : 'text-gray-600 hover:bg-gray-50'
+              }`}
+            >
+              <TableIcon className="w-5 h-5" />
+              Base de Dados (Tabelas)
+            </button>
+            <button
+              onClick={() => setGlobalView('graficos')}
+              className={`flex items-center gap-2 px-6 py-3 rounded-lg font-medium transition-colors ${
+                globalView === 'graficos' ? 'bg-blue-50 text-blue-700 shadow-sm' : 'text-gray-600 hover:bg-gray-50'
+              }`}
+            >
+              <BarChart2 className="w-5 h-5" />
+              Dashboard (Gráficos)
+            </button>
+          </div>
         </div>
 
-        {/* KPIs */}
+        {/* Navigation Tabs */}
+        <div className="bg-white border border-gray-200 rounded-xl p-2 shadow-sm overflow-x-auto whitespace-nowrap flex gap-2 sticky top-24 z-20">
+          {[
+            { id: 1, label: "Q1: Geral" },
+            { id: 2, label: "Q2: Variáveis" },
+            { id: 3, label: "Q3: Tratamento" },
+            { id: 4, label: "Q4: Coprodutos" },
+            { id: 5, label: "Q5: Água" },
+            { id: 6, label: "Q6: Efeitos" },
+            { id: 7, label: "Q7: Barreiras" },
+            { id: 8, label: "Q8: Lacunas" },
+            { id: 9, label: "Q9: Integração" }
+          ].map(q => (
+            <button
+              key={q.id}
+              onClick={() => setActiveQuadro(q.id)}
+              className={`px-4 py-2 text-sm font-semibold rounded-lg transition-colors ${
+                activeQuadro === q.id 
+                  ? 'bg-black text-white shadow-md' 
+                  : 'text-gray-600 hover:bg-gray-100'
+              }`}
+            >
+              {q.label}
+            </button>
+          ))}
+        </div>
+
+        {activeQuadro === 1 && (
+          <div className="space-y-8 animate-in fade-in duration-500">
+            {/* KPIs */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="bg-white border border-gray-200 p-6 rounded-2xl shadow-sm flex items-center gap-4 hover:border-gray-300 transition-colors">
             <div className="p-3 bg-gray-100 rounded-xl">
@@ -287,6 +333,7 @@ export default function Dashboard() {
         )}
 
         {/* Data Table */}
+        {globalView === 'tabelas' && (
         <div id="q1" className="scroll-mt-32 bg-white border border-gray-200 rounded-2xl shadow-sm overflow-hidden mt-8">
           <div className="px-6 py-5 border-b border-gray-200 flex justify-between items-center bg-gray-50">
             <div>
@@ -360,10 +407,15 @@ export default function Dashboard() {
             </div>
           )}
         </div>
+        )}
+        </div>
+        )}
 
         {/* Novos Quadros (Q2 a Q9) */}
         
-        <QuadroSection
+        {activeQuadro === 2 && (
+          <QuadroSection
+          forceView={globalView === 'tabelas' ? 'tabela' : 'graficos'}
           id="q2"
           numero={2}
           titulo="Matriz Completa de Variáveis Aquícolas"
@@ -372,7 +424,7 @@ export default function Dashboard() {
           filterKey="sistema"
           filterLabel="Sistema"
           columns={[
-            { key: 'referencia', label: 'Referência', minWidth: '180px' },
+            { key: 'referencia', label: 'Referência', minWidth: '180px', render: (row: any) => <a href={`https://scholar.google.com/scholar?q=${encodeURIComponent(row.referencia)}`} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">{row.referencia}</a> },
             { key: 'sistema', label: 'Sistema de Cultivo' },
             { key: 'especie', label: 'Espécie' },
             { key: 'zootecnico', label: 'Desempenho Zootécnico' },
@@ -391,7 +443,11 @@ export default function Dashboard() {
           ]}
         />
 
+        )}
+
+        {activeQuadro === 3 && (
         <QuadroSection
+          forceView={globalView === 'tabelas' ? 'tabela' : 'graficos'}
           id="q3"
           numero={3}
           titulo="Tecnologias de Tratamento e Valorização"
@@ -400,7 +456,7 @@ export default function Dashboard() {
           filterKey="categoria"
           filterLabel="Categoria"
           columns={[
-            { key: 'referencia', label: 'Referência', minWidth: '180px' },
+            { key: 'referencia', label: 'Referência', minWidth: '180px', render: (row: any) => <a href={`https://scholar.google.com/scholar?q=${encodeURIComponent(row.referencia)}`} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">{row.referencia}</a> },
             { key: 'categoria', label: 'Categoria' },
             { key: 'tecnologia', label: 'Tecnologia' },
             { key: 'processo', label: 'Processo' },
@@ -418,7 +474,11 @@ export default function Dashboard() {
           ]}
         />
 
+        )}
+
+        {activeQuadro === 4 && (
         <QuadroSection
+          forceView={globalView === 'tabelas' ? 'tabela' : 'graficos'}
           id="q4"
           numero={4}
           titulo="Valorização de Dejetos em Coprodutos"
@@ -427,7 +487,7 @@ export default function Dashboard() {
           filterKey="coproduto"
           filterLabel="Coproduto"
           columns={[
-            { key: 'referencia', label: 'Referência', minWidth: '180px' },
+            { key: 'referencia', label: 'Referência', minWidth: '180px', render: (row: any) => <a href={`https://scholar.google.com/scholar?q=${encodeURIComponent(row.referencia)}`} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">{row.referencia}</a> },
             { key: 'coproduto', label: 'Coproduto' },
             { key: 'tecnologia', label: 'Tecnologia' },
             { key: 'materiaPrima', label: 'Matéria-prima' },
@@ -445,7 +505,11 @@ export default function Dashboard() {
           ]}
         />
 
+        )}
+
+        {activeQuadro === 5 && (
         <QuadroSection
+          forceView={globalView === 'tabelas' ? 'tabela' : 'graficos'}
           id="q5"
           numero={5}
           titulo="Indicadores de Qualidade da Água"
@@ -454,7 +518,7 @@ export default function Dashboard() {
           filterKey="sistemaMatriz"
           filterLabel="Matriz"
           columns={[
-            { key: 'referencia', label: 'Referência', minWidth: '180px' },
+            { key: 'referencia', label: 'Referência', minWidth: '180px', render: (row: any) => <a href={`https://scholar.google.com/scholar?q=${encodeURIComponent(row.referencia)}`} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">{row.referencia}</a> },
             { key: 'sistemaMatriz', label: 'Matriz' },
             { key: 'fisicoQuimico', label: 'Físico-químico' },
             { key: 'nutrientes', label: 'Nutrientes' },
@@ -463,7 +527,11 @@ export default function Dashboard() {
           charts={[]}
         />
 
+        )}
+
+        {activeQuadro === 6 && (
         <QuadroSection
+          forceView={globalView === 'tabelas' ? 'tabela' : 'graficos'}
           id="q6"
           numero={6}
           titulo="Efeitos Produtivos e Econômicos"
@@ -472,7 +540,7 @@ export default function Dashboard() {
           filterKey="pais"
           filterLabel="País"
           columns={[
-            { key: 'referencia', label: 'Referência', minWidth: '180px' },
+            { key: 'referencia', label: 'Referência', minWidth: '180px', render: (row: any) => <a href={`https://scholar.google.com/scholar?q=${encodeURIComponent(row.referencia)}`} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">{row.referencia}</a> },
             { key: 'sistemaOrganismo', label: 'Sistema / Organismo' },
             { key: 'efeitosProdutivos', label: 'Efeitos Produtivos' },
             { key: 'efeitosEconomicos', label: 'Efeitos Econômicos' }
@@ -480,7 +548,11 @@ export default function Dashboard() {
           charts={[]}
         />
 
+        )}
+
+        {activeQuadro === 7 && (
         <QuadroSection
+          forceView={globalView === 'tabelas' ? 'tabela' : 'graficos'}
           id="q7"
           numero={7}
           titulo="Barreiras e Desafios"
@@ -489,7 +561,7 @@ export default function Dashboard() {
           filterKey="tipoBarreira"
           filterLabel="Tipo de Barreira"
           columns={[
-            { key: 'referencia', label: 'Referência', minWidth: '180px' },
+            { key: 'referencia', label: 'Referência', minWidth: '180px', render: (row: any) => <a href={`https://scholar.google.com/scholar?q=${encodeURIComponent(row.referencia)}`} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">{row.referencia}</a> },
             { key: 'sistemaOrganismo', label: 'Sistema' },
             { key: 'tipoBarreira', label: 'Tipo' },
             { key: 'tecnicas', label: 'Barreiras Técnicas' },
@@ -498,7 +570,11 @@ export default function Dashboard() {
           charts={[]}
         />
 
+        )}
+
+        {activeQuadro === 8 && (
         <QuadroSection
+          forceView={globalView === 'tabelas' ? 'tabela' : 'graficos'}
           id="q8"
           numero={8}
           titulo="Oportunidades de Pesquisa e Lacunas"
@@ -507,7 +583,7 @@ export default function Dashboard() {
           filterKey="tema"
           filterLabel="Tema Científico"
           columns={[
-            { key: 'referencia', label: 'Referência', minWidth: '180px' },
+            { key: 'referencia', label: 'Referência', minWidth: '180px', render: (row: any) => <a href={`https://scholar.google.com/scholar?q=${encodeURIComponent(row.referencia)}`} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">{row.referencia}</a> },
             { key: 'tema', label: 'Tema Científico' },
             { key: 'lacunaEngenharia', label: 'Engenharia/Automação' },
             { key: 'inovacoes', label: 'Inovações' },
@@ -516,7 +592,11 @@ export default function Dashboard() {
           charts={[]}
         />
 
+        )}
+
+        {activeQuadro === 9 && (
         <QuadroSection
+          forceView={globalView === 'tabelas' ? 'tabela' : 'graficos'}
           id="q9"
           numero={9}
           titulo="Dejetos Animais em Culturas Interligadas"
@@ -525,7 +605,7 @@ export default function Dashboard() {
           filterKey="residuoAnimal"
           filterLabel="Resíduo Animal"
           columns={[
-            { key: 'referencia', label: 'Referência', minWidth: '180px' },
+            { key: 'referencia', label: 'Referência', minWidth: '180px', render: (row: any) => <a href={`https://scholar.google.com/scholar?q=${encodeURIComponent(row.referencia)}`} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">{row.referencia}</a> },
             { key: 'residuoAnimal', label: 'Origem do Resíduo' },
             { key: 'sistemaProdutivo', label: 'Sistema Destino' },
             { key: 'aplicacao', label: 'Aplicação' },
@@ -542,6 +622,7 @@ export default function Dashboard() {
             }
           ]}
         />
+        )}
 
       </main>
     </div>
