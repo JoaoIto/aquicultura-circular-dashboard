@@ -85,8 +85,8 @@ export function DynamicChart({
         )}
       </div>
 
-      <div className="flex-1 min-h-[280px]">
-        <ResponsiveContainer width="100%" height="100%">
+      <div className="flex-1 h-[320px] w-full mt-4">
+        <ResponsiveContainer width="100%" height={320}>
           {type === 'bar' ? (
             <BarChart data={data} layout={horizontal ? "vertical" : "horizontal"} margin={{ top: 5, right: 30, left: horizontal ? 40 : 0, bottom: 5 }}>
               <CartesianGrid strokeDasharray="3 3" vertical={!horizontal} horizontal={horizontal} stroke="#f0f0f0" />
