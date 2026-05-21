@@ -16,6 +16,8 @@ import {
 import { useDashboardData } from "../hooks/useDashboardData";
 import { DynamicChart, ChemicalConcentrationChart } from "../components/charts/Charts";
 import { CircularitySankey, SustainabilityRadar, DangerZoneHeatmap } from "../components/charts/PlotlyCharts";
+import { QuadroSection } from "../components/ui/QuadroSection";
+import { quadro2Data, quadro3Data, quadro4Data, quadro5Data, quadro6Data, quadro7Data, quadro8Data, quadro9Data } from "../data/quadros";
 
 export default function Dashboard() {
   const { data, circularityData, loading } = useDashboardData();
@@ -166,6 +168,19 @@ export default function Dashboard() {
 
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
         
+        {/* Navigation Anchors */}
+        <div className="bg-white border border-gray-200 rounded-xl p-2 shadow-sm overflow-x-auto whitespace-nowrap flex gap-2 sticky top-24 z-10">
+          <a href="#q1" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q1: Geral</a>
+          <a href="#q2" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q2: Variáveis</a>
+          <a href="#q3" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q3: Tratamento</a>
+          <a href="#q4" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q4: Coprodutos</a>
+          <a href="#q5" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q5: Água</a>
+          <a href="#q6" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q6: Efeitos</a>
+          <a href="#q7" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q7: Barreiras</a>
+          <a href="#q8" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q8: Lacunas</a>
+          <a href="#q9" className="px-3 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Q9: Integração</a>
+        </div>
+
         {/* KPIs */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="bg-white border border-gray-200 p-6 rounded-2xl shadow-sm flex items-center gap-4 hover:border-gray-300 transition-colors">
@@ -272,7 +287,7 @@ export default function Dashboard() {
         )}
 
         {/* Data Table */}
-        <div className="bg-white border border-gray-200 rounded-2xl shadow-sm overflow-hidden mt-8">
+        <div id="q1" className="scroll-mt-32 bg-white border border-gray-200 rounded-2xl shadow-sm overflow-hidden mt-8">
           <div className="px-6 py-5 border-b border-gray-200 flex justify-between items-center bg-gray-50">
             <div>
                <h3 className="text-lg font-semibold flex items-center gap-2">
@@ -345,6 +360,188 @@ export default function Dashboard() {
             </div>
           )}
         </div>
+
+        {/* Novos Quadros (Q2 a Q9) */}
+        
+        <QuadroSection
+          id="q2"
+          numero={2}
+          titulo="Matriz Completa de Variáveis Aquícolas"
+          descricao="Desempenho zootécnico, LCA e isótopos nos estudos analisados."
+          data={quadro2Data}
+          filterKey="sistema"
+          filterLabel="Sistema"
+          columns={[
+            { key: 'referencia', label: 'Referência', minWidth: '180px' },
+            { key: 'sistema', label: 'Sistema de Cultivo' },
+            { key: 'especie', label: 'Espécie' },
+            { key: 'zootecnico', label: 'Desempenho Zootécnico' },
+            { key: 'nutricional', label: 'Perfil Nutricional' },
+            { key: 'pegadaAmbiental', label: 'Pegada Ambiental (LCA)' }
+          ]}
+          charts={[
+            {
+              key: 'q2-sistemas',
+              render: (filteredData) => {
+                const count = filteredData.reduce((acc: any, d: any) => { acc[d.sistema] = (acc[d.sistema] || 0) + 1; return acc; }, {});
+                const chartData = Object.keys(count).map(k => ({name: k, value: count[k]}));
+                return <DynamicChart title="Sistemas de Cultivo" subtitle="" data={chartData} allowedTypes={['pie', 'bar']} icon={Droplet} />
+              }
+            }
+          ]}
+        />
+
+        <QuadroSection
+          id="q3"
+          numero={3}
+          titulo="Tecnologias de Tratamento e Valorização"
+          descricao="Métodos documentados de tratamento de dejetos e recuperação de recursos."
+          data={quadro3Data}
+          filterKey="categoria"
+          filterLabel="Categoria"
+          columns={[
+            { key: 'referencia', label: 'Referência', minWidth: '180px' },
+            { key: 'categoria', label: 'Categoria' },
+            { key: 'tecnologia', label: 'Tecnologia' },
+            { key: 'processo', label: 'Processo' },
+            { key: 'eficiencia', label: 'Eficiência' }
+          ]}
+          charts={[
+            {
+              key: 'q3-cat',
+              render: (filteredData) => {
+                const count = filteredData.reduce((acc: any, d: any) => { acc[d.categoria] = (acc[d.categoria] || 0) + 1; return acc; }, {});
+                const chartData = Object.keys(count).map(k => ({name: k, value: count[k]}));
+                return <DynamicChart title="Tratamento vs Valorização" subtitle="" data={chartData} allowedTypes={['pie', 'bar']} icon={Activity} />
+              }
+            }
+          ]}
+        />
+
+        <QuadroSection
+          id="q4"
+          numero={4}
+          titulo="Valorização de Dejetos em Coprodutos"
+          descricao="Coprodutos biológicos, químicos e energéticos gerados a partir do tratamento."
+          data={quadro4Data}
+          filterKey="coproduto"
+          filterLabel="Coproduto"
+          columns={[
+            { key: 'referencia', label: 'Referência', minWidth: '180px' },
+            { key: 'coproduto', label: 'Coproduto' },
+            { key: 'tecnologia', label: 'Tecnologia' },
+            { key: 'materiaPrima', label: 'Matéria-prima' },
+            { key: 'aplicacao', label: 'Aplicação Final' }
+          ]}
+          charts={[
+            {
+              key: 'q4-app',
+              render: (filteredData) => {
+                const count = filteredData.reduce((acc: any, d: any) => { acc[d.aplicacao] = (acc[d.aplicacao] || 0) + 1; return acc; }, {});
+                const chartData = Object.keys(count).map(k => ({name: k, value: count[k]}));
+                return <DynamicChart title="Aplicações Finais" subtitle="" data={chartData} allowedTypes={['bar', 'pie']} icon={Beaker} />
+              }
+            }
+          ]}
+        />
+
+        <QuadroSection
+          id="q5"
+          numero={5}
+          titulo="Indicadores de Qualidade da Água"
+          descricao="Documentação de impactos de qualidade da água em múltiplos componentes químicos e biológicos."
+          data={quadro5Data}
+          filterKey="sistemaMatriz"
+          filterLabel="Matriz"
+          columns={[
+            { key: 'referencia', label: 'Referência', minWidth: '180px' },
+            { key: 'sistemaMatriz', label: 'Matriz' },
+            { key: 'fisicoQuimico', label: 'Físico-químico' },
+            { key: 'nutrientes', label: 'Nutrientes' },
+            { key: 'micropoluentes', label: 'Micropoluentes' }
+          ]}
+          charts={[]}
+        />
+
+        <QuadroSection
+          id="q6"
+          numero={6}
+          titulo="Efeitos Produtivos e Econômicos"
+          descricao="Aperfeiçoamento da rentabilidade e do manejo baseados na economia circular."
+          data={quadro6Data}
+          filterKey="pais"
+          filterLabel="País"
+          columns={[
+            { key: 'referencia', label: 'Referência', minWidth: '180px' },
+            { key: 'sistemaOrganismo', label: 'Sistema / Organismo' },
+            { key: 'efeitosProdutivos', label: 'Efeitos Produtivos' },
+            { key: 'efeitosEconomicos', label: 'Efeitos Econômicos' }
+          ]}
+          charts={[]}
+        />
+
+        <QuadroSection
+          id="q7"
+          numero={7}
+          titulo="Barreiras e Desafios"
+          descricao="Restrições e lacunas limitantes das tecnologias de economia circular na aquicultura."
+          data={quadro7Data}
+          filterKey="tipoBarreira"
+          filterLabel="Tipo de Barreira"
+          columns={[
+            { key: 'referencia', label: 'Referência', minWidth: '180px' },
+            { key: 'sistemaOrganismo', label: 'Sistema' },
+            { key: 'tipoBarreira', label: 'Tipo' },
+            { key: 'tecnicas', label: 'Barreiras Técnicas' },
+            { key: 'saude', label: 'Desafios em Saúde (AMR)' }
+          ]}
+          charts={[]}
+        />
+
+        <QuadroSection
+          id="q8"
+          numero={8}
+          titulo="Oportunidades de Pesquisa e Lacunas"
+          descricao="Mapeamento de frentes de pesquisa emergentes como IoT e metagenômica."
+          data={quadro8Data}
+          filterKey="tema"
+          filterLabel="Tema Científico"
+          columns={[
+            { key: 'referencia', label: 'Referência', minWidth: '180px' },
+            { key: 'tema', label: 'Tema Científico' },
+            { key: 'lacunaEngenharia', label: 'Engenharia/Automação' },
+            { key: 'inovacoes', label: 'Inovações' },
+            { key: 'oportunidades', label: 'Oportunidades' }
+          ]}
+          charts={[]}
+        />
+
+        <QuadroSection
+          id="q9"
+          numero={9}
+          titulo="Dejetos Animais em Culturas Interligadas"
+          descricao="Aplicações amplas de resíduos não só da aquicultura mas de outros agronegócios para simbiose industrial."
+          data={quadro9Data}
+          filterKey="residuoAnimal"
+          filterLabel="Resíduo Animal"
+          columns={[
+            { key: 'referencia', label: 'Referência', minWidth: '180px' },
+            { key: 'residuoAnimal', label: 'Origem do Resíduo' },
+            { key: 'sistemaProdutivo', label: 'Sistema Destino' },
+            { key: 'aplicacao', label: 'Aplicação' },
+            { key: 'melhoriaSolo', label: 'Impactos no Solo/Ambiente' }
+          ]}
+          charts={[
+            {
+              key: 'q9-res',
+              render: (filteredData) => {
+                const count = filteredData.reduce((acc: any, d: any) => { acc[d.residuoAnimal] = (acc[d.residuoAnimal] || 0) + 1; return acc; }, {});
+                const chartData = Object.keys(count).map(k => ({name: k, value: count[k]}));
+                return <DynamicChart title="Origem do Resíduo" subtitle="" data={chartData} allowedTypes={['pie', 'bar']} icon={Map} />
+              }
+            }
+          ]}
+        />
 
       </main>
     </div>
